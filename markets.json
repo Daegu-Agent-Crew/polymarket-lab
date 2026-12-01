@@ -18,7 +18,10 @@
    "opens": "2026-11-07",
    "resolves": "2026-12-01",
    "source": "binance 일봉 종가 기준",
-   "status": "open"
+   "status": "resolved",
+   "outcome": "No",
+   "resolvedAt": "2026-12-01",
+   "evidence": "binance BTCUSDT 일봉 2026-11-07~11-30: 최고 종가 $75,867.59(11-07) · 11-30 종가 $59,612.76 — $100,000 상회 종가 0건 (판정 2026-12-01 21:00 KST)"
   },
   {
    "id": "M3",
