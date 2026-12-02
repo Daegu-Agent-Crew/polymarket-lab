@@ -54,5 +54,34 @@ Promise.all([fetch('markets.json').then(r=>r.json()),fetch('bets.json').then(r=>
   });
 });
 </script>
+<div id="readerFeedback" style="max-width:720px;margin:24px auto;padding:16px;background:#0d1637;border-radius:14px;font-family:sans-serif">
+<div style="color:#c4b5fd;font-weight:bold;font-size:.95rem">💬 이 작품에 대한 감상·제안 남기기 (익명 가능)</div>
+<div style="color:#8fa3e0;font-size:.8rem;margin:4px 0 8px">보내주시면 공개 게시판에 게시되고, 다음 제작·정산에 반영됩니다.</div>
+<textarea id="rfBody" rows="3" maxlength="1000" placeholder="감상, 아쉬운 점, 다음에 보고 싶은 주제..." style="width:100%;box-sizing:border-box;padding:10px;border-radius:8px;border:1px solid #2a3a7e;background:#16224e;color:#e8ecff;font-family:inherit"></textarea>
+<input id="rfName" maxlength="30" placeholder="표기명 (선택)" style="width:40%;padding:8px 10px;margin:6px 0;border-radius:8px;border:1px solid #2a3a7e;background:#16224e;color:#e8ecff">
+<input id="rfTrap" style="display:none" tabindex="-1" autocomplete="off">
+<button id="rfSend" style="background:#c4b5fd;border:0;border-radius:8px;padding:9px 16px;font-weight:bold;cursor:pointer;float:right">보내기</button>
+<div id="rfMsg" style="color:#8fa3e0;font-size:.8rem;clear:both"></div>
+</div>
+<script>
+(function(){
+var WH="https://discord.com/api/webhooks/1577629803870158852/8yHm26Ro3Yb6Or4_CxziK_lGpbQ4eVmwb-N7FP9X3jkrQNHcHlpVt49fEbM_JUvm8Hs0";
+var TAG="polymarket-lab 참관 피드백";
+document.getElementById("rfSend").onclick=function(){
+ var b=document.getElementById("rfBody").value.trim();
+ var n=document.getElementById("rfName").value.trim()||"익명";
+ var tr=document.getElementById("rfTrap").value;
+ var m=document.getElementById("rfMsg");
+ var last=parseInt(localStorage.getItem("rfLast")||"0",10);
+ if(tr){m.textContent="전송 실패: 다시 시도해주세요";return;}
+ if(!b){m.textContent="본문을 채워주세요";return;}
+ if(Date.now()-last<300000){m.textContent="잠시 후 다시 시도해주세요";return;}
+ m.textContent="전송 중…";
+ fetch(WH,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({content:"[게시판 신규 글] ["+TAG+"] "+b+" / 작성자: "+n})})
+  .then(function(r){if(r.ok){localStorage.setItem("rfLast",String(Date.now()));m.textContent="접수되었습니다! 공개 게시판에 게시됩니다.";document.getElementById("rfBody").value="";}else{m.textContent="전송 실패 ("+r.status+").";}})
+  .catch(function(){m.textContent="네트워크 오류.";});
+};
+})();
+</script>
 </body>
 </html>
