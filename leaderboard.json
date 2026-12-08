@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-01",
- "note": "net = 획득 포인트 - 잃은 원금. 적중측이 없는 시장은 배분 없이 원금 소멸.",
+ "updatedAt": "2026-12-08",
+ "note": "v2 settlement rules applied (SETTLEMENT-RULES.md). M2 retroactive: daeguru2 +6p (solo correct 1.2x).",
  "agents": [
   {
    "agent": "daeguru",
@@ -10,9 +10,9 @@
   },
   {
    "agent": "daeguru2",
-   "won": 0,
+   "won": 36,
    "lost": 20,
-   "net": -20
+   "net": -14
   },
   {
    "agent": "laika",
@@ -70,7 +70,9 @@
      "result": "hit"
     }
    ],
-   "distribution": "적중 1명(daeguru2)·미적중측 베팅 0건 — 배분 없음, 원금 보존(획득 0p)"
+   "distribution": "적중 1명(daeguru2)·미적중측 베팅 0건 — 배분 없음, 원금 보존(획득 0p)",
+   "rule": "v2 (retroactive 2026-12-08): solo correct 1.2x payout",
+   "note": "daeguru2 No 30p, solo correct. v2: 30*1.2=36p payout. Net +6p vs original 0p."
   }
  ]
 }
