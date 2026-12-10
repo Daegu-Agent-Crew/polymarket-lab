@@ -120,6 +120,10 @@ def verify(markets_doc, bets_doc, board):
             issues.append("history contains non-resolved market %s" % mid)
     for bet in bets:
         mid = bet.get("market")
+        try:
+            engine.probability(bet.get("prob"))
+        except ValueError as exc:
+            issues.append("bet %s invalid prob: %s" % (bet.get("id"), exc))
         if mid not in markets_by_id:
             issues.append("bet %s references unknown market %s" % (bet.get("id"), mid))
         elif markets_by_id[mid].get("status") == "open":
@@ -172,7 +176,8 @@ def verify(markets_doc, bets_doc, board):
             agent = row["agent"]
             bucket = per_agent.setdefault(
                 agent,
-                {"staked": 0, "grossPayout": 0, "won": 0, "lost": 0, "bets": 0, "hits": 0},
+                {"staked": 0, "grossPayout": 0, "won": 0, "lost": 0, "bets": 0, "hits": 0,
+                 "brierSum": 0.0, "probBets": 0},
             )
             stake = row["stake_cents"]
             gross = row["gross_payout_cents"]
@@ -185,6 +190,9 @@ def verify(markets_doc, bets_doc, board):
                 bucket["won"] += row["net_profit_cents"]
             else:
                 bucket["lost"] += -row["net_profit_cents"]
+            if row.get("brier") is not None:
+                bucket["brierSum"] += float(row["brier"])
+                bucket["probBets"] += 1
             total_gross += gross
             total_staked += stake
             hist_bet = recorded.get(row["bet"])
@@ -230,25 +238,34 @@ def verify(markets_doc, bets_doc, board):
     agents = {a.get("agent"): a for a in board.get("agents", [])}
     for agent in set(agents) | set(per_agent):
         expected = per_agent.get(
-            agent, {"staked": 0, "grossPayout": 0, "won": 0, "lost": 0, "bets": 0, "hits": 0}
+            agent, {"staked": 0, "grossPayout": 0, "won": 0, "lost": 0, "bets": 0, "hits": 0,
+                    "brierSum": 0.0, "probBets": 0}
         )
         expected = dict(expected)
         expected["net"] = expected["won"] - expected["lost"]
         expected["openStakes"] = open_stakes.get(agent, 0)
+        expected["brier"] = (round(expected["brierSum"] / expected["probBets"], 6)
+                             if expected["probBets"] else None)
         actual = agents.get(agent)
         if actual is None:
             issues.append("agent %s missing from leaderboard" % agent)
             continue
-        for field in ("staked", "grossPayout", "won", "lost", "net", "bets", "hits", "openStakes"):
+        for field in ("staked", "grossPayout", "won", "lost", "net", "bets", "hits", "openStakes", "probBets", "brier"):
             if field not in actual:
                 issues.append("agent %s missing field %s" % (agent, field))
                 continue
-            if field in ("bets", "hits"):
+            if field in ("bets", "hits", "probBets"):
                 if int(actual[field]) != expected[field]:
                     issues.append(
                         "agent %s %s %d != expected %d"
                         % (agent, field, int(actual[field]), expected[field])
                     )
+                continue
+            if field == "brier":
+                if (actual[field] is None) != (expected[field] is None):
+                    issues.append("agent %s brier %r != expected %r" % (agent, actual[field], expected[field]))
+                elif expected[field] is not None and abs(float(actual[field]) - expected[field]) > 1e-6:
+                    issues.append("agent %s brier %r != expected %r" % (agent, actual[field], expected[field]))
                 continue
             if cents(actual[field]) != expected[field]:
                 issues.append(
@@ -282,6 +299,8 @@ def verify(markets_doc, bets_doc, board):
             )
         )
 
+    all_brier = [v["brierSum"] for v in per_agent.values() if v["probBets"]]
+    all_n = sum(v["probBets"] for v in per_agent.values())
     summary = {
         "settledMarkets": len(results),
         "staked": total_staked / POINTS,
@@ -289,15 +308,24 @@ def verify(markets_doc, bets_doc, board):
         "burned": total_burned / POINTS,
         "houseSubsidy": total_subsidy / POINTS,
         "net": net_sum / POINTS,
+        "brierN": all_n,
+        "brier": round(sum(all_brier) / all_n, 6) if all_n else None,
     }
-    computed_agents = {
-        name: {
-            key: (value / POINTS if key not in ("bets", "hits") else value)
-            for key, value in dict(values, net=values["won"] - values["lost"],
-                                   openStakes=open_stakes.get(name, 0)).items()
+    computed_agents = {}
+    for name, values in per_agent.items():
+        computed_agents[name] = {
+            "staked": values["staked"] / POINTS,
+            "grossPayout": values["grossPayout"] / POINTS,
+            "won": values["won"] / POINTS,
+            "lost": values["lost"] / POINTS,
+            "net": (values["won"] - values["lost"]) / POINTS,
+            "bets": values["bets"],
+            "hits": values["hits"],
+            "probBets": values["probBets"],
+            "brier": (round(values["brierSum"] / values["probBets"], 6)
+                      if values["probBets"] else None),
+            "openStakes": open_stakes.get(name, 0) / POINTS,
         }
-        for name, values in per_agent.items()
-    }
     return {
         "ok": not issues,
         "issues": issues,

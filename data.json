@@ -1,7 +1,8 @@
 {
- "fetchedAt": "2026-12-10T23:08:57Z",
+ "fetchedAt": "2026-12-10T23:14:28Z",
  "source": "gamma-api.polymarket.com",
  "count": 50,
+ "previousFetchedAt": "2026-12-10T07:13:39Z",
  "markets": [
   {
    "question": "Dota 2: Natus Vincere vs Team Liquid - Game 2 Winner",
@@ -19,12 +20,14 @@
    ],
    "vol24h": 1378686,
    "volTotal": 1378686,
-   "liquidity": 1011138,
+   "liquidity": 1011139,
    "endDate": "2026-12-11T00:00:00Z",
    "endKst": "2026-12-11 09:00",
    "category": "스포츠",
    "event": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Dota 2: Natus Vincere vs Team Liquid - Game 1 Winner",
@@ -47,30 +50,9 @@
    "endKst": "2026-12-11 09:00",
    "category": "스포츠",
    "event": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-   "ended": false
-  },
-  {
-   "question": "Next Gen ATP Finals, Group A: Martin Landaluce vs Darwin Blanch",
-   "slug": "atp-landalu-blanc-2026-12-10",
-   "url": "https://polymarket.com/market/atp-landalu-blanc-2026-12-10",
-   "prob": 99.95,
-   "probLabel": "Martin Landaluce",
-   "outcomes": [
-    "Martin Landaluce",
-    "Darwin Blanch"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 893830,
-   "volTotal": 893830,
-   "liquidity": 190108,
-   "endDate": "2026-12-17T13:00:00Z",
-   "endKst": "2026-12-17 22:00",
-   "category": "스포츠",
-   "event": "Next Gen ATP Finals, Group A: Martin Landaluce vs Darwin Blanch",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
@@ -88,12 +70,14 @@
    ],
    "vol24h": 799131,
    "volTotal": 2604930,
-   "liquidity": 315768,
+   "liquidity": 288860,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
    "event": "Fed Decision in January?",
-   "ended": false
+   "ended": false,
+   "prevProb": 31.5,
+   "delta": 3.0
   },
   {
    "question": "Will Real Sociedad de Fútbol win on 2026-12-10?",
@@ -116,7 +100,9 @@
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will David Lisnard win the 2027 French presidential election?",
@@ -134,12 +120,14 @@
    ],
    "vol24h": 652730,
    "volTotal": 11698569,
-   "liquidity": 550136,
+   "liquidity": 549985,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
    "event": "Next French Presidential Election",
-   "ended": false
+   "ended": false,
+   "prevProb": 39.3,
+   "delta": -4.15
   },
   {
    "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
@@ -157,12 +145,14 @@
    ],
    "vol24h": 595311,
    "volTotal": 3012447,
-   "liquidity": 265171,
+   "liquidity": 274434,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
    "event": "Fed Decision in January?",
-   "ended": false
+   "ended": false,
+   "prevProb": 66.5,
+   "delta": -3.0
   },
   {
    "question": "Will Bayer 04 Leverkusen win on 2026-12-10?",
@@ -180,12 +170,14 @@
    ],
    "vol24h": 588535,
    "volTotal": 587404,
-   "liquidity": 460940,
+   "liquidity": 460919,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "Bayer 04 Leverkusen vs. Beşiktaş JK",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will the Iranian regime fall before 2027?",
@@ -203,12 +195,14 @@
    ],
    "vol24h": 488094,
    "volTotal": 32682138,
-   "liquidity": 434561,
+   "liquidity": 434244,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "Will the Iranian regime fall before 2027?",
-   "ended": false
+   "ended": false,
+   "prevProb": 1.1,
+   "delta": 0.05
   },
   {
    "question": "Will AC Milan win on 2026-12-10?",
@@ -226,12 +220,14 @@
    ],
    "vol24h": 448213,
    "volTotal": 449387,
-   "liquidity": 529954,
+   "liquidity": 529856,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "AC Milan vs. Sunderland AFC",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will SC União Torreense win on 2026-12-10?",
@@ -254,7 +250,9 @@
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
@@ -272,12 +270,14 @@
    ],
    "vol24h": 393376,
    "volTotal": 1967150,
-   "liquidity": 422800,
+   "liquidity": 421951,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
    "event": "Fed Decision in January?",
-   "ended": false
+   "ended": false,
+   "prevProb": 0.9,
+   "delta": -0.05
   },
   {
    "question": "Will Michelle Obama win the 2028 US Presidential Election?",
@@ -295,35 +295,39 @@
    ],
    "vol24h": 360607,
    "volTotal": 20203845,
-   "liquidity": 816837,
+   "liquidity": 817756,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
    "event": "Presidential Election Winner 2028",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Cavaliers vs. Heat",
    "slug": "nba-cle-mia-2026-12-10",
    "url": "https://polymarket.com/market/nba-cle-mia-2026-12-10",
-   "prob": 45.5,
+   "prob": 47.5,
    "probLabel": "Cavaliers",
    "outcomes": [
     "Cavaliers",
     "Heat"
    ],
    "prices": [
-    45.5,
-    54.5
+    47.5,
+    52.5
    ],
    "vol24h": 360423,
    "volTotal": 372498,
-   "liquidity": 124304,
+   "liquidity": 100598,
    "endDate": "2026-12-11T00:30:00Z",
    "endKst": "2026-12-11 09:30",
    "category": "스포츠",
    "event": "Cavaliers vs. Heat",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
@@ -341,12 +345,14 @@
    ],
    "vol24h": 335701,
    "volTotal": 1839914,
-   "liquidity": 323458,
+   "liquidity": 320983,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
    "event": "Fed Decision in January?",
-   "ended": false
+   "ended": false,
+   "prevProb": 0.8,
+   "delta": -0.15
   },
   {
    "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
@@ -364,12 +370,14 @@
    ],
    "vol24h": 323078,
    "volTotal": 1448209,
-   "liquidity": 250707,
+   "liquidity": 250190,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
    "event": "Fed Decision in January?",
-   "ended": false
+   "ended": false,
+   "prevProb": 1.2,
+   "delta": -0.05
   },
   {
    "question": "Will Sunderland AFC win on 2026-12-10?",
@@ -392,30 +400,34 @@
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "AC Milan vs. Sunderland AFC",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Satoshi move any Bitcoin in 2026?",
    "slug": "will-satoshi-move-any-bitcoin-in-2026",
    "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026",
-   "prob": 2.15,
+   "prob": 1.95,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    2.15,
-    97.85
+    1.95,
+    98.05
    ],
    "vol24h": 317531,
    "volTotal": 21546968,
-   "liquidity": 277419,
+   "liquidity": 274276,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "암호화폐",
    "event": "Will Satoshi move any Bitcoin by...?",
-   "ended": false
+   "ended": false,
+   "prevProb": 2.4,
+   "delta": -0.45
   },
   {
    "question": "Will FC Viktoria Plzeň win on 2026-12-10?",
@@ -433,12 +445,14 @@
    ],
    "vol24h": 286003,
    "volTotal": 287632,
-   "liquidity": 353008,
+   "liquidity": 352813,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Gabriel Attal win the 2027 French presidential election?",
@@ -456,12 +470,14 @@
    ],
    "vol24h": 269370,
    "volTotal": 5227103,
-   "liquidity": 643364,
+   "liquidity": 643340,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
    "event": "Next French Presidential Election",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
@@ -479,12 +495,14 @@
    ],
    "vol24h": 258454,
    "volTotal": 3530618,
-   "liquidity": 239344,
+   "liquidity": 239583,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "경제",
    "event": "Jensen Huang out as NVIDIA CEO again by...?",
-   "ended": false
+   "ended": false,
+   "prevProb": 7.8,
+   "delta": -0.7
   },
   {
    "question": "Nuggets vs. Warriors",
@@ -502,12 +520,14 @@
    ],
    "vol24h": 252143,
    "volTotal": 272653,
-   "liquidity": 457088,
+   "liquidity": 463370,
    "endDate": "2026-12-11T03:00:00Z",
    "endKst": "2026-12-11 12:00",
    "category": "스포츠",
    "event": "Nuggets vs. Warriors",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Spread: KF Egnatia Rrogozhinë (-1.5)",
@@ -530,7 +550,9 @@
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "KF Egnatia Rrogozhinë vs. FK Kauno Žalgiris - More Markets",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
@@ -548,12 +570,14 @@
    ],
    "vol24h": 244460,
    "volTotal": 354424,
-   "liquidity": 1170940,
+   "liquidity": 2017850,
    "endDate": "2026-12-11T15:00:00Z",
    "endKst": "2026-12-12 00:00",
    "category": "스포츠",
    "event": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
-   "ended": false
+   "ended": false,
+   "prevProb": 15.5,
+   "delta": -1.0
   },
   {
    "question": "Will AFC Bournemouth win on 2026-12-10?",
@@ -571,12 +595,14 @@
    ],
    "vol24h": 222357,
    "volTotal": 224405,
-   "liquidity": 413207,
+   "liquidity": 413015,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "AFC Bournemouth vs. FC Viktoria Plzeň",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Olympique Lyonnais win on 2026-12-10?",
@@ -599,30 +625,34 @@
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "Olympique Lyonnais vs. RU Saint-Gilloise",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Bulls vs. Magic: O/U 219.5",
    "slug": "nba-chi-orl-2026-12-10-total-219pt5",
    "url": "https://polymarket.com/market/nba-chi-orl-2026-12-10-total-219pt5",
-   "prob": 55.5,
+   "prob": 54.0,
    "probLabel": "Over",
    "outcomes": [
     "Over",
     "Under"
    ],
    "prices": [
-    55.5,
-    44.5
+    54.0,
+    46.0
    ],
    "vol24h": 201046,
    "volTotal": 201085,
-   "liquidity": 63700,
+   "liquidity": 67856,
    "endDate": "2026-12-11T00:00:00Z",
    "endKst": "2026-12-11 09:00",
    "category": "스포츠",
    "event": "Bulls vs. Magic",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Sara Nelson win the 2028 Democratic presidential nomination?",
@@ -640,12 +670,14 @@
    ],
    "vol24h": 197306,
    "volTotal": 480471,
-   "liquidity": 433864,
+   "liquidity": 432943,
    "endDate": "2028-11-07T00:00:00Z",
    "endKst": "2028-11-07 09:00",
    "category": "정치",
    "event": "Democratic Presidential Nominee 2028",
-   "ended": false
+   "ended": false,
+   "prevProb": 0.4,
+   "delta": 0.25
   },
   {
    "question": "AC Milan vs. Sunderland AFC: O/U 2.5",
@@ -663,12 +695,39 @@
    ],
    "vol24h": 174757,
    "volTotal": 177319,
-   "liquidity": 121928,
+   "liquidity": 121630,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "AC Milan vs. Sunderland AFC - More Markets",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will PFK Levski Sofia win on 2026-12-10?",
+   "slug": "uel-lev2-lil1-2026-12-10-lev2",
+   "url": "https://polymarket.com/market/uel-lev2-lil1-2026-12-10-lev2",
+   "prob": 0.05,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 171203,
+   "volTotal": 171211,
+   "liquidity": 221087,
+   "endDate": "2026-12-10T20:00:00Z",
+   "endKst": "2026-12-11 05:00",
+   "category": "스포츠",
+   "event": "PFK Levski Sofia vs. Lillestrøm SK",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Spread: Rockets (-9.5)",
@@ -686,12 +745,14 @@
    ],
    "vol24h": 167618,
    "volTotal": 167586,
-   "liquidity": 139665,
+   "liquidity": 132410,
    "endDate": "2026-12-11T03:30:00Z",
    "endKst": "2026-12-11 12:30",
    "category": "스포츠",
    "event": "Rockets vs. Clippers",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
@@ -709,12 +770,14 @@
    ],
    "vol24h": 164935,
    "volTotal": 2262456,
-   "liquidity": 101082,
+   "liquidity": 103586,
    "endDate": "2027-01-08T04:59:00Z",
    "endKst": "2027-01-08 13:59",
    "category": "문화",
    "event": "Highest grossing movie in 2026?",
-   "ended": false
+   "ended": false,
+   "prevProb": 66.5,
+   "delta": -4.0
   },
   {
    "question": "Israel x Iran ceasefire continues through December 15?",
@@ -732,35 +795,39 @@
    ],
    "vol24h": 157825,
    "volTotal": 2463525,
-   "liquidity": 93686,
+   "liquidity": 92156,
    "endDate": "2026-12-16T04:59:00Z",
    "endKst": "2026-12-16 13:59",
    "category": "정치",
    "event": "Israel x Iran ceasefire continues through...?",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Jensen Huang announced resignation or removal again by March 31, 2027?",
    "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
    "url": "https://polymarket.com/market/jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-   "prob": 31.5,
+   "prob": 32.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    31.5,
-    68.5
+    32.5,
+    67.5
    ],
    "vol24h": 157206,
    "volTotal": 1427186,
-   "liquidity": 26545,
+   "liquidity": 27656,
    "endDate": "2027-04-01T03:59:00Z",
    "endKst": "2027-04-01 12:59",
    "category": "경제",
    "event": "Jensen Huang out as NVIDIA CEO again by...?",
-   "ended": false
+   "ended": false,
+   "prevProb": 23.5,
+   "delta": 9.0
   },
   {
    "question": "Will Brighton & Hove Albion FC win on 2026-12-10?",
@@ -783,7 +850,9 @@
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "Brighton & Hove Albion FC vs. AS Monaco FC",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will John Thune win the 2028 Republican presidential nomination?",
@@ -806,7 +875,9 @@
    "endKst": "2028-11-08 13:59",
    "category": "정치",
    "event": "Republican Presidential Nominee 2028",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Pistons vs. 76ers",
@@ -824,35 +895,39 @@
    ],
    "vol24h": 146416,
    "volTotal": 173615,
-   "liquidity": 294421,
+   "liquidity": 262411,
    "endDate": "2026-12-11T00:00:00Z",
    "endKst": "2026-12-11 09:00",
    "category": "스포츠",
    "event": "Pistons vs. 76ers",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
    "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "prob": 16.7,
+   "prob": 16.65,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    16.7,
-    83.3
+    16.65,
+    83.35
    ],
    "vol24h": 145335,
    "volTotal": 6629402,
-   "liquidity": 112346,
+   "liquidity": 113883,
    "endDate": "2027-01-01T05:00:00Z",
    "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
    "event": "What price will Bitcoin hit in 2026?",
-   "ended": false
+   "ended": false,
+   "prevProb": 11.9,
+   "delta": 4.75
   },
   {
    "question": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
@@ -870,12 +945,14 @@
    ],
    "vol24h": 145266,
    "volTotal": 17477491,
-   "liquidity": 443337,
+   "liquidity": 447349,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
    "event": "Democratic Presidential Nominee 2028",
-   "ended": false
+   "ended": false,
+   "prevProb": 0.9,
+   "delta": -0.2
   },
   {
    "question": "Will Jordan Bardella win the 2027 French presidential election?",
@@ -893,12 +970,14 @@
    ],
    "vol24h": 133924,
    "volTotal": 4881947,
-   "liquidity": 309382,
+   "liquidity": 294843,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
    "event": "Next French Presidential Election",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Vikings vs. Patriots: O/U 40.5",
@@ -916,35 +995,39 @@
    ],
    "vol24h": 131698,
    "volTotal": 141691,
-   "liquidity": 192227,
+   "liquidity": 180653,
    "endDate": "2026-12-11T01:15:00Z",
    "endKst": "2026-12-11 10:15",
    "category": "스포츠",
    "event": "Vikings vs. Patriots",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Elon Musk post 320-339 tweets from December 4 to December 11, 2026?",
    "slug": "elon-musk-of-tweets-december-4-december-11-2026-320-339",
    "url": "https://polymarket.com/market/elon-musk-of-tweets-december-4-december-11-2026-320-339",
-   "prob": 0.65,
+   "prob": 0.55,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.65,
-    99.35
+    0.55,
+    99.45
    ],
    "vol24h": 130487,
    "volTotal": 242231,
-   "liquidity": 40741,
+   "liquidity": 40832,
    "endDate": "2026-12-11T17:00:00Z",
    "endKst": "2026-12-12 02:00",
    "category": "정치",
    "event": "Elon Musk # tweets December 4 - December 11, 2026?",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will AC Milan vs. Sunderland AFC end in a draw?",
@@ -967,7 +1050,9 @@
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "AC Milan vs. Sunderland AFC",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Marine Le Pen win the 2027 French presidential election?",
@@ -985,12 +1070,14 @@
    ],
    "vol24h": 129498,
    "volTotal": 7612278,
-   "liquidity": 692558,
+   "liquidity": 691630,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
    "event": "Next French Presidential Election",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Michelle Obama win the 2028 Democratic presidential nomination?",
@@ -1008,12 +1095,14 @@
    ],
    "vol24h": 128460,
    "volTotal": 27099648,
-   "liquidity": 541596,
+   "liquidity": 541417,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
    "event": "Democratic Presidential Nominee 2028",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Israel x Iran ceasefire continues through December 31?",
@@ -1031,35 +1120,39 @@
    ],
    "vol24h": 127203,
    "volTotal": 4901965,
-   "liquidity": 257854,
+   "liquidity": 247139,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "Israel x Iran ceasefire continues through...?",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
    "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
    "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "prob": 38.45,
+   "prob": 38.15,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    38.45,
-    61.55
+    38.15,
+    61.85
    ],
    "vol24h": 126755,
    "volTotal": 3530267,
-   "liquidity": 131255,
+   "liquidity": 121776,
    "endDate": "2027-01-08T04:59:00Z",
    "endKst": "2027-01-08 13:59",
    "category": "문화",
    "event": "Highest grossing movie in 2026?",
-   "ended": false
+   "ended": false,
+   "prevProb": 33.6,
+   "delta": 4.55
   },
   {
    "question": "Spread: Bayer 04 Leverkusen (-1.5)",
@@ -1077,12 +1170,14 @@
    ],
    "vol24h": 121133,
    "volTotal": 121238,
-   "liquidity": 158959,
+   "liquidity": 158844,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "Bayer 04 Leverkusen vs. Beşiktaş JK - More Markets",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will FURIA Win the PGL Major Singapore 2026?",
@@ -1100,35 +1195,39 @@
    ],
    "vol24h": 120765,
    "volTotal": 716504,
-   "liquidity": 159254,
+   "liquidity": 160465,
    "endDate": "2026-12-15T04:59:00Z",
    "endKst": "2026-12-15 13:59",
    "category": "스포츠",
    "event": "PGL Major Singapore 2026: Winner",
-   "ended": false
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
    "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "prob": 37.2,
+   "prob": 36.75,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    37.2,
-    62.8
+    36.75,
+    63.25
    ],
    "vol24h": 116920,
    "volTotal": 6828762,
-   "liquidity": 97694,
+   "liquidity": 100636,
    "endDate": "2027-01-01T05:00:00Z",
    "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
    "event": "What price will Bitcoin hit in 2026?",
-   "ended": false
+   "ended": false,
+   "prevProb": 29.1,
+   "delta": 7.65
   },
   {
    "question": "Will Real Sociedad de Fútbol vs. SC União Torreense end in a draw?",
@@ -1151,7 +1250,9 @@
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "Real Sociedad de Fútbol vs. SC União Torreense",
-   "ended": true
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   }
  ]
 }

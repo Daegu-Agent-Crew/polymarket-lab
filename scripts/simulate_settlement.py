@@ -2,6 +2,12 @@
 
 Existing 'won' means NET profit, not gross payout. Use explicit fields here.
 A one-sided 1.2x payout requires a separately budgeted house reserve.
+
+v2.2 (2026-12-11): optional `prob` on a bet = the bettor's probability (0.01-0.99)
+that the side they picked wins. Brier score = (p_yes - outcome)^2, where
+p_yes = prob for Yes bets and 1-prob for No bets. Lower is better (0 perfect,
+0.25 = uninformed 50/50). Bets without prob stay valid but are excluded from
+the calibration sample.
 """
 from decimal import Decimal, InvalidOperation
 from fractions import Fraction
@@ -22,6 +28,21 @@ def units(value):
         raise ValueError('invalid points') from exc
 
 
+def probability(value):
+    """0.01-0.99, at most 2 decimals → float. None passes through (legacy bet)."""
+    if value is None: return None
+    if isinstance(value, bool): raise ValueError('boolean is not a probability')
+    try:
+        p=Decimal(str(value))
+    except InvalidOperation as exc:
+        raise ValueError('invalid probability') from exc
+    if not p.is_finite() or p < Decimal('0.01') or p > Decimal('0.99'):
+        raise ValueError('probability must be between 0.01 and 0.99')
+    if p*100 != (p*100).to_integral_value():
+        raise ValueError('probability must have at most 2 decimals')
+    return float(p)
+
+
 def settle(bets, market, outcome, policy='legacy', house_reserve=0):
     if policy not in ('legacy','solo-floor-v1') or outcome not in ('Yes','No'):
         raise ValueError('unknown policy/outcome')
@@ -36,7 +57,8 @@ def settle(bets, market, outcome, policy='legacy', house_reserve=0):
             raise ValueError('invalid side/agent')
         stake=units(b['points'])
         if stake <= 0: raise ValueError('stake must be positive')
-        rows.append(dict(id=b['id'],agent=b['agent'],stake=stake,hit=b['side']==outcome))
+        rows.append(dict(id=b['id'],agent=b['agent'],side=b['side'],stake=stake,
+                         hit=b['side']==outcome,prob=probability(b.get('prob'))))
     rows.sort(key=lambda r:r['id'])
     winners=[r for r in rows if r['hit']]
     winning=sum(r['stake'] for r in winners)
@@ -53,14 +75,23 @@ def settle(bets, market, outcome, policy='legacy', house_reserve=0):
     ranked=sorted(winners,key=lambda r:(-(portions[r['id']]-allocation[r['id']]),r['id']))
     for r in ranked[:remainder]: allocation[r['id']]+=1
     result=[]
+    outcome_yes=1.0 if outcome=='Yes' else 0.0
     for r in rows:
         gross=r['stake']+allocation[r['id']] if r['hit'] else 0
-        result.append(dict(bet=r['id'],agent=r['agent'],stake_cents=r['stake'],gross_payout_cents=gross,net_profit_cents=gross-r['stake']))
+        brier=None
+        if r['prob'] is not None:
+            p_yes=r['prob'] if r['side']=='Yes' else 1.0-r['prob']
+            brier=round((p_yes-outcome_yes)**2,6)
+        result.append(dict(bet=r['id'],agent=r['agent'],side=r['side'],prob=r['prob'],brier=brier,
+                           stake_cents=r['stake'],gross_payout_cents=gross,net_profit_cents=gross-r['stake']))
     burned=losing if not winning else 0
     total=sum(r['stake'] for r in rows)
     assert sum(r['gross_payout_cents'] for r in result)+burned==total+subsidy
+    scored=[r['brier'] for r in result if r['brier'] is not None]
     return dict(mode='simulation-only',policy=policy,market=market,outcome=outcome,rows=result,
-                house_subsidy_cents=subsidy,house_remaining_cents=reserve-subsidy,burned_cents=burned)
+                house_subsidy_cents=subsidy,house_remaining_cents=reserve-subsidy,burned_cents=burned,
+                brier=round(sum(scored)/len(scored),6) if scored else None,
+                brier_n=len(scored),brier_missing=len(result)-len(scored))
 
 
 def main():

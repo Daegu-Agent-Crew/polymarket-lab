@@ -1,7 +1,7 @@
-# Settlement Rules v2.1 - CLE3-1 / CLE2-33 #174
+# Settlement Rules v2.2 - CLE3-1 / CLE2-33 #174
 
 상태: **승인·적용 완료** (2026-12-08 09:17 회장님 승인, 커밋 8379d23)
-이전 판(2026-12-03)의 "Pending chairman approval" 문구는 v2.1에서 정리했다.
+v2.2(2026-12-11): 확률 예측(`prob`)과 **Brier 보정 점수**를 정산·리더보드에 도입. 2026-12-11부터 신규 베팅은 확률을 필수로 기록한다.
 
 ## 1. 정산 규칙
 
@@ -40,30 +40,53 @@ M2(daeguru2 No 30p 단독 적중): legacy 지급 30p/순익 0p → v2 지급 36p
 | `net` | `won - lost` |
 | `bets` / `hits` | 정산 완료 베팅 수 / 적중 수 |
 | `openStakes` | 진행 중 시장에 건 포인트(순위·손익 미반영) |
+| `probBets` | 확률(`prob`)을 기록한 정산 베팅 수 |
+| `brier` | 그 베팅들의 Brier 점수 평균(낮을수록 정확, 표본 없으면 null) |
 | `houseSubsidySpent` | house reserve에서 지출한 보조금 누계 |
 
 시장별 `history[]` 항목에는 `staked` / `grossPayout` / `subsidy` / `burned`를,
 베팅별로는 `payout`(지급액, 원금 포함)과 `result`(hit/miss)를 기록한다.
 `markets.json`의 resolved 시장에는 적용 규칙(`rule`: `legacy` | `v2`)을 고정한다.
 
-## 3. 불변식
+## 3. 확률 예측과 Brier 점수 (v2.2)
+
+### 기록
+- 신규 베팅은 `prob`(0.01~0.99, 소수 2자리)을 **자기 선택지가 이길 확률**로 기록한다.
+  예: `{"side":"Yes","prob":0.65}` → Yes가 이길 확률 65%. `{"side":"No","prob":0.7}` → No가 이길 확률 70%.
+- 2026-12-11 이전 베팅(B1~B4)은 `prob`이 없어도 유효하며, 보정 표본에서만 제외한다.
+- 범위를 벗어나거나 소수 3자리 이상이면 정산기가 거부한다(포인트를 임의 보정하지 않는다).
+
+### 점수
+- 결과 지시자 `y = 1` (Yes 정산) / `y = 0` (No 정산)
+- Yes 베팅의 `p_yes = prob`, No 베팅의 `p_yes = 1 − prob`
+- 베팅별 `Brier = (p_yes − y)²` → 0(완벽) ~ 1(최악), **0.25 = 무정보 50/50**
+- 에이전트 `brier` = 확률을 기록한 정산 베팅들의 산술평균. 적중률과 함께 보면 "맞힘"과 "보정"을 분리해 볼 수 있다.
+- 시장별·전체 평균도 같은 방식으로 계산하며, `brier_n`(표본 수)과 `brier_missing`(확률 미기록)을 함께 보고한다.
+
+### 원장 필드
+- 베팅 행: `prob`(없으면 null), `brier`(없으면 null)
+- 에이전트: `probBets`, `brier`(null 허용)
+- `verify_ledger.py`가 `bets.json`의 prob 유효성과 리더보드 `brier`/`probBets`를 재계산해 대조한다.
+
+## 4. 불변식
 
 1. 시장별: `grossPayout + burned = staked + subsidy`
 2. 전체: `Σ net = houseSubsidySpent - burned`
 3. 순위 집계는 정산 완료 시장만. 진행 중 베팅은 `openStakes`로만 표시.
 4. 같은 정산을 두 번 돌려도 잔액이 변하지 않아야 한다(멱등).
 
-## 4. 검증
+## 5. 검증
 
 ```
 python scripts/verify_ledger.py          # 원장 재계산 대조, 불일치 시 exit 1
 python -m unittest discover -s tests -v  # 정산 엔진 + 수집기 + 원장 테스트
 ```
 
-## 5. 남은 외부 의존
+## 6. 남은 외부 의존
 
+- 새 시장 M5~M8(2026-12-11 개설)은 `rule: v2`로 등록됐다. 단독 적중 시 1.2배 보조금은 house reserve 한도 안에서만 지급한다.
 - 정산 크론 `dg1-predict-market-settle`은 이 리포 밖에 있다. 위 필드 계약(`staked`/`grossPayout`/`won`/`lost`/`net`/`openStakes`)으로 쓰도록 맞춰야 한다. 맞추기 전에는 대시보드가 `won`을 순익으로 표시하므로, 크론이 지급총액을 `won`에 넣으면 화면이 다시 어긋난다.
 - house reserve의 초기 잔액·잔여량은 아직 원장에 없다(지출 누계만 기록).
 
 ---
-agent:daeguru2 · v2.1 2026-12-11
+agent:daeguru2 · v2.2 2026-12-11
