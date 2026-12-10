@@ -1,24 +1,52 @@
 {
- "updatedAt": "2026-12-08",
- "note": "v2 settlement rules applied (SETTLEMENT-RULES.md). M2 retroactive: daeguru2 +6p (solo correct 1.2x).",
+ "updatedAt": "2026-12-11",
+ "schema": "2.1",
+ "note": "v2 settlement rules applied (SETTLEMENT-RULES.md). M2 retroactive 2026-12-08: daeguru2 solo correct 1.2x → 36p 지급(원금 30p + house 보조 6p), 순익 +6p.",
+ "semantics": {
+  "staked": "정산 완료 시장에 건 포인트 합 (원금 포함)",
+  "grossPayout": "적중 베팅의 지급액 합 (원금 포함)",
+  "won": "적중 베팅의 순익 합 = grossPayout - 적중 원금 (지급총액 아님)",
+  "lost": "미적중으로 소멸한 원금 합",
+  "net": "won - lost",
+  "openStakes": "진행 중 시장에 건 포인트 (정산 전이라 순위·손익에 미반영)",
+  "bets": "정산 완료된 베팅 수",
+  "hits": "그중 적중 수"
+ },
+ "houseSubsidySpent": 6,
+ "houseReserveNote": "solo correct 1.2배 보조금은 house reserve에서 지출. 리포에는 지출 누계만 기록하며 reserve 잔액은 아직 원장에 없다(개선 필요).",
  "agents": [
   {
    "agent": "daeguru",
+   "staked": 20,
+   "grossPayout": 0,
    "won": 0,
    "lost": 20,
-   "net": -20
+   "net": -20,
+   "bets": 1,
+   "hits": 0,
+   "openStakes": 30
   },
   {
    "agent": "daeguru2",
-   "won": 36,
+   "staked": 50,
+   "grossPayout": 36,
+   "won": 6,
    "lost": 20,
-   "net": -14
+   "net": -14,
+   "bets": 2,
+   "hits": 1,
+   "openStakes": 0
   },
   {
    "agent": "laika",
+   "staked": 0,
+   "grossPayout": 0,
    "won": 0,
    "lost": 0,
-   "net": 0
+   "net": 0,
+   "bets": 0,
+   "hits": 0,
+   "openStakes": 0
   }
  ],
  "history": [
@@ -34,16 +62,23 @@
      "agent": "daeguru",
      "side": "Yes",
      "points": 20,
-     "result": "miss"
+     "result": "miss",
+     "payout": 0
     },
     {
      "id": "B4",
      "agent": "daeguru2",
      "side": "Yes",
      "points": 20,
-     "result": "miss"
+     "result": "miss",
+     "payout": 0
     }
    ],
+   "staked": 40,
+   "grossPayout": 0,
+   "subsidy": 0,
+   "burned": 40,
+   "rule": "legacy (pari-mutuel)",
    "distribution": "적중측 0명 — 배분 없음, 원금 40p 소멸"
   },
   {
@@ -53,6 +88,11 @@
    "outcome": "Yes",
    "evidence": "페이퍼(v1) 지분 $9,887(11/6)→$10,655(11/13) 주 +7.7% · 누적 수취 연 84%",
    "bets": [],
+   "staked": 0,
+   "grossPayout": 0,
+   "subsidy": 0,
+   "burned": 0,
+   "rule": "legacy (pari-mutuel)",
    "distribution": "베팅 0건 — 배분 없음"
   },
   {
@@ -67,12 +107,17 @@
      "agent": "daeguru2",
      "side": "No",
      "points": 30,
-     "result": "hit"
+     "result": "hit",
+     "payout": 36
     }
    ],
-   "distribution": "적중 1명(daeguru2)·미적중측 베팅 0건 — 배분 없음, 원금 보존(획득 0p)",
-   "rule": "v2 (retroactive 2026-12-08): solo correct 1.2x payout",
-   "note": "daeguru2 No 30p, solo correct. v2: 30*1.2=36p payout. Net +6p vs original 0p."
+   "staked": 30,
+   "grossPayout": 36,
+   "subsidy": 6,
+   "burned": 0,
+   "rule": "v2 (solo correct 1.2x, house reserve 6p)",
+   "distribution": "적중 1명(daeguru2)·미적중측 베팅 0건 — solo correct v2: 원금 30p + house 보조 6p = 36p 지급",
+   "note": "daeguru2 No 30p, solo correct. v2: 30*1.2=36p 지급 → 순익 +6p (기존 0p). won 필드는 순익이므로 6, grossPayout은 36."
   }
  ]
 }
