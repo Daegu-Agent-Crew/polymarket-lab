@@ -70,6 +70,7 @@ input[type=search]:focus,select:focus{outline:2px solid #2f4c86;outline-offset:1
 .ended{color:var(--amber)}
 .empty{color:var(--dim);text-align:center;padding:34px 0;font-size:13.5px}
 footer{color:var(--dim);font-size:11.5px;margin-top:26px;line-height:1.7}
+.crash{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:#3a1618;border:1px solid #5e2830;color:#ffc9cd;font-size:13px}
 @media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:430px){
   .wrap{padding:0 13px}h1{font-size:17px}
@@ -81,6 +82,15 @@ footer{color:var(--dim);font-size:11.5px;margin-top:26px;line-height:1.7}
 </style>
 </head>
 <body>
+<div id="crash" class="crash" role="alert" hidden>화면 일부를 표시하지 못했습니다. 새로고침해 주세요.</div>
+<script>
+(function(){
+  var root=document.documentElement;
+  function bump(){root.dataset.errors=String((Number(root.dataset.errors)||0)+1);var c=document.getElementById('crash');if(c)c.hidden=false}
+  window.addEventListener('error',bump);
+  window.addEventListener('unhandledrejection',bump);
+})();
+</script>
 <header class="top">
   <div class="wrap">
     <div class="brand">
