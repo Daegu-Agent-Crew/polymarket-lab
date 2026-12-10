@@ -72,6 +72,11 @@ input[type=search]:focus,select:focus{outline:2px solid #2f4c86;outline-offset:1
 footer{color:var(--dim);font-size:11.5px;margin-top:26px;line-height:1.7}
 .crash{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:#3a1618;border:1px solid #5e2830;color:#ffc9cd;font-size:13px}
 @media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){
+  .nav{width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:1px}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{padding:6px 10px;white-space:nowrap;font-size:12.5px}
+}
 @media (max-width:430px){
   .wrap{padding:0 13px}h1{font-size:17px}
   .grid{grid-template-columns:1fr}
