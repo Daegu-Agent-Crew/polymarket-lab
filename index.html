@@ -253,17 +253,17 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
     return (n>0?'+':'')+s+'p';
   }
   function signClass(n){return n>0?'pos':(n<0?'neg':'zero')}
+  function kparts(d, opts){
+    var o={};
+    new Intl.DateTimeFormat('en-GB',Object.assign({timeZone:KST},opts)).formatToParts(d).forEach(function(p){o[p.type]=p.value});
+    return o;
+  }
   function dateKst(iso){
     if(!iso)return '–';
     var d=new Date(String(iso).length<=10?iso+'T00:00:00+09:00':iso);
     if(isNaN(d))return String(iso);
-    return new Intl.DateTimeFormat('ko-KR',{timeZone:KST,month:'2-digit',day:'2-digit'}).format(d);
-  }
-  function dateTimeKst(iso){
-    if(!iso)return '–';
-    var d=new Date(iso);
-    if(isNaN(d))return String(iso);
-    return new Intl.DateTimeFormat('ko-KR',{timeZone:KST,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(d);
+    var p=kparts(d,{month:'2-digit',day:'2-digit'});
+    return p.month+'.'+p.day;
   }
   function todayKst(){
     var parts=new Intl.DateTimeFormat('en-CA',{timeZone:KST,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
@@ -316,13 +316,18 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
   function renderBoard(){
     var b=state.board;
     if(!b||!b.agents)return;
-    var agents=b.agents.slice().sort(function(x,y){return (y.net-x.net)||(y.staked-x.staked)});
+    var agents=b.agents.slice().sort(function(x,y){
+      var bx=Number(x.bets||0),by=Number(y.bets||0);
+      if((bx>0)!==(by>0))return bx>0?-1:1; // 정산 베팅이 있는 에이전트 먼저
+      return (y.net-x.net)||(y.staked-x.staked)||String(x.agent).localeCompare(String(y.agent));
+    });
     var rows=agents.map(function(a,i){
       var bets=Number(a.bets||0),hits=Number(a.hits||0);
       var rate=bets?Math.round(hits/bets*100):0;
       var roi=a.staked?Math.round(a.net/a.staked*100):0;
-      return '<div class="brow'+(i===0?' first':'')+'">'
-        +'<div class="rank">'+(['🥇','🥈','🥉'][i]||(i+1))+'</div>'
+      var medal=bets>0?(['🥇','🥈','🥉'][i]||(i+1)):'–';
+      return '<div class="brow'+(i===0&&bets>0?' first':'')+'">'
+        +'<div class="rank">'+medal+'</div>'
         +'<div class="who"><b>'+esc(a.agent)+'</b><small>'+bets+'전 '+hits+'승'+(Number(a.openStakes)?' · 진행 중 '+a.openStakes+'p':'')+'</small></div>'
         +'<div class="metric hit"><span class="mlab">적중률</span><span class="hbar"><i style="width:'+rate+'%"></i></span>'+rate+'%</div>'
         +'<div class="metric"><span class="mlab">순익</span><b class="'+signClass(a.net)+'">'+fmtP(a.net)+'</b></div>'

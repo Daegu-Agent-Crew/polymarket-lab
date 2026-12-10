@@ -160,8 +160,9 @@ footer{color:var(--dim);font-size:11.5px;margin-top:26px;line-height:1.7}
   function endText(m){
     var d=endDt(m);
     if(!d)return '마감 –';
-    var s=new Intl.DateTimeFormat('ko-KR',{timeZone:KST,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(d);
-    return '마감 '+s;
+    var p={};
+    new Intl.DateTimeFormat('en-GB',{timeZone:KST,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d).forEach(function(x){p[x.type]=x.value});
+    return '마감 '+p.month+'.'+p.day+' '+p.hour+':'+p.minute;
   }
   function relTime(iso){
     var d=new Date(iso);
@@ -224,7 +225,7 @@ footer{color:var(--dim);font-size:11.5px;margin-top:26px;line-height:1.7}
       if(d&&!isEnded(m)&&d.getTime()-Date.now()<86400000)soon++;
     });
     var tiles=[
-      {k:'활성 마켓',v:ms.length,s:'24h 거래량 상위'},
+      {k:'표시 마켓',v:ms.length,s:'24h 거래량 상위 · 마감 포함'},
       {k:'24h 거래량 합',v:money(v24),s:'표시 마켓 합계'},
       {k:'총 거래량 합',v:money(vt),s:'누적'},
       {k:'24h 내 마감',v:soon,s:'곧 끝나는 마켓'}
@@ -280,7 +281,7 @@ footer{color:var(--dim);font-size:11.5px;margin-top:26px;line-height:1.7}
         raw.count=Number(d.count)||raw.markets.length;
         if(!raw.markets.length){throw new Error('마켓 데이터가 비어 있습니다')}
         var age=raw.fetchedAt?(Date.now()-new Date(raw.fetchedAt).getTime())/3600000:Infinity;
-        var when=raw.fetchedAt?new Intl.DateTimeFormat('ko-KR',{timeZone:KST,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(raw.fetchedAt)):'–';
+        var when=raw.fetchedAt?(function(){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:KST,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date(raw.fetchedAt)).forEach(function(x){p[x.type]=x.value});return p.month+'.'+p.day+' '+p.hour+':'+p.minute})():'–';
         if(age>6){
           meta.className='status warn';
           meta.textContent='동기화 지연 — 마지막 갱신 '+when+' KST ('+relTime(raw.fetchedAt)+'). sync.yml 실행 상태를 확인하세요.';
