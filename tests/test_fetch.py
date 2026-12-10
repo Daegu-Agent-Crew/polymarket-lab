@@ -116,6 +116,25 @@ class BuildRowsTests(unittest.TestCase):
         self.assertEqual(rows[0]["slug"], "m9")
 
 
+class DeltaTests(unittest.TestCase):
+    def test_delta_in_percentage_points(self):
+        rows = f.build_rows(markets=[market(outcomePrices='["0.62", "0.38"]')], now=NOW,
+                            previous={"will-x": {"prob": 55.0, "label": "Yes"}})
+        self.assertEqual(rows[0]["prevProb"], 55.0)
+        self.assertAlmostEqual(rows[0]["delta"], 7.0)
+
+    def test_delta_skipped_when_primary_label_changed(self):
+        rows = f.build_rows(markets=[market(outcomePrices='["0.62", "0.38"]')], now=NOW,
+                            previous={"will-x": {"prob": 40.0, "label": "No"}})
+        self.assertIsNone(rows[0]["delta"])
+        self.assertEqual(rows[0]["prevProb"], 40.0)
+
+    def test_delta_none_without_previous_probability(self):
+        rows = f.build_rows(markets=[market()], now=NOW, previous={})
+        self.assertIsNone(rows[0]["delta"])
+        self.assertIsNone(rows[0]["prevProb"])
+
+
 class RunTests(unittest.TestCase):
     def test_failure_does_not_clobber_existing_snapshot(self):
         with tempfile.TemporaryDirectory() as td:
@@ -134,6 +153,23 @@ class RunTests(unittest.TestCase):
                 f.fetch_json = original
             self.assertEqual(code, 2)
             self.assertEqual(json.loads(out.read_text(encoding="utf-8"))["markets"][0]["question"], "keep me")
+
+    def test_run_records_previous_snapshot_and_delta(self):
+        events = [{"title": "E", "tags": [{"label": "Crypto"}], "markets": [market(outcomePrices='["0.62", "0.38"]')]}]
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / "data.json"
+            out.write_text(json.dumps({"fetchedAt": "2026-12-10T00:00:00Z",
+                                       "markets": [{"slug": "will-x", "prob": 50.0, "probLabel": "Yes"}]}))
+            original = f.fetch_json
+            f.fetch_json = lambda *a, **k: events
+            try:
+                code = f.run(out, now=NOW)
+            finally:
+                f.fetch_json = original
+            self.assertEqual(code, 0)
+            payload = json.loads(out.read_text(encoding="utf-8"))
+            self.assertEqual(payload["previousFetchedAt"], "2026-12-10T00:00:00Z")
+            self.assertAlmostEqual(payload["markets"][0]["delta"], 12.0)
 
     def test_success_writes_payload(self):
         events = [{"title": "E", "tags": [{"label": "Crypto"}], "markets": [market()]}]

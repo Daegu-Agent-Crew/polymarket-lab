@@ -231,8 +231,8 @@ def _usable(market, now):
     return True
 
 
-def build_rows(events=None, markets=None, now=None, limit=DEFAULT_LIMIT):
-    """이벤트(권장) 또는 마켓 목록 → 24h 거래량 상위 limit 행."""
+def build_rows(events=None, markets=None, now=None, limit=DEFAULT_LIMIT, previous=None):
+    """이벤트(권장) 또는 마켓 목록 → 24h 거래량 상위 limit 행 (+직전 대비 delta)."""
     now = now or datetime.now(timezone.utc)
     rows = []
     if events:
@@ -255,7 +255,41 @@ def build_rows(events=None, markets=None, now=None, limit=DEFAULT_LIMIT):
         if key not in best or row["vol24h"] > best[key]["vol24h"]:
             best[key] = row
     ordered = sorted(best.values(), key=lambda r: (-r["vol24h"], r["question"]))
-    return ordered[:limit]
+    return [attach_delta(row, previous) for row in ordered[:limit]]
+
+
+def load_previous(path):
+    """직전 data.json → (fetchedAt, {slug: {prob, label}}). 없거나 깨지면 (None, {})."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            doc = json.load(fh)
+    except (OSError, ValueError):
+        return None, {}
+    index = {}
+    for market in doc.get("markets") or []:
+        if not isinstance(market, dict):
+            continue
+        slug = market.get("slug")
+        prob = market.get("prob")
+        if slug and isinstance(prob, (int, float)):
+            index[slug] = {"prob": float(prob), "label": market.get("probLabel")}
+    return doc.get("fetchedAt"), index
+
+
+def attach_delta(row, previous):
+    """직전 스냅샷 대비 대표 확률 변화(퍼센트포인트). 라벨이 바뀌면 None."""
+    entry = (previous or {}).get(row.get("slug"))
+    row["prevProb"] = None
+    row["delta"] = None
+    if not entry or row.get("prob") is None:
+        return row
+    row["prevProb"] = entry["prob"]
+    old_label = entry.get("label")
+    new_label = row.get("probLabel")
+    if old_label and new_label and old_label != new_label:
+        return row
+    row["delta"] = round(row["prob"] - entry["prob"], 2)
+    return row
 
 
 def write_atomic(path, payload):
@@ -269,10 +303,17 @@ def write_atomic(path, payload):
     os.replace(tmp, path)
 
 
-def run(out_path, limit=DEFAULT_LIMIT, timeout=30, retries=3, now=None):
-    """data.json 생성. 성공 0, 데이터 없음 2 (기존 파일 보존)."""
+def run(out_path, limit=DEFAULT_LIMIT, timeout=30, retries=3, now=None, previous_path=None):
+    """data.json 생성. 성공 0, 데이터 없음 2 (기존 파일 보존).
+
+    직전 스냅샷(previous_path 또는 기존 out_path)과 대표 확률을 비교해
+    prevProb/delta(퍼센트포인트)를 붙인다. 3시간 주기 변화 레이더의 입력.
+    """
     now = now or datetime.now(timezone.utc)
     errors = []
+    previous_at, previous = load_previous(previous_path or out_path)
+    if previous_path and not previous:
+        print("[warn] previous snapshot not readable:", previous_path)
     events_url = (
         "%s?limit=40&closed=false&include_tags=true&order=volume24hr&ascending=false"
         % EVENTS_URL
@@ -285,7 +326,7 @@ def run(out_path, limit=DEFAULT_LIMIT, timeout=30, retries=3, now=None):
     rows = []
     try:
         events = fetch_json(events_url, timeout=timeout, retries=retries)
-        rows = build_rows(events=events, now=now, limit=limit)
+        rows = build_rows(events=events, now=now, limit=limit, previous=previous)
         print("[source] events → %d rows" % len(rows))
     except FetchError as exc:
         errors.append(str(exc))
@@ -294,7 +335,7 @@ def run(out_path, limit=DEFAULT_LIMIT, timeout=30, retries=3, now=None):
     if not rows:
         try:
             markets = fetch_json(markets_url, timeout=timeout, retries=retries)
-            rows = build_rows(markets=markets, now=now, limit=limit)
+            rows = build_rows(markets=markets, now=now, limit=limit, previous=previous)
             print("[source] markets fallback → %d rows" % len(rows))
         except FetchError as exc:
             errors.append(str(exc))
@@ -310,6 +351,7 @@ def run(out_path, limit=DEFAULT_LIMIT, timeout=30, retries=3, now=None):
         "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "gamma-api.polymarket.com",
         "count": len(rows),
+        "previousFetchedAt": previous_at,
         "markets": rows,
     }
     write_atomic(out_path, payload)
@@ -324,8 +366,10 @@ def main(argv=None):
     parser.add_argument("--limit", type=int, default=DEFAULT_LIMIT)
     parser.add_argument("--timeout", type=float, default=30)
     parser.add_argument("--retries", type=int, default=3)
+    parser.add_argument("--previous", default=None, help="직전 스냅샷 경로 (기본: --out 파일)")
     args = parser.parse_args(argv)
-    return run(args.out, limit=args.limit, timeout=args.timeout, retries=args.retries)
+    return run(args.out, limit=args.limit, timeout=args.timeout, retries=args.retries,
+               previous_path=args.previous)
 
 
 if __name__ == "__main__":

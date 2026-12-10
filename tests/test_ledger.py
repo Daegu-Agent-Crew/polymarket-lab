@@ -18,7 +18,55 @@ def docs():
     return load("markets.json"), load("bets.json"), load("leaderboard.json")
 
 
+def synthetic():
+    markets = {"markets": [
+        {"id": "X1", "question": "q", "status": "resolved", "outcome": "Yes",
+         "rule": "legacy", "resolves": "2026-12-01"}]}
+    bets = {"bets": [
+        {"id": "A", "market": "X1", "agent": "a", "side": "Yes", "points": 10, "prob": 0.8, "ts": "2026-11-07"},
+        {"id": "B", "market": "X1", "agent": "b", "side": "No", "points": 10, "prob": 0.7, "ts": "2026-11-07"}]}
+    board = {
+        "houseSubsidySpent": 0,
+        "agents": [
+            {"agent": "a", "staked": 10, "grossPayout": 20, "won": 10, "lost": 0, "net": 10,
+             "bets": 1, "hits": 1, "openStakes": 0, "probBets": 1, "brier": 0.04},
+            {"agent": "b", "staked": 10, "grossPayout": 0, "won": 0, "lost": 10, "net": -10,
+             "bets": 1, "hits": 0, "openStakes": 0, "probBets": 1, "brier": 0.49}],
+        "history": [{
+            "market": "X1", "outcome": "Yes", "subsidy": 0, "grossPayout": 20,
+            "bets": [{"id": "A", "side": "Yes", "points": 10, "result": "hit", "payout": 20},
+                     {"id": "B", "side": "No", "points": 10, "result": "miss", "payout": 0}]}],
+    }
+    return markets, bets, board
+
+
 class LedgerTests(unittest.TestCase):
+    def test_brier_aggregate_matches_bets(self):
+        report = v.verify(*synthetic())
+        self.assertEqual(report["issues"], [])
+        self.assertAlmostEqual(report["agents"]["a"]["brier"], 0.04)
+        self.assertAlmostEqual(report["agents"]["b"]["brier"], 0.49)
+        self.assertAlmostEqual(report["summary"]["brier"], 0.265)
+        self.assertEqual(report["summary"]["brierN"], 2)
+
+    def test_brier_mismatch_is_flagged(self):
+        markets, bets, board = synthetic()
+        board["agents"][0]["brier"] = 0.4
+        report = v.verify(markets, bets, board)
+        self.assertTrue(any("a brier" in issue for issue in report["issues"]))
+
+    def test_invalid_prob_is_flagged(self):
+        markets, bets, board = synthetic()
+        bets["bets"][0]["prob"] = 1.2
+        report = v.verify(markets, bets, board)
+        self.assertTrue(any("invalid prob" in issue for issue in report["issues"]))
+
+    def test_missing_brier_field_is_flagged(self):
+        markets, bets, board = synthetic()
+        del board["agents"][0]["brier"]
+        report = v.verify(markets, bets, board)
+        self.assertTrue(any("missing field brier" in issue for issue in report["issues"]))
+
     def test_repo_ledger_is_consistent(self):
         report = v.verify(*docs())
         self.assertEqual(report["issues"], [])

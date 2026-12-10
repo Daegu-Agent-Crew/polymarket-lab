@@ -3,7 +3,10 @@ from pathlib import Path
 import unittest
 spec=importlib.util.spec_from_file_location('settle',Path(__file__).resolve().parents[1]/'scripts/simulate_settlement.py')
 m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
-def bet(id='B3',side='No',points=30):return dict(id=id,agent=id,market='M2',side=side,points=points)
+def bet(id='B3',side='No',points=30,prob=None):
+    b=dict(id=id,agent=id,market='M2',side=side,points=points)
+    if prob is not None:b['prob']=prob
+    return b
 class SettlementTests(unittest.TestCase):
     def test_m2_legacy_preserves_principal(self):
         r=m.settle([bet()],'M2','No')['rows'][0]
@@ -44,6 +47,31 @@ class SettlementTests(unittest.TestCase):
         self.assertEqual(r['rows'][0]['gross_payout_cents'],3603)
     def test_solo_floor_without_reserve_fails(self):
         with self.assertRaises(ValueError):m.settle([bet()],'M2','No','solo-floor-v1')
+    def test_brier_scores_both_sides(self):
+        r=m.settle([bet('a','Yes',10,0.9),bet('b','No',10,0.8)],'M2','Yes')
+        rows={x['bet']:x for x in r['rows']}
+        self.assertAlmostEqual(rows['a']['brier'],0.01)
+        self.assertAlmostEqual(rows['b']['brier'],0.64)
+        self.assertAlmostEqual(r['brier'],0.325)
+        self.assertEqual('prob' in rows['a'],True)
+        self.assertEqual(r['brier_n'],2)
+        self.assertEqual(r['brier_missing'],0)
+    def test_brier_complement_for_no_bet(self):
+        r=m.settle([bet('a','No',10,0.75)],'M2','No')
+        self.assertAlmostEqual(r['rows'][0]['brier'],0.0625)
+    def test_legacy_bets_without_prob_are_excluded(self):
+        r=m.settle([bet('a','Yes',10),bet('b','Yes',10,0.6)],'M2','Yes')
+        rows={x['bet']:x for x in r['rows']}
+        self.assertIsNone(rows['a']['brier'])
+        self.assertEqual(r['brier_n'],1)
+        self.assertEqual(r['brier_missing'],1)
+        self.assertAlmostEqual(r['brier'],0.16)
+    def test_invalid_probabilities_rejected(self):
+        for v in [0,1,0.001,1.5,-0.2,'abc','NaN',True]:
+            with self.assertRaises(ValueError):m.settle([bet(prob=v)],'M2','No')
+    def test_probability_precision_limit(self):
+        self.assertEqual(m.probability('0.65'),0.65)
+        with self.assertRaises(ValueError):m.probability(0.333)
     def test_two_sided_winner_gets_losing_pool(self):
         r=m.settle([bet('a','No',10),bet('b','Yes',30)],'M2','No')
         row=r['rows'][0]

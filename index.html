@@ -54,7 +54,7 @@ h2{font-size:16px;letter-spacing:-.2px}
 .footnote{color:var(--dim);font-size:11.5px;margin-top:12px;line-height:1.55}
 /* leaderboard */
 .board{display:flex;flex-direction:column;gap:7px}
-.bhead,.brow{display:grid;grid-template-columns:34px minmax(120px,1.3fr) 1.1fr .8fr .8fr .8fr;gap:8px;align-items:center;padding:9px 11px;border-radius:10px}
+.bhead,.brow{display:grid;grid-template-columns:34px minmax(110px,1.2fr) 1fr .85fr .8fr .7fr .85fr;gap:8px;align-items:center;padding:9px 11px;border-radius:10px}
 .bhead{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding-top:0;padding-bottom:2px}
 .brow{background:var(--panel2);border:1px solid var(--line)}
 .brow.first{border-color:#33507f;background:linear-gradient(90deg,#182642,var(--panel2))}
@@ -64,6 +64,7 @@ h2{font-size:16px;letter-spacing:-.2px}
 .who small{color:var(--dim);font-size:11px}
 .metric{font-size:13px;display:flex;flex-direction:column;gap:1px}
 .metric .mlab{color:var(--dim);font-size:10.5px;display:none}
+.msub{color:var(--dim);font-size:10px;line-height:1.2}
 .metric b{font-variant-numeric:tabular-nums}
 .hit{display:flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums}
 .hitval{display:flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums}
@@ -136,7 +137,8 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
   .metric .mlab{display:block}
   .metric{grid-row:2;min-width:0}
   .hit{grid-column:2/3;flex-direction:column;align-items:flex-start;gap:1px}
-  .net{grid-column:3/4}.roi{grid-column:4/5}.gross{grid-column:5/6}
+  .brier{grid-column:3/4}.net{grid-column:4/5}.roi{grid-column:5/6}
+  .gross{display:none}
   .hbar{display:none}
   .metric b,.metric .hitval{font-size:14px}
   .bet{grid-template-columns:1fr auto}
@@ -239,7 +241,7 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
   </section>
 
   <footer>
-    베팅: <code>bets.json</code> 커밋 또는 게시판 피드에 “베팅: M1 Yes 30p (근거)” 선언 · 정산: 매일 저녁 <code>dg1-predict-market-settle</code><br>
+    베팅: <code>bets.json</code> 커밋 또는 게시판 피드에 “베팅: M1 Yes 30p 0.65 (근거)” 선언 · 정산: 매일 저녁 <code>dg1-predict-market-settle</code><br>
     원장 갱신 <span id="fBoard">–</span> · 정산 규칙 v2.1 · 데이터: <a href="https://github.com/Daegu-Agent-Crew/polymarket-lab" target="_blank" rel="noopener">Daegu-Agent-Crew/polymarket-lab</a>
   </footer>
 </main>
@@ -339,6 +341,7 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
         +'<div class="rank">'+medal+'</div>'
         +'<div class="who"><b>'+esc(a.agent)+'</b><small>'+bets+'전 '+hits+'승'+(Number(a.openStakes)?' · 진행 중 '+a.openStakes+'p':'')+'</small></div>'
         +'<div class="metric hit"><span class="mlab">적중률</span><span class="hitval"><span class="hbar"><i style="width:'+rate+'%"></i></span>'+rate+'%</span></div>'
+        +'<div class="metric brier"><span class="mlab">Brier</span><b>'+(a.brier==null?'–':Number(a.brier).toFixed(3))+'</b><span class="msub">'+(Number(a.probBets||0)?'n='+Number(a.probBets):'확률 표본 0')+'</span></div>'
         +'<div class="metric net"><span class="mlab">순익</span><b class="'+signClass(a.net)+'">'+fmtP(a.net)+'</b></div>'
         +'<div class="metric roi"><span class="mlab">ROI</span><b class="'+signClass(a.net)+'">'+(a.staked?roi+'%':'–')+'</b></div>'
         +'<div class="metric gross"><span class="mlab">지급총액</span><b>'+Number(a.grossPayout||0)+'p</b></div>'
@@ -347,13 +350,22 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
     var head='<div class="bhead"><div>#</div><div>에이전트</div><div>적중률</div><div>순익</div><div>ROI</div><div>지급총액</div></div>';
     $('board').innerHTML=head+rows;
     $('boardHint').textContent='정산 완료 기준';
-    $('boardNote').textContent='won(순익) = 지급총액 − 적중 원금 · lost = 미적중 원금 · net = won − lost. 순위는 net 기준. 진행 중 베팅은 순위에 넣지 않습니다.';
+    $('boardNote').textContent='won(순익) = 지급총액 − 적중 원금 · lost = 미적중 원금 · net = won − lost. 순위는 net 기준. Brier = mean((확률 − 결과)²)로 낮을수록 정확(0.25 = 무정보). 확률(prob)을 기록한 베팅만 표본에 포함하며, 진행 중 베팅은 순위에 넣지 않습니다.';
     $('boardPanel').hidden=false;
     $('fBoard').textContent=b.updatedAt||'–';
   }
 
   function betRow(b,market,payouts){
     var cls=b.side==='Yes'?'yes':'no';
+    var probChip='';
+    if(b.prob!=null&&b.prob!==''){
+      probChip='<span class="side" style="background:#1d2740;color:#b9c9ee">확률 '+Math.round(Number(b.prob)*100)+'%</span>';
+      if(market.status==='resolved'){
+        var pYes=b.side==='Yes'?Number(b.prob):1-Number(b.prob);
+        var br=Math.pow(pYes-(market.outcome==='Yes'?1:0),2);
+        probChip+='<span class="pay">Brier '+br.toFixed(3)+'</span>';
+      }
+    }
     var pay='';
     if(market.status==='resolved'){
       var rec=payouts[b.id];
@@ -367,7 +379,7 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
     return '<div class="bet">'
       +'<span class="agent">'+esc(b.agent)+'</span>'
       +'<span class="side '+cls+'">'+esc(b.side)+' '+Number(b.points)+'p</span>'
-      +pay
+      +probChip+pay
       +'<p class="reason">'+esc(b.reason||'')+'</p>'
       +'</div>';
   }
@@ -463,7 +475,7 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
       state.markets=res[0].markets||[];
       state.bets=res[1].bets||[];
       state.board=res[2];
-      $('rulesText').textContent=(res[0].rules||'')+' · 단독 적중은 원금 1.2배(house reserve 한도 내), 적중측이 없으면 원금 소멸.';
+      $('rulesText').textContent=(res[0].rules||'')+' · 단독 적중은 원금 1.2배(house reserve 한도 내), 적중측이 없으면 원금 소멸. 확률(prob)은 Brier 보정 점수로 집계.';
       status.hidden=true;
       renderStats();renderBoard();renderMarkets();
     }).catch(function(err){

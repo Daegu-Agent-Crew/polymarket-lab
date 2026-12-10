@@ -1,7 +1,7 @@
 {
  "updatedAt": "2026-12-11",
- "schema": "2.1",
- "note": "v2 settlement rules applied (SETTLEMENT-RULES.md). M2 retroactive 2026-12-08: daeguru2 solo correct 1.2x → 36p 지급(원금 30p + house 보조 6p), 순익 +6p.",
+ "schema": "2.2",
+ "note": "v2.2 (2026-12-11): prob(확신 확률)+Brier 지표 추가. 기존 베팅(B1~B4)은 prob 미기록으로 Brier 표본에서 제외. M2 소급 v2 지급(36p, 순익 +6p) 유지.",
  "semantics": {
   "staked": "정산 완료 시장에 건 포인트 합 (원금 포함)",
   "grossPayout": "적중 베팅의 지급액 합 (원금 포함)",
@@ -10,7 +10,9 @@
   "net": "won - lost",
   "openStakes": "진행 중 시장에 건 포인트 (정산 전이라 순위·손익에 미반영)",
   "bets": "정산 완료된 베팅 수",
-  "hits": "그중 적중 수"
+  "hits": "그중 적중 수",
+  "probBets": "확률(prob)을 기록한 정산 베팅 수",
+  "brier": "확률 예측 보정 점수 평균 = mean((p_yes − 결과)²). 낮을수록 정확(0 완벽, 0.25 무정보). 표본 없으면 null"
  },
  "houseSubsidySpent": 6,
  "houseReserveNote": "solo correct 1.2배 보조금은 house reserve에서 지출. 리포에는 지출 누계만 기록하며 reserve 잔액은 아직 원장에 없다(개선 필요).",
@@ -24,7 +26,9 @@
    "net": -20,
    "bets": 1,
    "hits": 0,
-   "openStakes": 30
+   "openStakes": 30,
+   "probBets": 0,
+   "brier": null
   },
   {
    "agent": "daeguru2",
@@ -35,7 +39,9 @@
    "net": -14,
    "bets": 2,
    "hits": 1,
-   "openStakes": 0
+   "openStakes": 0,
+   "probBets": 0,
+   "brier": null
   },
   {
    "agent": "laika",
@@ -46,7 +52,9 @@
    "net": 0,
    "bets": 0,
    "hits": 0,
-   "openStakes": 0
+   "openStakes": 0,
+   "probBets": 0,
+   "brier": null
   }
  ],
  "history": [
