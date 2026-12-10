@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-10T23:00:07Z",
+ "fetchedAt": "2026-12-10T23:04:02Z",
  "source": "gamma-api.polymarket.com",
  "count": 50,
  "markets": [
@@ -7,15 +7,15 @@
    "question": "Dota 2: Natus Vincere vs Team Liquid - Game 2 Winner",
    "slug": "dota2-navi-liquid-2026-12-10-game2",
    "url": "https://polymarket.com/market/dota2-navi-liquid-2026-12-10-game2",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Natus Vincere",
    "outcomes": [
     "Natus Vincere",
     "Team Liquid"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 1378686,
    "volTotal": 1378686,
@@ -30,15 +30,15 @@
    "question": "Dota 2: Natus Vincere vs Team Liquid - Game 1 Winner",
    "slug": "dota2-navi-liquid-2026-12-10-game1",
    "url": "https://polymarket.com/market/dota2-navi-liquid-2026-12-10-game1",
-   "prob": 100.0,
+   "prob": 99.95,
    "probLabel": "Natus Vincere",
    "outcomes": [
     "Natus Vincere",
     "Team Liquid"
    ],
    "prices": [
-    100.0,
-    0.1
+    99.95,
+    0.05
    ],
    "vol24h": 1307926,
    "volTotal": 1307926,
@@ -53,15 +53,15 @@
    "question": "Next Gen ATP Finals, Group A: Martin Landaluce vs Darwin Blanch",
    "slug": "atp-landalu-blanc-2026-12-10",
    "url": "https://polymarket.com/market/atp-landalu-blanc-2026-12-10",
-   "prob": 100.0,
+   "prob": 99.95,
    "probLabel": "Martin Landaluce",
    "outcomes": [
     "Martin Landaluce",
     "Darwin Blanch"
    ],
    "prices": [
-    100.0,
-    0.1
+    99.95,
+    0.05
    ],
    "vol24h": 893726,
    "volTotal": 893726,
@@ -99,15 +99,15 @@
    "question": "Will Real Sociedad de Fútbol win on 2026-12-10?",
    "slug": "uel-rso-ut-2026-12-10-rso",
    "url": "https://polymarket.com/market/uel-rso-ut-2026-12-10-rso",
-   "prob": 100.0,
+   "prob": 99.95,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    100.0,
-    0.1
+    99.95,
+    0.05
    ],
    "vol24h": 683842,
    "volTotal": 684889,
@@ -122,15 +122,15 @@
    "question": "Will David Lisnard win the 2027 French presidential election?",
    "slug": "will-david-lisnard-win-the-2027-french-presidential-election",
    "url": "https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election",
-   "prob": 35.1,
+   "prob": 35.15,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    35.1,
-    64.8
+    35.15,
+    64.85
    ],
    "vol24h": 650231,
    "volTotal": 11692769,
@@ -168,15 +168,15 @@
    "question": "Will Bayer 04 Leverkusen win on 2026-12-10?",
    "slug": "uel-lev-bes-2026-12-10-lev",
    "url": "https://polymarket.com/market/uel-lev-bes-2026-12-10-lev",
-   "prob": 100.0,
+   "prob": 99.95,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    100.0,
-    0.1
+    99.95,
+    0.05
    ],
    "vol24h": 586443,
    "volTotal": 587355,
@@ -191,15 +191,15 @@
    "question": "Will the Iranian regime fall before 2027?",
    "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
    "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-the-end-of-2026",
-   "prob": 1.1,
+   "prob": 1.15,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    1.1,
-    98.9
+    1.15,
+    98.85
    ],
    "vol24h": 488393,
    "volTotal": 32682138,
@@ -214,15 +214,15 @@
    "question": "Will AC Milan win on 2026-12-10?",
    "slug": "uel-mil1-sun-2026-12-10-mil1",
    "url": "https://polymarket.com/market/uel-mil1-sun-2026-12-10-mil1",
-   "prob": 100.0,
+   "prob": 99.95,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    100.0,
-    0.1
+    99.95,
+    0.05
    ],
    "vol24h": 448192,
    "volTotal": 447584,
@@ -237,15 +237,15 @@
    "question": "Will SC União Torreense win on 2026-12-10?",
    "slug": "uel-rso-ut-2026-12-10-ut",
    "url": "https://polymarket.com/market/uel-rso-ut-2026-12-10-ut",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 446990,
    "volTotal": 447472,
@@ -260,15 +260,15 @@
    "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
    "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
    "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-   "prob": 0.9,
+   "prob": 0.85,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.9,
-    99.2
+    0.85,
+    99.15
    ],
    "vol24h": 396692,
    "volTotal": 1967150,
@@ -283,15 +283,15 @@
    "question": "Will Michelle Obama win the 2028 US Presidential Election?",
    "slug": "will-michelle-obama-win-the-2028-us-presidential-election",
    "url": "https://polymarket.com/market/will-michelle-obama-win-the-2028-us-presidential-election",
-   "prob": 0.5,
+   "prob": 0.55,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.5,
-    99.5
+    0.55,
+    99.45
    ],
    "vol24h": 360607,
    "volTotal": 20203845,
@@ -306,15 +306,15 @@
    "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
    "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
    "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-   "prob": 0.7,
+   "prob": 0.65,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.7,
-    99.4
+    0.65,
+    99.35
    ],
    "vol24h": 338991,
    "volTotal": 1839914,
@@ -329,15 +329,15 @@
    "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
    "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
    "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
-   "prob": 1.1,
+   "prob": 1.15,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    1.1,
-    98.9
+    1.15,
+    98.85
    ],
    "vol24h": 326646,
    "volTotal": 1448209,
@@ -352,15 +352,15 @@
    "question": "Will Sunderland AFC win on 2026-12-10?",
    "slug": "uel-mil1-sun-2026-12-10-sun",
    "url": "https://polymarket.com/market/uel-mil1-sun-2026-12-10-sun",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 320530,
    "volTotal": 320640,
@@ -375,15 +375,15 @@
    "question": "Will Satoshi move any Bitcoin in 2026?",
    "slug": "will-satoshi-move-any-bitcoin-in-2026",
    "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026",
-   "prob": 2.1,
+   "prob": 2.15,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    2.1,
-    97.9
+    2.15,
+    97.85
    ],
    "vol24h": 317531,
    "volTotal": 21546968,
@@ -421,15 +421,15 @@
    "question": "Will FC Viktoria Plzeň win on 2026-12-10?",
    "slug": "uel-bou-plz-2026-12-10-plz",
    "url": "https://polymarket.com/market/uel-bou-plz-2026-12-10-plz",
-   "prob": 100.0,
+   "prob": 99.95,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    100.0,
-    0.1
+    99.95,
+    0.05
    ],
    "vol24h": 285995,
    "volTotal": 287624,
@@ -444,15 +444,15 @@
    "question": "Will Gabriel Attal win the 2027 French presidential election?",
    "slug": "will-gabriel-attal-win-the-2027-french-presidential-election",
    "url": "https://polymarket.com/market/will-gabriel-attal-win-the-2027-french-presidential-election",
-   "prob": 0.2,
+   "prob": 0.25,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.2,
-    99.8
+    0.25,
+    99.75
    ],
    "vol24h": 269374,
    "volTotal": 5227103,
@@ -490,15 +490,15 @@
    "question": "Spread: KF Egnatia Rrogozhinë (-1.5)",
    "slug": "col-egn-kau-2026-12-10-spread-home-1pt5",
    "url": "https://polymarket.com/market/col-egn-kau-2026-12-10-spread-home-1pt5",
-   "prob": 100.0,
+   "prob": 99.95,
    "probLabel": "KF Egnatia Rrogozhinë",
    "outcomes": [
     "KF Egnatia Rrogozhinë",
     "FK Kauno Žalgiris"
    ],
    "prices": [
-    100.0,
-    0.1
+    99.95,
+    0.05
    ],
    "vol24h": 246960,
    "volTotal": 246960,
@@ -536,15 +536,15 @@
    "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
    "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
    "url": "https://polymarket.com/market/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-   "prob": 7.0,
+   "prob": 7.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    7.0,
-    93.0
+    7.05,
+    92.95
    ],
    "vol24h": 233337,
    "volTotal": 3519601,
@@ -559,15 +559,15 @@
    "question": "Will AFC Bournemouth win on 2026-12-10?",
    "slug": "uel-bou-plz-2026-12-10-bou",
    "url": "https://polymarket.com/market/uel-bou-plz-2026-12-10-bou",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 222358,
    "volTotal": 224405,
@@ -582,15 +582,15 @@
    "question": "Will Olympique Lyonnais win on 2026-12-10?",
    "slug": "uel-lyo-usg-2026-12-10-lyo",
    "url": "https://polymarket.com/market/uel-lyo-usg-2026-12-10-lyo",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 214354,
    "volTotal": 214461,
@@ -628,15 +628,15 @@
    "question": "Will Sara Nelson win the 2028 Democratic presidential nomination?",
    "slug": "will-sara-nelson-win-the-2028-democratic-presidential-nomination",
    "url": "https://polymarket.com/market/will-sara-nelson-win-the-2028-democratic-presidential-nomination",
-   "prob": 0.7,
+   "prob": 0.65,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.7,
-    99.4
+    0.65,
+    99.35
    ],
    "vol24h": 197629,
    "volTotal": 480471,
@@ -651,15 +651,15 @@
    "question": "AC Milan vs. Sunderland AFC: O/U 2.5",
    "slug": "uel-mil1-sun-2026-12-10-total-2pt5",
    "url": "https://polymarket.com/market/uel-mil1-sun-2026-12-10-total-2pt5",
-   "prob": 100.0,
+   "prob": 99.95,
    "probLabel": "Over",
    "outcomes": [
     "Over",
     "Under"
    ],
    "prices": [
-    100.0,
-    0.1
+    99.95,
+    0.05
    ],
    "vol24h": 174755,
    "volTotal": 177315,
@@ -674,15 +674,15 @@
    "question": "Will PFK Levski Sofia win on 2026-12-10?",
    "slug": "uel-lev2-lil1-2026-12-10-lev2",
    "url": "https://polymarket.com/market/uel-lev2-lil1-2026-12-10-lev2",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 171203,
    "volTotal": 171211,
@@ -743,15 +743,15 @@
    "question": "Israel x Iran ceasefire continues through December 15?",
    "slug": "israel-x-iran-ceasefire-continues-through-december-15",
    "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-15",
-   "prob": 96.9,
+   "prob": 96.85,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    96.9,
-    3.1
+    96.85,
+    3.15
    ],
    "vol24h": 157825,
    "volTotal": 2463525,
@@ -766,15 +766,15 @@
    "question": "Will Brighton & Hove Albion FC win on 2026-12-10?",
    "slug": "col-bha-asm-2026-12-10-bha",
    "url": "https://polymarket.com/market/col-bha-asm-2026-12-10-bha",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 151989,
    "volTotal": 155877,
@@ -789,15 +789,15 @@
    "question": "Will John Thune win the 2028 Republican presidential nomination?",
    "slug": "will-john-thune-win-the-2028-republican-presidential-nomination",
    "url": "https://polymarket.com/market/will-john-thune-win-the-2028-republican-presidential-nomination",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 150000,
    "volTotal": 39476559,
@@ -858,15 +858,15 @@
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
    "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "prob": 15.4,
+   "prob": 15.45,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    15.4,
-    84.5
+    15.45,
+    84.55
    ],
    "vol24h": 144443,
    "volTotal": 6629402,
@@ -950,15 +950,15 @@
    "question": "Will Elon Musk post 320-339 tweets from December 4 to December 11, 2026?",
    "slug": "elon-musk-of-tweets-december-4-december-11-2026-320-339",
    "url": "https://polymarket.com/market/elon-musk-of-tweets-december-4-december-11-2026-320-339",
-   "prob": 0.7,
+   "prob": 0.65,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.7,
-    99.4
+    0.65,
+    99.35
    ],
    "vol24h": 130113,
    "volTotal": 240898,
@@ -973,15 +973,15 @@
    "question": "Will Marine Le Pen win the 2027 French presidential election?",
    "slug": "will-marine-le-pen-win-the-2027-french-presidential-election",
    "url": "https://polymarket.com/market/will-marine-le-pen-win-the-2027-french-presidential-election",
-   "prob": 38.0,
+   "prob": 37.95,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    38.0,
-    62.1
+    37.95,
+    62.05
    ],
    "vol24h": 129329,
    "volTotal": 7612082,
@@ -996,15 +996,15 @@
    "question": "Will Michelle Obama win the 2028 Democratic presidential nomination?",
    "slug": "will-michelle-obama-win-the-2028-democratic-presidential-nomination-777",
    "url": "https://polymarket.com/market/will-michelle-obama-win-the-2028-democratic-presidential-nomination-777",
-   "prob": 0.8,
+   "prob": 0.75,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.8,
-    99.2
+    0.75,
+    99.25
    ],
    "vol24h": 128460,
    "volTotal": 27099648,
@@ -1019,15 +1019,15 @@
    "question": "Will AC Milan vs. Sunderland AFC end in a draw?",
    "slug": "uel-mil1-sun-2026-12-10-draw",
    "url": "https://polymarket.com/market/uel-mil1-sun-2026-12-10-draw",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 126613,
    "volTotal": 126626,
@@ -1042,15 +1042,15 @@
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
    "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "prob": 35.8,
+   "prob": 35.75,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    35.8,
-    64.2
+    35.75,
+    64.25
    ],
    "vol24h": 124070,
    "volTotal": 6828707,
@@ -1088,15 +1088,15 @@
    "question": "Spread: Bayer 04 Leverkusen (-1.5)",
    "slug": "uel-lev-bes-2026-12-10-spread-home-1pt5",
    "url": "https://polymarket.com/market/uel-lev-bes-2026-12-10-spread-home-1pt5",
-   "prob": 100.0,
+   "prob": 99.95,
    "probLabel": "Bayer 04 Leverkusen",
    "outcomes": [
     "Bayer 04 Leverkusen",
     "Beşiktaş JK"
    ],
    "prices": [
-    100.0,
-    0.1
+    99.95,
+    0.05
    ],
    "vol24h": 121133,
    "volTotal": 121231,
@@ -1111,15 +1111,15 @@
    "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
    "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
    "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "prob": 38.9,
+   "prob": 38.85,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    38.9,
-    61.2
+    38.85,
+    61.15
    ],
    "vol24h": 119703,
    "volTotal": 3518775,
@@ -1134,15 +1134,15 @@
    "question": "Will Real Sociedad de Fútbol vs. SC União Torreense end in a draw?",
    "slug": "uel-rso-ut-2026-12-10-draw",
    "url": "https://polymarket.com/market/uel-rso-ut-2026-12-10-draw",
-   "prob": 0.1,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.1,
-    100.0
+    0.05,
+    99.95
    ],
    "vol24h": 110943,
    "volTotal": 111408,

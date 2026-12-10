@@ -125,7 +125,7 @@ def outcome_table(market):
     table = []
     for i, label in enumerate(labels):
         price = prices[i] if i < len(prices) else None
-        prob = round(fnum(price) * 100, 1) if price is not None else None
+        prob = round(fnum(price) * 100, 2) if price is not None else None
         table.append({"label": label, "prob": prob})
     return table
 

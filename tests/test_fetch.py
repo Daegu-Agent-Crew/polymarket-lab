@@ -46,9 +46,9 @@ class OutcomeTests(unittest.TestCase):
             now=NOW,
         )
         self.assertEqual(row["probLabel"], "Natus Vincere")
-        self.assertEqual(row["prob"], 0.1)
+        self.assertEqual(row["prob"], 0.05)
         self.assertEqual(row["outcomes"], ["Natus Vincere", "Team Liquid"])
-        self.assertEqual(row["prices"], [0.1, 100.0])
+        self.assertEqual(row["prices"], [0.05, 99.95])
 
     def test_list_payloads_and_missing_prices(self):
         row = f.build_row(
