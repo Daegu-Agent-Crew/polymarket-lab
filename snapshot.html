@@ -161,8 +161,10 @@ footer{color:var(--dim);font-size:11.5px;margin-top:26px;line-height:1.7}
     var d=endDt(m);
     if(!d)return '마감 –';
     var p={};
-    new Intl.DateTimeFormat('en-GB',{timeZone:KST,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d).forEach(function(x){p[x.type]=x.value});
-    return '마감 '+p.month+'.'+p.day+' '+p.hour+':'+p.minute;
+    new Intl.DateTimeFormat('en-GB',{timeZone:KST,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d).forEach(function(x){p[x.type]=x.value});
+    var cy=kparts(new Date(),{year:'numeric'}).year;
+    var y=String(p.year)!==String(cy)?String(p.year).slice(2)+'.':'';
+    return '마감 '+y+p.month+'.'+p.day+' '+p.hour+':'+p.minute;
   }
   function relTime(iso){
     var d=new Date(iso);
