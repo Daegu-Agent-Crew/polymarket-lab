@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-10T23:04:02Z",
+ "fetchedAt": "2026-12-10T23:08:57Z",
  "source": "gamma-api.polymarket.com",
  "count": 50,
  "markets": [
@@ -19,7 +19,7 @@
    ],
    "vol24h": 1378686,
    "volTotal": 1378686,
-   "liquidity": 997370,
+   "liquidity": 1011138,
    "endDate": "2026-12-11T00:00:00Z",
    "endKst": "2026-12-11 09:00",
    "category": "스포츠",
@@ -42,7 +42,7 @@
    ],
    "vol24h": 1307926,
    "volTotal": 1307926,
-   "liquidity": 531765,
+   "liquidity": 533314,
    "endDate": "2026-12-11T00:00:00Z",
    "endKst": "2026-12-11 09:00",
    "category": "스포츠",
@@ -63,9 +63,9 @@
     99.95,
     0.05
    ],
-   "vol24h": 893726,
-   "volTotal": 893726,
-   "liquidity": 160138,
+   "vol24h": 893830,
+   "volTotal": 893830,
+   "liquidity": 190108,
    "endDate": "2026-12-17T13:00:00Z",
    "endKst": "2026-12-17 22:00",
    "category": "스포츠",
@@ -86,9 +86,9 @@
     34.5,
     65.5
    ],
-   "vol24h": 806120,
-   "volTotal": 2604896,
-   "liquidity": 256272,
+   "vol24h": 799131,
+   "volTotal": 2604930,
+   "liquidity": 315768,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
@@ -109,9 +109,9 @@
     99.95,
     0.05
    ],
-   "vol24h": 683842,
-   "volTotal": 684889,
-   "liquidity": 550928,
+   "vol24h": 683685,
+   "volTotal": 684985,
+   "liquidity": 547931,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -132,9 +132,9 @@
     35.15,
     64.85
    ],
-   "vol24h": 650231,
-   "volTotal": 11692769,
-   "liquidity": 547944,
+   "vol24h": 652730,
+   "volTotal": 11698569,
+   "liquidity": 550136,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
@@ -155,9 +155,9 @@
     63.5,
     36.5
    ],
-   "vol24h": 603374,
+   "vol24h": 595311,
    "volTotal": 3012447,
-   "liquidity": 262609,
+   "liquidity": 265171,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
@@ -178,9 +178,9 @@
     99.95,
     0.05
    ],
-   "vol24h": 586443,
-   "volTotal": 587355,
-   "liquidity": 476311,
+   "vol24h": 588535,
+   "volTotal": 587404,
+   "liquidity": 460940,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -201,9 +201,9 @@
     1.15,
     98.85
    ],
-   "vol24h": 488393,
+   "vol24h": 488094,
    "volTotal": 32682138,
-   "liquidity": 436868,
+   "liquidity": 434561,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
@@ -224,9 +224,9 @@
     99.95,
     0.05
    ],
-   "vol24h": 448192,
-   "volTotal": 447584,
-   "liquidity": 536728,
+   "vol24h": 448213,
+   "volTotal": 449387,
+   "liquidity": 529954,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -247,7 +247,7 @@
     0.05,
     99.95
    ],
-   "vol24h": 446990,
+   "vol24h": 446890,
    "volTotal": 447472,
    "liquidity": 414391,
    "endDate": "2026-12-10T20:00:00Z",
@@ -270,9 +270,9 @@
     0.85,
     99.15
    ],
-   "vol24h": 396692,
+   "vol24h": 393376,
    "volTotal": 1967150,
-   "liquidity": 392602,
+   "liquidity": 422800,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
@@ -295,11 +295,34 @@
    ],
    "vol24h": 360607,
    "volTotal": 20203845,
-   "liquidity": 816420,
+   "liquidity": 816837,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
    "event": "Presidential Election Winner 2028",
+   "ended": false
+  },
+  {
+   "question": "Cavaliers vs. Heat",
+   "slug": "nba-cle-mia-2026-12-10",
+   "url": "https://polymarket.com/market/nba-cle-mia-2026-12-10",
+   "prob": 45.5,
+   "probLabel": "Cavaliers",
+   "outcomes": [
+    "Cavaliers",
+    "Heat"
+   ],
+   "prices": [
+    45.5,
+    54.5
+   ],
+   "vol24h": 360423,
+   "volTotal": 372498,
+   "liquidity": 124304,
+   "endDate": "2026-12-11T00:30:00Z",
+   "endKst": "2026-12-11 09:30",
+   "category": "스포츠",
+   "event": "Cavaliers vs. Heat",
    "ended": false
   },
   {
@@ -316,9 +339,9 @@
     0.65,
     99.35
    ],
-   "vol24h": 338991,
+   "vol24h": 335701,
    "volTotal": 1839914,
-   "liquidity": 296749,
+   "liquidity": 323458,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
@@ -339,9 +362,9 @@
     1.15,
     98.85
    ],
-   "vol24h": 326646,
+   "vol24h": 323078,
    "volTotal": 1448209,
-   "liquidity": 220755,
+   "liquidity": 250707,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
@@ -362,9 +385,9 @@
     0.05,
     99.95
    ],
-   "vol24h": 320530,
-   "volTotal": 320640,
-   "liquidity": 297621,
+   "vol24h": 320926,
+   "volTotal": 320833,
+   "liquidity": 297226,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -387,34 +410,11 @@
    ],
    "vol24h": 317531,
    "volTotal": 21546968,
-   "liquidity": 270694,
+   "liquidity": 277419,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "암호화폐",
    "event": "Will Satoshi move any Bitcoin by...?",
-   "ended": false
-  },
-  {
-   "question": "Cavaliers vs. Heat",
-   "slug": "nba-cle-mia-2026-12-10",
-   "url": "https://polymarket.com/market/nba-cle-mia-2026-12-10",
-   "prob": 47.5,
-   "probLabel": "Cavaliers",
-   "outcomes": [
-    "Cavaliers",
-    "Heat"
-   ],
-   "prices": [
-    47.5,
-    52.5
-   ],
-   "vol24h": 302031,
-   "volTotal": 282455,
-   "liquidity": 124920,
-   "endDate": "2026-12-11T00:30:00Z",
-   "endKst": "2026-12-11 09:30",
-   "category": "스포츠",
-   "event": "Cavaliers vs. Heat",
    "ended": false
   },
   {
@@ -431,9 +431,9 @@
     99.95,
     0.05
    ],
-   "vol24h": 285995,
-   "volTotal": 287624,
-   "liquidity": 366136,
+   "vol24h": 286003,
+   "volTotal": 287632,
+   "liquidity": 353008,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -454,13 +454,36 @@
     0.25,
     99.75
    ],
-   "vol24h": 269374,
+   "vol24h": 269370,
    "volTotal": 5227103,
-   "liquidity": 638587,
+   "liquidity": 643364,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
    "event": "Next French Presidential Election",
+   "ended": false
+  },
+  {
+   "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+   "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+   "url": "https://polymarket.com/market/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+   "prob": 7.1,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    7.1,
+    92.9
+   ],
+   "vol24h": 258454,
+   "volTotal": 3530618,
+   "liquidity": 239344,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "경제",
+   "event": "Jensen Huang out as NVIDIA CEO again by...?",
    "ended": false
   },
   {
@@ -477,9 +500,9 @@
     54.5,
     45.5
    ],
-   "vol24h": 252136,
-   "volTotal": 272589,
-   "liquidity": 448533,
+   "vol24h": 252143,
+   "volTotal": 272653,
+   "liquidity": 457088,
    "endDate": "2026-12-11T03:00:00Z",
    "endKst": "2026-12-11 12:00",
    "category": "스포츠",
@@ -502,7 +525,7 @@
    ],
    "vol24h": 246960,
    "volTotal": 246960,
-   "liquidity": 114022,
+   "liquidity": 111025,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -523,36 +546,13 @@
     14.5,
     85.5
    ],
-   "vol24h": 240608,
-   "volTotal": 350367,
-   "liquidity": 1179503,
+   "vol24h": 244460,
+   "volTotal": 354424,
+   "liquidity": 1170940,
    "endDate": "2026-12-11T15:00:00Z",
    "endKst": "2026-12-12 00:00",
    "category": "스포츠",
    "event": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
-   "ended": false
-  },
-  {
-   "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-   "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-   "url": "https://polymarket.com/market/jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-   "prob": 7.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    7.05,
-    92.95
-   ],
-   "vol24h": 233337,
-   "volTotal": 3519601,
-   "liquidity": 265527,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "경제",
-   "event": "Jensen Huang out as NVIDIA CEO again by...?",
    "ended": false
   },
   {
@@ -569,9 +569,9 @@
     0.05,
     99.95
    ],
-   "vol24h": 222358,
+   "vol24h": 222357,
    "volTotal": 224405,
-   "liquidity": 423396,
+   "liquidity": 413207,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -592,9 +592,9 @@
     0.05,
     99.95
    ],
-   "vol24h": 214354,
+   "vol24h": 214346,
    "volTotal": 214461,
-   "liquidity": 345015,
+   "liquidity": 315045,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -617,7 +617,7 @@
    ],
    "vol24h": 201046,
    "volTotal": 201085,
-   "liquidity": 53924,
+   "liquidity": 63700,
    "endDate": "2026-12-11T00:00:00Z",
    "endKst": "2026-12-11 09:00",
    "category": "스포츠",
@@ -638,9 +638,9 @@
     0.65,
     99.35
    ],
-   "vol24h": 197629,
+   "vol24h": 197306,
    "volTotal": 480471,
-   "liquidity": 426982,
+   "liquidity": 433864,
    "endDate": "2028-11-07T00:00:00Z",
    "endKst": "2028-11-07 09:00",
    "category": "정치",
@@ -661,36 +661,13 @@
     99.95,
     0.05
    ],
-   "vol24h": 174755,
-   "volTotal": 177315,
-   "liquidity": 122164,
+   "vol24h": 174757,
+   "volTotal": 177319,
+   "liquidity": 121928,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
    "event": "AC Milan vs. Sunderland AFC - More Markets",
-   "ended": true
-  },
-  {
-   "question": "Will PFK Levski Sofia win on 2026-12-10?",
-   "slug": "uel-lev2-lil1-2026-12-10-lev2",
-   "url": "https://polymarket.com/market/uel-lev2-lil1-2026-12-10-lev2",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 171203,
-   "volTotal": 171211,
-   "liquidity": 221087,
-   "endDate": "2026-12-10T20:00:00Z",
-   "endKst": "2026-12-11 05:00",
-   "category": "스포츠",
-   "event": "PFK Levski Sofia vs. Lillestrøm SK",
    "ended": true
   },
   {
@@ -707,9 +684,9 @@
     48.5,
     51.5
    ],
-   "vol24h": 167567,
+   "vol24h": 167618,
    "volTotal": 167586,
-   "liquidity": 129143,
+   "liquidity": 139665,
    "endDate": "2026-12-11T03:30:00Z",
    "endKst": "2026-12-11 12:30",
    "category": "스포츠",
@@ -720,19 +697,19 @@
    "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
    "slug": "will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026",
    "url": "https://polymarket.com/market/will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026",
-   "prob": 61.5,
+   "prob": 62.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    61.5,
-    38.5
+    62.5,
+    37.5
    ],
-   "vol24h": 165027,
-   "volTotal": 2261567,
-   "liquidity": 94492,
+   "vol24h": 164935,
+   "volTotal": 2262456,
+   "liquidity": 101082,
    "endDate": "2027-01-08T04:59:00Z",
    "endKst": "2027-01-08 13:59",
    "category": "문화",
@@ -755,11 +732,34 @@
    ],
    "vol24h": 157825,
    "volTotal": 2463525,
-   "liquidity": 90700,
+   "liquidity": 93686,
    "endDate": "2026-12-16T04:59:00Z",
    "endKst": "2026-12-16 13:59",
    "category": "정치",
    "event": "Israel x Iran ceasefire continues through...?",
+   "ended": false
+  },
+  {
+   "question": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+   "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+   "url": "https://polymarket.com/market/jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+   "prob": 31.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    31.5,
+    68.5
+   ],
+   "vol24h": 157206,
+   "volTotal": 1427186,
+   "liquidity": 26545,
+   "endDate": "2027-04-01T03:59:00Z",
+   "endKst": "2027-04-01 12:59",
+   "category": "경제",
+   "event": "Jensen Huang out as NVIDIA CEO again by...?",
    "ended": false
   },
   {
@@ -778,7 +778,7 @@
    ],
    "vol24h": 151989,
    "volTotal": 155877,
-   "liquidity": 127793,
+   "liquidity": 127658,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -801,11 +801,57 @@
    ],
    "vol24h": 150000,
    "volTotal": 39476559,
-   "liquidity": 995435,
+   "liquidity": 995949,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
    "event": "Republican Presidential Nominee 2028",
+   "ended": false
+  },
+  {
+   "question": "Pistons vs. 76ers",
+   "slug": "nba-det-phi-2026-12-10",
+   "url": "https://polymarket.com/market/nba-det-phi-2026-12-10",
+   "prob": 36.5,
+   "probLabel": "Pistons",
+   "outcomes": [
+    "Pistons",
+    "76ers"
+   ],
+   "prices": [
+    36.5,
+    63.5
+   ],
+   "vol24h": 146416,
+   "volTotal": 173615,
+   "liquidity": 294421,
+   "endDate": "2026-12-11T00:00:00Z",
+   "endKst": "2026-12-11 09:00",
+   "category": "스포츠",
+   "event": "Pistons vs. 76ers",
+   "ended": false
+  },
+  {
+   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "prob": 16.7,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    16.7,
+    83.3
+   ],
+   "vol24h": 145335,
+   "volTotal": 6629402,
+   "liquidity": 112346,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in 2026?",
    "ended": false
   },
   {
@@ -824,7 +870,7 @@
    ],
    "vol24h": 145266,
    "volTotal": 17477491,
-   "liquidity": 444678,
+   "liquidity": 443337,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
@@ -832,49 +878,26 @@
    "ended": false
   },
   {
-   "question": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-   "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-   "url": "https://polymarket.com/market/jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-   "prob": 30.5,
+   "question": "Will Jordan Bardella win the 2027 French presidential election?",
+   "slug": "will-jordan-bardella-win-the-2027-french-presidential-election",
+   "url": "https://polymarket.com/market/will-jordan-bardella-win-the-2027-french-presidential-election",
+   "prob": 2.35,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    30.5,
-    69.5
+    2.35,
+    97.65
    ],
-   "vol24h": 144580,
-   "volTotal": 1416460,
-   "liquidity": 29891,
-   "endDate": "2027-04-01T03:59:00Z",
-   "endKst": "2027-04-01 12:59",
-   "category": "경제",
-   "event": "Jensen Huang out as NVIDIA CEO again by...?",
-   "ended": false
-  },
-  {
-   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "prob": 15.45,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    15.45,
-    84.55
-   ],
-   "vol24h": 144443,
-   "volTotal": 6629402,
-   "liquidity": 110603,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
+   "vol24h": 133924,
+   "volTotal": 4881947,
+   "liquidity": 309382,
+   "endDate": "2027-04-19T03:59:00Z",
+   "endKst": "2027-04-19 12:59",
+   "category": "정치",
+   "event": "Next French Presidential Election",
    "ended": false
   },
   {
@@ -891,59 +914,13 @@
     45.5,
     54.5
    ],
-   "vol24h": 131695,
+   "vol24h": 131698,
    "volTotal": 141691,
-   "liquidity": 164636,
+   "liquidity": 192227,
    "endDate": "2026-12-11T01:15:00Z",
    "endKst": "2026-12-11 10:15",
    "category": "스포츠",
    "event": "Vikings vs. Patriots",
-   "ended": false
-  },
-  {
-   "question": "Will Jordan Bardella win the 2027 French presidential election?",
-   "slug": "will-jordan-bardella-win-the-2027-french-presidential-election",
-   "url": "https://polymarket.com/market/will-jordan-bardella-win-the-2027-french-presidential-election",
-   "prob": 2.3,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    2.3,
-    97.7
-   ],
-   "vol24h": 131673,
-   "volTotal": 4881947,
-   "liquidity": 301642,
-   "endDate": "2027-04-19T03:59:00Z",
-   "endKst": "2027-04-19 12:59",
-   "category": "정치",
-   "event": "Next French Presidential Election",
-   "ended": false
-  },
-  {
-   "question": "Israel x Iran ceasefire continues through December 31?",
-   "slug": "israel-x-iran-ceasefire-continues-through-december-31-415",
-   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-31-415",
-   "prob": 88.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    88.5,
-    11.5
-   ],
-   "vol24h": 130889,
-   "volTotal": 4901965,
-   "liquidity": 240921,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Israel x Iran ceasefire continues through...?",
    "ended": false
   },
   {
@@ -960,14 +937,37 @@
     0.65,
     99.35
    ],
-   "vol24h": 130113,
-   "volTotal": 240898,
-   "liquidity": 40466,
+   "vol24h": 130487,
+   "volTotal": 242231,
+   "liquidity": 40741,
    "endDate": "2026-12-11T17:00:00Z",
    "endKst": "2026-12-12 02:00",
    "category": "정치",
    "event": "Elon Musk # tweets December 4 - December 11, 2026?",
    "ended": false
+  },
+  {
+   "question": "Will AC Milan vs. Sunderland AFC end in a draw?",
+   "slug": "uel-mil1-sun-2026-12-10-draw",
+   "url": "https://polymarket.com/market/uel-mil1-sun-2026-12-10-draw",
+   "prob": 0.05,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 130063,
+   "volTotal": 130076,
+   "liquidity": 103217,
+   "endDate": "2026-12-10T20:00:00Z",
+   "endKst": "2026-12-11 05:00",
+   "category": "스포츠",
+   "event": "AC Milan vs. Sunderland AFC",
+   "ended": true
   },
   {
    "question": "Will Marine Le Pen win the 2027 French presidential election?",
@@ -983,9 +983,9 @@
     37.95,
     62.05
    ],
-   "vol24h": 129329,
-   "volTotal": 7612082,
-   "liquidity": 682208,
+   "vol24h": 129498,
+   "volTotal": 7612278,
+   "liquidity": 692558,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
@@ -1008,7 +1008,7 @@
    ],
    "vol24h": 128460,
    "volTotal": 27099648,
-   "liquidity": 548216,
+   "liquidity": 541596,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
@@ -1016,72 +1016,49 @@
    "ended": false
   },
   {
-   "question": "Will AC Milan vs. Sunderland AFC end in a draw?",
-   "slug": "uel-mil1-sun-2026-12-10-draw",
-   "url": "https://polymarket.com/market/uel-mil1-sun-2026-12-10-draw",
-   "prob": 0.05,
+   "question": "Israel x Iran ceasefire continues through December 31?",
+   "slug": "israel-x-iran-ceasefire-continues-through-december-31-415",
+   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-31-415",
+   "prob": 89.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.05,
-    99.95
+    89.5,
+    10.5
    ],
-   "vol24h": 126613,
-   "volTotal": 126626,
-   "liquidity": 103217,
-   "endDate": "2026-12-10T20:00:00Z",
-   "endKst": "2026-12-11 05:00",
-   "category": "스포츠",
-   "event": "AC Milan vs. Sunderland AFC",
-   "ended": true
-  },
-  {
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "prob": 35.75,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    35.75,
-    64.25
-   ],
-   "vol24h": 124070,
-   "volTotal": 6828707,
-   "liquidity": 99838,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
+   "vol24h": 127203,
+   "volTotal": 4901965,
+   "liquidity": 257854,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Israel x Iran ceasefire continues through...?",
    "ended": false
   },
   {
-   "question": "Will FURIA Win the PGL Major Singapore 2026?",
-   "slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
-   "url": "https://polymarket.com/market/will-furia-win-the-pgl-major-singapore-2026-1793811600000",
-   "prob": 17.5,
+   "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+   "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+   "prob": 38.45,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    17.5,
-    82.5
+    38.45,
+    61.55
    ],
-   "vol24h": 124019,
-   "volTotal": 716504,
-   "liquidity": 158375,
-   "endDate": "2026-12-15T04:59:00Z",
-   "endKst": "2026-12-15 13:59",
-   "category": "스포츠",
-   "event": "PGL Major Singapore 2026: Winner",
+   "vol24h": 126755,
+   "volTotal": 3530267,
+   "liquidity": 131255,
+   "endDate": "2027-01-08T04:59:00Z",
+   "endKst": "2027-01-08 13:59",
+   "category": "문화",
+   "event": "Highest grossing movie in 2026?",
    "ended": false
   },
   {
@@ -1099,8 +1076,8 @@
     0.05
    ],
    "vol24h": 121133,
-   "volTotal": 121231,
-   "liquidity": 163450,
+   "volTotal": 121238,
+   "liquidity": 158959,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
@@ -1108,26 +1085,49 @@
    "ended": true
   },
   {
-   "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "prob": 38.85,
+   "question": "Will FURIA Win the PGL Major Singapore 2026?",
+   "slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+   "url": "https://polymarket.com/market/will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+   "prob": 17.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    38.85,
-    61.15
+    17.5,
+    82.5
    ],
-   "vol24h": 119703,
-   "volTotal": 3518775,
-   "liquidity": 139198,
-   "endDate": "2027-01-08T04:59:00Z",
-   "endKst": "2027-01-08 13:59",
-   "category": "문화",
-   "event": "Highest grossing movie in 2026?",
+   "vol24h": 120765,
+   "volTotal": 716504,
+   "liquidity": 159254,
+   "endDate": "2026-12-15T04:59:00Z",
+   "endKst": "2026-12-15 13:59",
+   "category": "스포츠",
+   "event": "PGL Major Singapore 2026: Winner",
+   "ended": false
+  },
+  {
+   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+   "prob": 37.2,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    37.2,
+    62.8
+   ],
+   "vol24h": 116920,
+   "volTotal": 6828762,
+   "liquidity": 97694,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in 2026?",
    "ended": false
   },
   {
@@ -1144,9 +1144,9 @@
     0.05,
     99.95
    ],
-   "vol24h": 110943,
+   "vol24h": 110953,
    "volTotal": 111408,
-   "liquidity": 162547,
+   "liquidity": 162537,
    "endDate": "2026-12-10T20:00:00Z",
    "endKst": "2026-12-11 05:00",
    "category": "스포츠",
