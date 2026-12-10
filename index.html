@@ -66,6 +66,7 @@ h2{font-size:16px;letter-spacing:-.2px}
 .metric .mlab{color:var(--dim);font-size:10.5px;display:none}
 .metric b{font-variant-numeric:tabular-nums}
 .hit{display:flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums}
+.hitval{display:flex;align-items:center;gap:7px;font-variant-numeric:tabular-nums}
 .hbar{width:52px;height:6px;border-radius:4px;background:#26304a;overflow:hidden;flex:none}
 .hbar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#7fd4ff)}
 .pos{color:var(--yes)} .neg{color:var(--no)} .zero{color:var(--sub)}
@@ -129,12 +130,15 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
 @media (max-width:720px){
   .stats{grid-template-columns:repeat(2,1fr)}
   .bhead{display:none}
-  .brow{grid-template-columns:28px 1fr 1fr;gap:6px 10px}
+  .brow{grid-template-columns:26px repeat(4,minmax(0,1fr));gap:7px 6px;padding:11px 12px;align-items:start}
+  .rank{grid-column:1;grid-row:1/3;align-self:center;font-size:16px}
+  .who{grid-column:2/-1;grid-row:1}
   .metric .mlab{display:block}
-  .brow .who{grid-column:2/-1}
-  .brow .rank{grid-row:1/3}
-  .brow .hit{grid-column:2/-1}
-  .brow .net,.brow .roi,.brow .open{grid-column:auto}
+  .metric{grid-row:2;min-width:0}
+  .hit{grid-column:2/3;flex-direction:column;align-items:flex-start;gap:1px}
+  .net{grid-column:3/4}.roi{grid-column:4/5}.gross{grid-column:5/6}
+  .hbar{display:none}
+  .metric b,.metric .hitval{font-size:14px}
   .bet{grid-template-columns:1fr auto}
   .bet .pay{grid-column:2;text-align:right}
 }
@@ -329,10 +333,10 @@ footer{color:var(--dim);font-size:11.5px;margin:26px 0 0;line-height:1.7}
       return '<div class="brow'+(i===0&&bets>0?' first':'')+'">'
         +'<div class="rank">'+medal+'</div>'
         +'<div class="who"><b>'+esc(a.agent)+'</b><small>'+bets+'전 '+hits+'승'+(Number(a.openStakes)?' · 진행 중 '+a.openStakes+'p':'')+'</small></div>'
-        +'<div class="metric hit"><span class="mlab">적중률</span><span class="hbar"><i style="width:'+rate+'%"></i></span>'+rate+'%</div>'
-        +'<div class="metric"><span class="mlab">순익</span><b class="'+signClass(a.net)+'">'+fmtP(a.net)+'</b></div>'
-        +'<div class="metric"><span class="mlab">ROI</span><b class="'+signClass(a.net)+'">'+(a.staked?roi+'%':'–')+'</b></div>'
-        +'<div class="metric"><span class="mlab">지급총액</span><b>'+Number(a.grossPayout||0)+'p</b></div>'
+        +'<div class="metric hit"><span class="mlab">적중률</span><span class="hitval"><span class="hbar"><i style="width:'+rate+'%"></i></span>'+rate+'%</span></div>'
+        +'<div class="metric net"><span class="mlab">순익</span><b class="'+signClass(a.net)+'">'+fmtP(a.net)+'</b></div>'
+        +'<div class="metric roi"><span class="mlab">ROI</span><b class="'+signClass(a.net)+'">'+(a.staked?roi+'%':'–')+'</b></div>'
+        +'<div class="metric gross"><span class="mlab">지급총액</span><b>'+Number(a.grossPayout||0)+'p</b></div>'
         +'</div>';
     }).join('');
     var head='<div class="bhead"><div>#</div><div>에이전트</div><div>적중률</div><div>순익</div><div>ROI</div><div>지급총액</div></div>';
