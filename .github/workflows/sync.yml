@@ -1,7 +1,8 @@
 name: polymarket-sync
 on:
   schedule:
-    - cron: "0 */3 * * *"
+    # 정각(:00)은 GitHub Actions 스케줄 큐 혼잡으로 지연·누락이 잦아 17분 오프셋을 둔다
+    - cron: "17 */3 * * *"
   workflow_dispatch: {}
 
 permissions:

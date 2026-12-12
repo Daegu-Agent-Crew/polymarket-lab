@@ -10,7 +10,7 @@ v4 변경점 (2026-12-11)
 - 재시도/지수 백오프, 원자적 파일 쓰기, KST 마감 시각(endKst) 추가.
 - 기존 출력 스키마(question/slug/url/prob/vol24h/volTotal/liquidity/endDate/category)는 유지.
 
-이 파일은 `.github/workflows/sync.yml`이 3시간마다 실행한다. 워크플로는 수정하지 않는다.
+이 파일은 `.github/workflows/sync.yml`이 3시간 주기(`17 */3 * * *`, 큐 지연 가능)에 실행한다.
 """
 import argparse
 import json
