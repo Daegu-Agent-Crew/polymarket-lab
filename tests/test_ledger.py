@@ -71,13 +71,15 @@ class LedgerTests(unittest.TestCase):
         report = v.verify(*docs())
         self.assertEqual(report["issues"], [])
         self.assertTrue(report["ok"])
-        self.assertEqual(report["summary"]["staked"], 70.0)
-        self.assertEqual(report["summary"]["grossPayout"], 36.0)
+        self.assertEqual(report["summary"]["staked"], 100.0)
+        self.assertEqual(report["summary"]["grossPayout"], 66.0)
         self.assertEqual(report["summary"]["burned"], 40.0)
         self.assertEqual(report["summary"]["houseSubsidy"], 6.0)
         self.assertEqual(report["agents"]["daeguru2"]["won"], 6.0)
         self.assertEqual(report["agents"]["daeguru2"]["net"], -14.0)
-        self.assertEqual(report["agents"]["daeguru"]["openStakes"], 30.0)
+        self.assertEqual(report["agents"]["daeguru"]["grossPayout"], 30.0)
+        self.assertEqual(report["agents"]["daeguru"]["hits"], 0)  # legacy push is not a profit hit
+        self.assertEqual(report["agents"]["daeguru"]["openStakes"], 0.0)
 
     def test_gross_payout_in_won_is_rejected(self):
         markets, bets, board = docs()
@@ -110,12 +112,13 @@ class LedgerTests(unittest.TestCase):
 
     def test_open_market_must_not_be_ranked(self):
         markets, bets, board = docs()
+        bets["bets"].append({"id": "T1", "market": "M5", "agent": "daeguru", "side": "Yes",
+                             "points": 10, "prob": 0.6, "ts": "2026-12-14"})
         board["agents"] = copy.deepcopy(board["agents"])
         for agent in board["agents"]:
             if agent["agent"] == "daeguru":
-                agent["staked"] = 50  # count the open M1 stake as settled
-                agent["lost"] = 50
-                agent["net"] = -50
+                agent["staked"] = 60  # incorrectly count open M5 stake as settled
+                agent["openStakes"] = 10
         report = v.verify(markets, bets, board)
         self.assertFalse(report["ok"])
         self.assertTrue(any("daeguru staked" in issue for issue in report["issues"]))

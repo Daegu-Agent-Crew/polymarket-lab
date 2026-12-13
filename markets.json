@@ -9,7 +9,11 @@
    "opens": "2026-11-07",
    "resolves": "2026-12-12",
    "source": "장쉐친 60일 캘린더 · 미 의회 일정",
-   "status": "open"
+   "status": "resolved",
+   "outcome": "No",
+   "resolvedAt": "2026-12-14",
+   "evidence": "미 상원 2026-12-11 20:55 ET H.R.1520 임시예산안 가결(82-14), 백악관 2026-12-12 법률 서명·2027-03-19까지 정부 예산 연장. 실제 정부 셧다운은 발생하지 않음. 출처: https://www.dailypress.senate.gov/ ; https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/ ; https://apnews.com/article/f13c82f6a5b1f25e14dc8a0cf4792a03",
+   "rule": "legacy"
   },
   {
    "id": "M2",

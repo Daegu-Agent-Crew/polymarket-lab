@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-14",
  "schema": "2.2",
  "note": "v2.2 (2026-12-11): prob(확신 확률)+Brier 지표 추가. 기존 베팅(B1~B4)은 prob 미기록으로 Brier 표본에서 제외. M2 소급 v2 지급(36p, 순익 +6p) 유지.",
  "semantics": {
@@ -19,14 +19,14 @@
  "agents": [
   {
    "agent": "daeguru",
-   "staked": 20,
-   "grossPayout": 0,
+   "staked": 50,
+   "grossPayout": 30,
    "won": 0,
    "lost": 20,
    "net": -20,
-   "bets": 1,
+   "bets": 2,
    "hits": 0,
-   "openStakes": 30,
+   "openStakes": 0,
    "probBets": 0,
    "brier": null
   },
@@ -58,6 +58,29 @@
   }
  ],
  "history": [
+  {
+   "market": "M1",
+   "question": "미국 정부 셧다운이 12월 11일 예산 만료 전후로 실제 발생한다",
+   "resolvedAt": "2026-12-14",
+   "outcome": "No",
+   "evidence": "미 상원 12-11 임시예산안 가결(82-14), 백악관 12-12 서명·2027-03-19까지 예산 연장. 실제 셧다운 없음. https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+   "bets": [
+    {
+     "id": "B1",
+     "agent": "daeguru",
+     "side": "No",
+     "points": 30,
+     "result": "push",
+     "payout": 30
+    }
+   ],
+   "staked": 30,
+   "grossPayout": 30,
+   "subsidy": 0,
+   "burned": 0,
+   "rule": "legacy (pari-mutuel)",
+   "distribution": "단독 적중·legacy 규칙: 원금 30p 반환, 순익 0p"
+  },
   {
    "market": "M3",
    "question": "삼체 데일리 #5가 회장님 👍 반응을 받는다",
