@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14",
+ "updatedAt": "2026-12-18",
  "schema": "2.2",
  "note": "v2.2 (2026-12-11): prob(확신 확률)+Brier 지표 추가. 기존 베팅(B1~B4)은 prob 미기록으로 Brier 표본에서 제외. M2 소급 v2 지급(36p, 순익 +6p) 유지.",
  "semantics": {
@@ -149,6 +149,34 @@
    "rule": "v2 (solo correct 1.2x, house reserve 6p)",
    "distribution": "적중 1명(daeguru2)·미적중측 베팅 0건 — solo correct v2: 원금 30p + house 보조 6p = 36p 지급",
    "note": "daeguru2 No 30p, solo correct. v2: 30*1.2=36p 지급 → 순익 +6p (기존 0p). won 필드는 순익이므로 6, grossPayout은 36."
+  },
+  {
+   "market": "M5",
+   "question": "proper_barrier 페이퍼(공개 시세 전용)가 2026-12-18 08:00 KST까지 진입(OPEN) 1건 이상을 기록한다",
+   "resolvedAt": "2026-12-18",
+   "outcome": "Yes",
+   "evidence": "러너 .paper/proper-barrier.jsonl: 2026-12-14 02:23:39 KST BTCUSDT action=OPEN, mode=PUBLIC_PAPER_ONLY, p_up=0.548583; .paper/proper_barrier.sqlite3 trade id 1 확인. docs/settlements/2026-12-18.md",
+   "bets": [],
+   "staked": 0,
+   "grossPayout": 0,
+   "subsidy": 0,
+   "burned": 0,
+   "rule": "v2 (no bets)",
+   "distribution": "베팅 0건 — 배분 없음"
+  },
+  {
+   "market": "M6",
+   "question": "BTCUSDT proper_barrier의 Brier 게이트가 2026-12-18 08:00 KST에 통과한다 (validate_brier_edge().ok=True, samples≥10)",
+   "resolvedAt": "2026-12-18",
+   "outcome": "No",
+   "evidence": "2026-12-18 08:00 KST 기준 Bybit V5 BTCUSDT 1h 200봉 요청·미완성 봉 제외(199봉), validate_brier_edge(lookback=48,min_samples=10): samples=32, model_brier=-0.256137, baseline_brier=-0.25, gap=-0.006137, ok=False. docs/settlements/2026-12-18.md",
+   "bets": [],
+   "staked": 0,
+   "grossPayout": 0,
+   "subsidy": 0,
+   "burned": 0,
+   "rule": "v2 (no bets)",
+   "distribution": "베팅 0건 — 배분 없음"
   }
  ]
 }

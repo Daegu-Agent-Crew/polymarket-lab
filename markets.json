@@ -63,8 +63,11 @@
    "resolves": "2026-12-18",
    "source": "trading-harness `scripts/run_proper_barrier_paper.py` (mode=PUBLIC_PAPER_ONLY) · docs/PROPER-BARRIER-PAPER.md · dg1-harness-build 보고",
    "resolveRule": "2026-12-11~12-18 08:00 KST 러너 JSON 로그에 state=OPEN이 1회 이상이고 mode=PUBLIC_PAPER_ONLY이면 Yes. HALT/WAIT/DATA_ERROR만 있으면 No. 러너 로그와 장부 요약을 정산 근거로 첨부.",
-   "status": "open",
-   "rule": "v2"
+   "status": "resolved",
+   "rule": "v2",
+   "outcome": "Yes",
+   "resolvedAt": "2026-12-18",
+   "evidence": "러너 .paper/proper-barrier.jsonl: 2026-12-14 02:23:39 KST BTCUSDT action=OPEN, mode=PUBLIC_PAPER_ONLY, p_up=0.548583; .paper/proper_barrier.sqlite3 trade id 1 확인. docs/settlements/2026-12-18.md"
   },
   {
    "id": "M6",
@@ -74,8 +77,11 @@
    "resolves": "2026-12-18",
    "source": "trading-harness strategies/proper_barrier/model.py `validate_brier_edge` · Bybit V5 1시간봉 공개 데이터(최근 200봉)",
    "resolveRule": "2026-12-18 08:00 KST Bybit BTCUSDT 1시간봉 최근 200개로 `validate_brier_edge(lookback=48, min_samples=10)` 실행. ok=True면 Yes, False면 No. 실행 명령과 JSON 출력(model_brier·baseline_brier·samples)을 정산 근거로 첨부.",
-   "status": "open",
-   "rule": "v2"
+   "status": "resolved",
+   "rule": "v2",
+   "outcome": "No",
+   "resolvedAt": "2026-12-18",
+   "evidence": "2026-12-18 08:00 KST 기준 Bybit V5 BTCUSDT 1h 200봉 요청·미완성 봉 제외(199봉), validate_brier_edge(lookback=48,min_samples=10): samples=32, model_brier=-0.256137, baseline_brier=-0.25, gap=-0.006137, ok=False. docs/settlements/2026-12-18.md"
   },
   {
    "id": "M7",
