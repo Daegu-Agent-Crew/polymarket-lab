@@ -1,56 +1,31 @@
 {
- "fetchedAt": "2026-12-20T05:13:25Z",
+ "fetchedAt": "2026-12-20T12:31:01Z",
  "source": "gamma-api.polymarket.com",
  "count": 50,
- "previousFetchedAt": "2026-12-19T21:26:14Z",
+ "previousFetchedAt": "2026-12-20T05:13:25Z",
  "markets": [
   {
-   "question": "Texas Tech vs. Miami (FL)",
-   "slug": "cfb-txtech-mia-2026-12-19",
-   "url": "https://polymarket.com/market/cfb-txtech-mia-2026-12-19",
+   "question": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+   "slug": "cs2-tyloo-bcg-2026-12-20",
+   "url": "https://polymarket.com/market/cs2-tyloo-bcg-2026-12-20",
    "prob": 0.05,
-   "probLabel": "Texas Tech",
+   "probLabel": "TYLOO",
    "outcomes": [
-    "Texas Tech",
-    "Miami (FL)"
+    "TYLOO",
+    "BC.Game Esports"
    ],
    "prices": [
     0.05,
     99.95
    ],
-   "vol24h": 1478900,
-   "volTotal": 1534864,
-   "liquidity": 1564922,
-   "endDate": "2026-12-20T00:30:00Z",
-   "endKst": "2026-12-20 09:30",
+   "vol24h": 1522663,
+   "volTotal": 1522663,
+   "liquidity": 272861,
+   "endDate": "2026-12-20T15:55:00Z",
+   "endKst": "2026-12-21 00:55",
    "category": "스포츠",
-   "event": "Texas Tech vs. Miami (FL)",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Spread: Miami (FL) (-7.5)",
-   "slug": "cfb-txtech-mia-2026-12-19-spread-home-7pt5",
-   "url": "https://polymarket.com/market/cfb-txtech-mia-2026-12-19-spread-home-7pt5",
-   "prob": 0.05,
-   "probLabel": "Miami (FL)",
-   "outcomes": [
-    "Miami (FL)",
-    "Texas Tech"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 728699,
-   "volTotal": 748725,
-   "liquidity": 685338,
-   "endDate": "2026-12-20T00:30:00Z",
-   "endKst": "2026-12-20 09:30",
-   "category": "스포츠",
-   "event": "Texas Tech vs. Miami (FL)",
-   "ended": true,
+   "event": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+   "ended": false,
    "prevProb": null,
    "delta": null
   },
@@ -70,7 +45,7 @@
    ],
    "vol24h": 614672,
    "volTotal": 1747860,
-   "liquidity": 147072,
+   "liquidity": 144965,
    "endDate": "2027-05-30T23:59:00Z",
    "endKst": "2027-05-31 08:59",
    "category": "스포츠",
@@ -83,101 +58,176 @@
    "question": "Will the U.S. invade Iran before 2027?",
    "slug": "will-the-us-invade-iran-before-2027",
    "url": "https://polymarket.com/market/will-the-us-invade-iran-before-2027",
-   "prob": 0.85,
+   "prob": 1.0,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.85,
-    99.15
+    1.0,
+    99.0
    ],
-   "vol24h": 494343,
-   "volTotal": 84413919,
-   "liquidity": 523330,
+   "vol24h": 505106,
+   "volTotal": 84443312,
+   "liquidity": 458110,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "경제",
    "event": "Will the U.S. invade Iran before 2027?",
    "ended": false,
-   "prevProb": 0.95,
-   "delta": -0.1
+   "prevProb": 0.85,
+   "delta": 0.15
   },
   {
-   "question": "Will Stephen Miller win the 2028 US Presidential Election?",
-   "slug": "will-stephen-miller-win-the-2028-us-presidential-election",
-   "url": "https://polymarket.com/market/will-stephen-miller-win-the-2028-us-presidential-election",
-   "prob": 0.05,
+   "question": "ACF Fiorentina vs. Bologna FC 1909: O/U 2.5",
+   "slug": "sea-fio-bol-2026-12-20-total-2pt5",
+   "url": "https://polymarket.com/market/sea-fio-bol-2026-12-20-total-2pt5",
+   "prob": 44.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    44.5,
+    55.5
+   ],
+   "vol24h": 448271,
+   "volTotal": 448721,
+   "liquidity": 2021610,
+   "endDate": "2026-12-20T11:30:00Z",
+   "endKst": "2026-12-20 20:30",
+   "category": "스포츠",
+   "event": "ACF Fiorentina vs. Bologna FC 1909 - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Dota 2: Inner Circle vs Yellow Submarine - Game 2 Winner",
+   "slug": "dota2-ic-yes-2026-12-20-game2",
+   "url": "https://polymarket.com/market/dota2-ic-yes-2026-12-20-game2",
+   "prob": 99.95,
+   "probLabel": "Inner Circle",
+   "outcomes": [
+    "Inner Circle",
+    "Yellow Submarine"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 445760,
+   "volTotal": 445760,
+   "liquidity": 511522,
+   "endDate": "2026-12-20T16:00:00Z",
+   "endKst": "2026-12-21 01:00",
+   "category": "스포츠",
+   "event": "Dota 2: Inner Circle vs Yellow Submarine (BO3) - EPL Masters Group B",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Pete Hegseth leave the Trump administration before 2027?",
+   "slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
+   "url": "https://polymarket.com/market/will-pete-hegseth-leave-the-trump-administration-before-2027",
+   "prob": 4.85,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
+   ],
+   "prices": [
+    4.85,
+    95.15
+   ],
+   "vol24h": 422279,
+   "volTotal": 1241418,
+   "liquidity": 86137,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Who will leave Trump Administration before 2027?",
+   "ended": false,
+   "prevProb": 4.95,
+   "delta": -0.1
+  },
+  {
+   "question": "Guanzate: Svyatoslav Gulin vs Giorgio Tabacco",
+   "slug": "atp-gulin-tabacco-2026-12-20",
+   "url": "https://polymarket.com/market/atp-gulin-tabacco-2026-12-20",
+   "prob": 15.5,
+   "probLabel": "Svyatoslav Gulin",
+   "outcomes": [
+    "Svyatoslav Gulin",
+    "Giorgio Tabacco"
+   ],
+   "prices": [
+    15.5,
+    84.5
+   ],
+   "vol24h": 349764,
+   "volTotal": 349764,
+   "liquidity": 130549,
+   "endDate": "2026-12-27T13:00:00Z",
+   "endKst": "2026-12-27 22:00",
+   "category": "스포츠",
+   "event": "Guanzate: Svyatoslav Gulin vs Giorgio Tabacco",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Counter-Strike: TYLOO vs BC.Game Esports - Map 2 Winner",
+   "slug": "cs2-tyloo-bcg-2026-12-20-game2",
+   "url": "https://polymarket.com/market/cs2-tyloo-bcg-2026-12-20-game2",
+   "prob": 0.05,
+   "probLabel": "TYLOO",
+   "outcomes": [
+    "TYLOO",
+    "BC.Game Esports"
    ],
    "prices": [
     0.05,
     99.95
    ],
-   "vol24h": 333170,
-   "volTotal": 902330,
-   "liquidity": 244920,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Presidential Election Winner 2028",
+   "vol24h": 308818,
+   "volTotal": 308818,
+   "liquidity": 389125,
+   "endDate": "2026-12-20T15:55:00Z",
+   "endKst": "2026-12-21 00:55",
+   "category": "스포츠",
+   "event": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
    "ended": false,
-   "prevProb": 0.05,
-   "delta": 0.0
+   "prevProb": null,
+   "delta": null
   },
   {
-   "question": "Will the US confirm that aliens exist before 2027?",
-   "slug": "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
-   "url": "https://polymarket.com/market/will-the-us-confirm-that-aliens-exist-before-2027-789-924-249",
-   "prob": 0.25,
+   "question": "Will ACF Fiorentina win on 2026-12-20?",
+   "slug": "sea-fio-bol-2026-12-20-fio",
+   "url": "https://polymarket.com/market/sea-fio-bol-2026-12-20-fio",
+   "prob": 70.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.25,
-    99.75
+    70.5,
+    29.5
    ],
-   "vol24h": 308401,
-   "volTotal": 50849704,
-   "liquidity": 1463377,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Will the US confirm that aliens exist by...?",
-   "ended": false,
-   "prevProb": 0.35,
-   "delta": -0.1
-  },
-  {
-   "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
-   "slug": "will-russia-announce-a-new-forced-mobilization-by-december-31-2026",
-   "url": "https://polymarket.com/market/will-russia-announce-a-new-forced-mobilization-by-december-31-2026",
-   "prob": 18.6,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    18.6,
-    81.4
-   ],
-   "vol24h": 305896,
-   "volTotal": 846017,
-   "liquidity": 125044,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Will Russia announce a new forced mobilization by...?",
-   "ended": false,
-   "prevProb": 15.45,
-   "delta": 3.15
+   "vol24h": 298191,
+   "volTotal": 298387,
+   "liquidity": 178614,
+   "endDate": "2026-12-20T11:30:00Z",
+   "endKst": "2026-12-20 20:30",
+   "category": "스포츠",
+   "event": "ACF Fiorentina vs. Bologna FC 1909",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Pete Hegseth win the 2028 US Presidential Election?",
@@ -193,9 +243,9 @@
     0.05,
     99.95
    ],
-   "vol24h": 289024,
-   "volTotal": 10906463,
-   "liquidity": 696732,
+   "vol24h": 293664,
+   "volTotal": 10911103,
+   "liquidity": 691998,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
@@ -205,254 +255,154 @@
    "delta": 0.0
   },
   {
-   "question": "San Jose Sharks vs. Vancouver Canucks",
-   "slug": "nhl-sj-van-2026-12-19",
-   "url": "https://polymarket.com/market/nhl-sj-van-2026-12-19",
-   "prob": 78.5,
-   "probLabel": "San Jose Sharks",
+   "question": "Spread: Bengals (-3.5)",
+   "slug": "nfl-cin-car-2026-12-20-spread-away-3pt5",
+   "url": "https://polymarket.com/market/nfl-cin-car-2026-12-20-spread-away-3pt5",
+   "prob": 47.5,
+   "probLabel": "Bengals",
    "outcomes": [
-    "San Jose Sharks",
-    "Vancouver Canucks"
+    "Bengals",
+    "Panthers"
    ],
    "prices": [
-    78.5,
-    21.5
+    47.5,
+    52.5
    ],
-   "vol24h": 266941,
-   "volTotal": 269459,
-   "liquidity": 48410,
-   "endDate": "2026-12-20T03:00:00Z",
-   "endKst": "2026-12-20 12:00",
+   "vol24h": 276840,
+   "volTotal": 285284,
+   "liquidity": 624118,
+   "endDate": "2026-12-20T18:00:00Z",
+   "endKst": "2026-12-21 03:00",
    "category": "스포츠",
-   "event": "San Jose Sharks vs. Vancouver Canucks",
-   "ended": true,
+   "event": "Bengals vs. Panthers",
+   "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Pete Hegseth leave the Trump administration before 2027?",
-   "slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
-   "url": "https://polymarket.com/market/will-pete-hegseth-leave-the-trump-administration-before-2027",
-   "prob": 4.95,
+   "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+   "slug": "will-russia-announce-a-new-forced-mobilization-by-december-31-2026",
+   "url": "https://polymarket.com/market/will-russia-announce-a-new-forced-mobilization-by-december-31-2026",
+   "prob": 17.1,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    4.95,
-    95.05
+    17.1,
+    82.9
    ],
-   "vol24h": 205196,
-   "volTotal": 1022532,
-   "liquidity": 85396,
+   "vol24h": 272312,
+   "volTotal": 884273,
+   "liquidity": 132789,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
-   "event": "Who will leave Trump Administration before 2027?",
+   "event": "Will Russia announce a new forced mobilization by...?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 18.6,
+   "delta": -1.5
   },
   {
    "question": "Will FC Basel 1893 vs. FC Zurich end in a draw?",
    "slug": "sui-fcb-fcz-2026-12-19-draw",
    "url": "https://polymarket.com/market/sui-fcb-fcz-2026-12-19-draw",
-   "prob": 98.8,
+   "prob": 99.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    98.8,
-    1.2
+    99.05,
+    0.95
    ],
-   "vol24h": 178122,
-   "volTotal": 178122,
-   "liquidity": 27193,
+   "vol24h": 178317,
+   "volTotal": 178317,
+   "liquidity": 27732,
    "endDate": "2026-12-19T19:30:00Z",
    "endKst": "2026-12-20 04:30",
    "category": "스포츠",
    "event": "FC Basel 1893 vs. FC Zurich",
    "ended": true,
-   "prevProb": 98.3,
-   "delta": 0.5
-  },
-  {
-   "question": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
-   "slug": "will-tulsi-gabbard-win-the-2028-us-presidential-election",
-   "url": "https://polymarket.com/market/will-tulsi-gabbard-win-the-2028-us-presidential-election",
-   "prob": 0.15,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.15,
-    99.85
-   ],
-   "vol24h": 177075,
-   "volTotal": 36484684,
-   "liquidity": 965854,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Presidential Election Winner 2028",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $20,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-20000-by-december-31-2026-121-885-178-397-354-236-731-159-857",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-20000-by-december-31-2026-121-885-178-397-354-236-731-159-857",
-   "prob": 0.25,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.25,
-    99.75
-   ],
-   "vol24h": 176095,
-   "volTotal": 1812584,
-   "liquidity": 241689,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
-   "ended": false,
-   "prevProb": 0.25,
-   "delta": 0.0
-  },
-  {
-   "question": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
-   "slug": "will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
-   "url": "https://polymarket.com/market/will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
-   "prob": 86.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    86.05,
-    13.95
-   ],
-   "vol24h": 173068,
-   "volTotal": 1285701,
-   "liquidity": 16412,
-   "endDate": "2027-02-01T04:59:00Z",
-   "endKst": "2027-02-01 13:59",
-   "category": "문화",
-   "event": "Which movie has biggest opening weekend in 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 98.8,
+   "delta": 0.25
   },
   {
    "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
    "url": "https://polymarket.com/market/will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m",
-   "prob": 1.4,
+   "prob": 1.3,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    1.4,
-    98.6
+    1.3,
+    98.7
    ],
-   "vol24h": 164466,
-   "volTotal": 893595,
-   "liquidity": 47980,
+   "vol24h": 161200,
+   "volTotal": 930584,
+   "liquidity": 38245,
    "endDate": "2026-12-20T12:00:00Z",
    "endKst": "2026-12-20 21:00",
    "category": "문화",
    "event": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "ended": true,
+   "prevProb": 1.4,
+   "delta": -0.1
+  },
+  {
+   "question": "Big Bash League: Perth Scorchers vs Hobart Hurricanes",
+   "slug": "cricbbl-psc-hhu-2026-12-20",
+   "url": "https://polymarket.com/market/cricbbl-psc-hhu-2026-12-20",
+   "prob": 99.95,
+   "probLabel": "Perth Scorchers",
+   "outcomes": [
+    "Perth Scorchers",
+    "Hobart Hurricanes"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 156754,
+   "volTotal": 156837,
+   "liquidity": 54163,
+   "endDate": "2026-12-27T08:15:00Z",
+   "endKst": "2026-12-27 17:15",
+   "category": "스포츠",
+   "event": "Big Bash League: Perth Scorchers vs Hobart Hurricanes",
    "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Bitcoin reach $47,500 in December?",
-   "slug": "will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
-   "url": "https://polymarket.com/market/will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
-   "prob": 81.65,
+   "question": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+   "slug": "will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
+   "url": "https://polymarket.com/market/will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
+   "prob": 88.65,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    81.65,
-    18.35
+    88.65,
+    11.35
    ],
-   "vol24h": 158605,
-   "volTotal": 250913,
-   "liquidity": 58588,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in December?",
+   "vol24h": 151613,
+   "volTotal": 1294301,
+   "liquidity": 25430,
+   "endDate": "2027-02-01T04:59:00Z",
+   "endKst": "2027-02-01 13:59",
+   "category": "문화",
+   "event": "Which movie has biggest opening weekend in 2026?",
    "ended": false,
-   "prevProb": 94.15,
-   "delta": -12.5
-  },
-  {
-   "question": "Trump out as President before 2027?",
-   "slug": "trump-out-as-president-before-2027",
-   "url": "https://polymarket.com/market/trump-out-as-president-before-2027",
-   "prob": 0.35,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.35,
-    99.65
-   ],
-   "vol24h": 149088,
-   "volTotal": 17821605,
-   "liquidity": 633042,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Trump out as President before 2027?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "prob": 6.65,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    6.65,
-    93.35
-   ],
-   "vol24h": 148480,
-   "volTotal": 7789300,
-   "liquidity": 152029,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 86.05,
+   "delta": 2.6
   },
   {
    "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
@@ -468,9 +418,9 @@
     0.45,
     99.55
    ],
-   "vol24h": 146613,
-   "volTotal": 4147591,
-   "liquidity": 529159,
+   "vol24h": 150940,
+   "volTotal": 4169090,
+   "liquidity": 536527,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
@@ -480,34 +430,609 @@
    "delta": 0.0
   },
   {
+   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "prob": 84.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    84.5,
+    15.5
+   ],
+   "vol24h": 142600,
+   "volTotal": 6155225,
+   "liquidity": 990252,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
+   "prevProb": 82.5,
+   "delta": 2.0
+  },
+  {
+   "question": "Will Bitcoin reach $47,500 in December?",
+   "slug": "will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
+   "url": "https://polymarket.com/market/will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
+   "prob": 83.85,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    83.85,
+    16.15
+   ],
+   "vol24h": 140928,
+   "volTotal": 252889,
+   "liquidity": 50392,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in December?",
+   "ended": false,
+   "prevProb": 81.65,
+   "delta": 2.2
+  },
+  {
+   "question": "Will Runway default before 2028?",
+   "slug": "will-runway-default-before-2028",
+   "url": "https://polymarket.com/market/will-runway-default-before-2028",
+   "prob": 11.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    11.5,
+    88.5
+   ],
+   "vol24h": 133813,
+   "volTotal": 145179,
+   "liquidity": 5219,
+   "endDate": "2028-01-31T04:59:00Z",
+   "endKst": "2028-01-31 13:59",
+   "category": "경제",
+   "event": "Which AI companies default before 2028?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
    "question": "Spread: FC Zurich (-5.5)",
    "slug": "sui-fcb-fcz-2026-12-19-spread-away-5pt5",
    "url": "https://polymarket.com/market/sui-fcb-fcz-2026-12-19-spread-away-5pt5",
-   "prob": 42.6,
+   "prob": 49.25,
    "probLabel": "FC Zurich",
    "outcomes": [
     "FC Zurich",
     "FC Basel 1893"
    ],
    "prices": [
-    42.6,
-    57.4
+    49.25,
+    50.75
    ],
-   "vol24h": 132980,
-   "volTotal": 132980,
-   "liquidity": 76313,
+   "vol24h": 133482,
+   "volTotal": 133482,
+   "liquidity": 110595,
    "endDate": "2026-12-19T19:30:00Z",
    "endKst": "2026-12-20 04:30",
    "category": "스포츠",
    "event": "FC Basel 1893 vs. FC Zurich - More Markets",
    "ended": true,
+   "prevProb": 42.6,
+   "delta": 6.65
+  },
+  {
+   "question": "Teyonah Parris as Monica Rambeau?",
+   "slug": "teyonah-parris-as-monica-rambeau",
+   "url": "https://polymarket.com/market/teyonah-parris-as-monica-rambeau",
+   "prob": 99.95,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 130441,
+   "volTotal": 353515,
+   "liquidity": 198579,
+   "endDate": "2027-07-01T03:59:00Z",
+   "endKst": "2027-07-01 12:59",
+   "category": "문화",
+   "event": "Which characters will appear in Avengers: Doomsday?",
+   "ended": false,
+   "prevProb": 99.95,
+   "delta": 0.0
+  },
+  {
+   "question": "Will Utah Jazz win the 2027 NBA Finals?",
+   "slug": "will-utah-jazz-win-the-2027-nba-finals",
+   "url": "https://polymarket.com/market/will-utah-jazz-win-the-2027-nba-finals",
+   "prob": 0.2,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.2,
+    99.8
+   ],
+   "vol24h": 128448,
+   "volTotal": 2002500,
+   "liquidity": 183646,
+   "endDate": "2027-07-01T03:59:00Z",
+   "endKst": "2027-07-01 12:59",
+   "category": "스포츠",
+   "event": "NBA: 2027 Champion",
+   "ended": false,
    "prevProb": null,
    "delta": null
+  },
+  {
+   "question": "Spread: Calcio Desenzano (-5.5)",
+   "slug": "serc-des-cit-2026-12-20-spread-home-5pt5",
+   "url": "https://polymarket.com/market/serc-des-cit-2026-12-20-spread-home-5pt5",
+   "prob": 35.0,
+   "probLabel": "Calcio Desenzano",
+   "outcomes": [
+    "Calcio Desenzano",
+    "AS Cittadella"
+   ],
+   "prices": [
+    35.0,
+    65.0
+   ],
+   "vol24h": 123859,
+   "volTotal": 123859,
+   "liquidity": 93,
+   "endDate": "2026-12-20T11:30:00Z",
+   "endKst": "2026-12-20 20:30",
+   "category": "스포츠",
+   "event": "Calcio Desenzano vs. AS Cittadella - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Bologna FC 1909 win on 2026-12-20?",
+   "slug": "sea-fio-bol-2026-12-20-bol",
+   "url": "https://polymarket.com/market/sea-fio-bol-2026-12-20-bol",
+   "prob": 8.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    8.5,
+    91.5
+   ],
+   "vol24h": 118576,
+   "volTotal": 118946,
+   "liquidity": 207639,
+   "endDate": "2026-12-20T11:30:00Z",
+   "endKst": "2026-12-20 20:30",
+   "category": "스포츠",
+   "event": "ACF Fiorentina vs. Bologna FC 1909",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Dota 2: Monaspa vs Legends Gaming (BO3) - CIS Battle Group Stage",
+   "slug": "dota2-mnsp-legend1-2026-12-20",
+   "url": "https://polymarket.com/market/dota2-mnsp-legend1-2026-12-20",
+   "prob": 0.05,
+   "probLabel": "Monaspa",
+   "outcomes": [
+    "Monaspa",
+    "Legends Gaming"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 113790,
+   "volTotal": 113790,
+   "liquidity": 128490,
+   "endDate": "2026-12-20T14:15:00Z",
+   "endKst": "2026-12-20 23:15",
+   "category": "스포츠",
+   "event": "Dota 2: Monaspa vs Legends Gaming (BO3) - CIS Battle Group Stage",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Spread: Packers (-13.5)",
+   "slug": "nfl-mia-gb-2026-12-20-spread-home-13pt5",
+   "url": "https://polymarket.com/market/nfl-mia-gb-2026-12-20-spread-home-13pt5",
+   "prob": 50.5,
+   "probLabel": "Packers",
+   "outcomes": [
+    "Packers",
+    "Dolphins"
+   ],
+   "prices": [
+    50.5,
+    49.5
+   ],
+   "vol24h": 112195,
+   "volTotal": 113429,
+   "liquidity": 400562,
+   "endDate": "2026-12-20T18:00:00Z",
+   "endKst": "2026-12-21 03:00",
+   "category": "스포츠",
+   "event": "Dolphins vs. Packers",
+   "ended": false,
+   "prevProb": 50.5,
+   "delta": 0.0
   },
   {
    "question": "Will John McEntee win the 2028 US Presidential Election?",
    "slug": "will-john-mcentee-win-the-2028-us-presidential-election",
    "url": "https://polymarket.com/market/will-john-mcentee-win-the-2028-us-presidential-election",
+   "prob": 2.25,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    2.25,
+    97.75
+   ],
+   "vol24h": 110454,
+   "volTotal": 398707,
+   "liquidity": 305341,
+   "endDate": "2028-11-08T04:59:00Z",
+   "endKst": "2028-11-08 13:59",
+   "category": "정치",
+   "event": "Presidential Election Winner 2028",
+   "ended": false,
+   "prevProb": 2.2,
+   "delta": 0.05
+  },
+  {
+   "question": "Spread: Packers (-14.5)",
+   "slug": "nfl-mia-gb-2026-12-20-spread-home-14pt5",
+   "url": "https://polymarket.com/market/nfl-mia-gb-2026-12-20-spread-home-14pt5",
+   "prob": 44.5,
+   "probLabel": "Packers",
+   "outcomes": [
+    "Packers",
+    "Dolphins"
+   ],
+   "prices": [
+    44.5,
+    55.5
+   ],
+   "vol24h": 106014,
+   "volTotal": 106291,
+   "liquidity": 317346,
+   "endDate": "2026-12-20T18:00:00Z",
+   "endKst": "2026-12-21 03:00",
+   "category": "스포츠",
+   "event": "Dolphins vs. Packers",
+   "ended": false,
+   "prevProb": 44.5,
+   "delta": 0.0
+  },
+  {
+   "question": "Will FC Basel 1893 win on 2026-12-19?",
+   "slug": "sui-fcb-fcz-2026-12-19-fcb",
+   "url": "https://polymarket.com/market/sui-fcb-fcz-2026-12-19-fcb",
+   "prob": 1.2,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    1.2,
+    98.8
+   ],
+   "vol24h": 102392,
+   "volTotal": 103012,
+   "liquidity": 33098,
+   "endDate": "2026-12-19T19:30:00Z",
+   "endKst": "2026-12-20 04:30",
+   "category": "스포츠",
+   "event": "FC Basel 1893 vs. FC Zurich",
+   "ended": true,
+   "prevProb": 2.55,
+   "delta": -1.35
+  },
+  {
+   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "prob": 6.95,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    6.95,
+    93.05
+   ],
+   "vol24h": 101488,
+   "volTotal": 7792599,
+   "liquidity": 140465,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in 2026?",
+   "ended": false,
+   "prevProb": 6.65,
+   "delta": 0.3
+  },
+  {
+   "question": "ACF Fiorentina vs. Bologna FC 1909: O/U 1.5",
+   "slug": "sea-fio-bol-2026-12-20-total-1pt5",
+   "url": "https://polymarket.com/market/sea-fio-bol-2026-12-20-total-1pt5",
+   "prob": 79.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    79.5,
+    20.5
+   ],
+   "vol24h": 101220,
+   "volTotal": 101309,
+   "liquidity": 1523073,
+   "endDate": "2026-12-20T11:30:00Z",
+   "endKst": "2026-12-20 20:30",
+   "category": "스포츠",
+   "event": "ACF Fiorentina vs. Bologna FC 1909 - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Manchester United FC win on 2026-12-20?",
+   "slug": "epl-ars-mun-2026-12-20-mun",
+   "url": "https://polymarket.com/market/epl-ars-mun-2026-12-20-mun",
+   "prob": 12.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    12.5,
+    87.5
+   ],
+   "vol24h": 100830,
+   "volTotal": 170844,
+   "liquidity": 675057,
+   "endDate": "2026-12-20T16:30:00Z",
+   "endKst": "2026-12-21 01:30",
+   "category": "스포츠",
+   "event": "Arsenal FC vs. Manchester United FC",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Chicago Bulls win the 2027 NBA Finals?",
+   "slug": "will-chicago-bulls-win-the-2027-nba-finals",
+   "url": "https://polymarket.com/market/will-chicago-bulls-win-the-2027-nba-finals",
+   "prob": 0.35,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.35,
+    99.65
+   ],
+   "vol24h": 97838,
+   "volTotal": 1819156,
+   "liquidity": 201175,
+   "endDate": "2027-07-01T03:59:00Z",
+   "endKst": "2027-07-01 12:59",
+   "category": "스포츠",
+   "event": "NBA: 2027 Champion",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will the price of Bitcoin be above $50,000 on December 20?",
+   "slug": "bitcoin-above-50k-on-december-20-2026",
+   "url": "https://polymarket.com/market/bitcoin-above-50k-on-december-20-2026",
+   "prob": 0.15,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.15,
+    99.85
+   ],
+   "vol24h": 97767,
+   "volTotal": 120997,
+   "liquidity": 42303,
+   "endDate": "2026-12-20T17:00:00Z",
+   "endKst": "2026-12-21 02:00",
+   "category": "암호화폐",
+   "event": "Bitcoin above ___ on December 20?",
+   "ended": false,
+   "prevProb": 0.6,
+   "delta": -0.45
+  },
+  {
+   "question": "FC Basel 1893 vs. FC Zurich: O/U 0.5",
+   "slug": "sui-fcb-fcz-2026-12-19-total-0pt5",
+   "url": "https://polymarket.com/market/sui-fcb-fcz-2026-12-19-total-0pt5",
+   "prob": 98.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    98.5,
+    1.5
+   ],
+   "vol24h": 97173,
+   "volTotal": 97283,
+   "liquidity": 28526,
+   "endDate": "2026-12-19T19:30:00Z",
+   "endKst": "2026-12-20 04:30",
+   "category": "스포츠",
+   "event": "FC Basel 1893 vs. FC Zurich - More Markets",
+   "ended": true,
+   "prevProb": 99.25,
+   "delta": -0.75
+  },
+  {
+   "question": "Calcio Desenzano vs. AS Cittadella: O/U 8.5",
+   "slug": "serc-des-cit-2026-12-20-total-8pt5",
+   "url": "https://polymarket.com/market/serc-des-cit-2026-12-20-total-8pt5",
+   "prob": 8.4,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    8.4,
+    91.6
+   ],
+   "vol24h": 93926,
+   "volTotal": 93926,
+   "liquidity": 248,
+   "endDate": "2026-12-20T11:30:00Z",
+   "endKst": "2026-12-20 20:30",
+   "category": "스포츠",
+   "event": "Calcio Desenzano vs. AS Cittadella - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?",
+   "slug": "will-spider-man-brand-new-day-have-the-best-domestic-opening-weekend-in-2026",
+   "url": "https://polymarket.com/market/will-spider-man-brand-new-day-have-the-best-domestic-opening-weekend-in-2026",
+   "prob": 11.4,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    11.4,
+    88.6
+   ],
+   "vol24h": 91755,
+   "volTotal": 857294,
+   "liquidity": 40799,
+   "endDate": "2027-02-01T04:59:00Z",
+   "endKst": "2027-02-01 13:59",
+   "category": "문화",
+   "event": "Which movie has biggest opening weekend in 2026?",
+   "ended": false,
+   "prevProb": 14.25,
+   "delta": -2.85
+  },
+  {
+   "question": "Brie Larson as Captain Marvel?",
+   "slug": "brie-larson-as-captain-marvel",
+   "url": "https://polymarket.com/market/brie-larson-as-captain-marvel",
+   "prob": 99.95,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 90196,
+   "volTotal": 411359,
+   "liquidity": 81022,
+   "endDate": "2027-07-01T03:59:00Z",
+   "endKst": "2027-07-01 12:59",
+   "category": "문화",
+   "event": "Which characters will appear in Avengers: Doomsday?",
+   "ended": false,
+   "prevProb": 99.95,
+   "delta": 0.0
+  },
+  {
+   "question": "FC Basel 1893 vs. FC Zurich: FC Basel 1893 O/U 0.5",
+   "slug": "sui-fcb-fcz-2026-12-19-team-total-home-0pt5",
+   "url": "https://polymarket.com/market/sui-fcb-fcz-2026-12-19-team-total-home-0pt5",
+   "prob": 98.45,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    98.45,
+    1.55
+   ],
+   "vol24h": 84466,
+   "volTotal": 84466,
+   "liquidity": 18772,
+   "endDate": "2026-12-19T19:30:00Z",
+   "endKst": "2026-12-20 04:30",
+   "category": "스포츠",
+   "event": "FC Basel 1893 vs. FC Zurich - More Markets",
+   "ended": true,
+   "prevProb": 98.5,
+   "delta": -0.05
+  },
+  {
+   "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+   "slug": "will-jd-vance-win-the-2028-republican-presidential-nomination",
+   "url": "https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination",
+   "prob": 32.45,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    32.45,
+    67.55
+   ],
+   "vol24h": 72196,
+   "volTotal": 18099087,
+   "liquidity": 758266,
+   "endDate": "2028-11-08T04:59:00Z",
+   "endKst": "2028-11-08 13:59",
+   "category": "정치",
+   "event": "Republican Presidential Nominee 2028",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will the price of Bitcoin be above $48,000 on December 20?",
+   "slug": "bitcoin-above-48k-on-december-20-2026",
+   "url": "https://polymarket.com/market/bitcoin-above-48k-on-december-20-2026",
    "prob": 2.2,
    "probLabel": "Yes",
    "outcomes": [
@@ -518,13 +1043,63 @@
     2.2,
     97.8
    ],
-   "vol24h": 130005,
-   "volTotal": 396776,
-   "liquidity": 256631,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Presidential Election Winner 2028",
+   "vol24h": 72157,
+   "volTotal": 191127,
+   "liquidity": 33970,
+   "endDate": "2026-12-20T17:00:00Z",
+   "endKst": "2026-12-21 02:00",
+   "category": "암호화폐",
+   "event": "Bitcoin above ___ on December 20?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will CoreWeave default before 2028?",
+   "slug": "will-coreweave-default-before-2028-1",
+   "url": "https://polymarket.com/market/will-coreweave-default-before-2028-1",
+   "prob": 18.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    18.5,
+    81.5
+   ],
+   "vol24h": 71950,
+   "volTotal": 110466,
+   "liquidity": 10069,
+   "endDate": "2028-01-31T04:59:00Z",
+   "endKst": "2028-01-31 13:59",
+   "category": "경제",
+   "event": "Which AI companies default before 2028?",
+   "ended": false,
+   "prevProb": 17.0,
+   "delta": 1.5
+  },
+  {
+   "question": "Colts vs. Titans",
+   "slug": "nfl-ind-ten-2026-12-20",
+   "url": "https://polymarket.com/market/nfl-ind-ten-2026-12-20",
+   "prob": 49.5,
+   "probLabel": "Colts",
+   "outcomes": [
+    "Colts",
+    "Titans"
+   ],
+   "prices": [
+    49.5,
+    50.5
+   ],
+   "vol24h": 71863,
+   "volTotal": 73892,
+   "liquidity": 526404,
+   "endDate": "2026-12-20T18:00:00Z",
+   "endKst": "2026-12-21 03:00",
+   "category": "스포츠",
+   "event": "Colts vs. Titans",
    "ended": false,
    "prevProb": null,
    "delta": null
@@ -543,9 +1118,9 @@
     99.95,
     0.05
    ],
-   "vol24h": 122069,
+   "vol24h": 70778,
    "volTotal": 636079,
-   "liquidity": 640056,
+   "liquidity": 616435,
    "endDate": "2027-07-01T03:59:00Z",
    "endKst": "2027-07-01 12:59",
    "category": "문화",
@@ -555,79 +1130,29 @@
    "delta": 0.0
   },
   {
-   "question": "Counter-Strike: TYLOO vs 100RA (BO3) - eXTREMESLAND Stage 2 Playoffs",
-   "slug": "cs2-tyloo-100ra-2026-12-19",
-   "url": "https://polymarket.com/market/cs2-tyloo-100ra-2026-12-19",
-   "prob": 94.5,
-   "probLabel": "TYLOO",
-   "outcomes": [
-    "TYLOO",
-    "100RA"
-   ],
-   "prices": [
-    94.5,
-    5.5
-   ],
-   "vol24h": 117096,
-   "volTotal": 117096,
-   "liquidity": 47643,
-   "endDate": "2026-12-20T10:10:00Z",
-   "endKst": "2026-12-20 19:10",
-   "category": "스포츠",
-   "event": "Counter-Strike: TYLOO vs 100RA (BO3) - eXTREMESLAND Stage 2 Playoffs",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-   "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-   "prob": 82.5,
+   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+   "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-360m-and-400m",
+   "url": "https://polymarket.com/market/will-avengers-doomsday-opening-weekend-box-office-be-between-360m-and-400m",
+   "prob": 87.7,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    82.5,
-    17.5
+    87.7,
+    12.3
    ],
-   "vol24h": 112876,
-   "volTotal": 6123765,
-   "liquidity": 1229315,
-   "endDate": "2027-01-28T04:59:00Z",
-   "endKst": "2027-01-28 13:59",
-   "category": "경제",
-   "event": "Fed Decision in January?",
-   "ended": false,
-   "prevProb": 82.5,
-   "delta": 0.0
-  },
-  {
-   "question": "Spread: Packers (-13.5)",
-   "slug": "nfl-mia-gb-2026-12-20-spread-home-13pt5",
-   "url": "https://polymarket.com/market/nfl-mia-gb-2026-12-20-spread-home-13pt5",
-   "prob": 50.5,
-   "probLabel": "Packers",
-   "outcomes": [
-    "Packers",
-    "Dolphins"
-   ],
-   "prices": [
-    50.5,
-    49.5
-   ],
-   "vol24h": 111359,
-   "volTotal": 112586,
-   "liquidity": 323610,
-   "endDate": "2026-12-20T18:00:00Z",
-   "endKst": "2026-12-21 03:00",
-   "category": "스포츠",
-   "event": "Dolphins vs. Packers",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
+   "vol24h": 68040,
+   "volTotal": 401200,
+   "liquidity": 15879,
+   "endDate": "2026-12-20T12:00:00Z",
+   "endKst": "2026-12-20 21:00",
+   "category": "문화",
+   "event": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+   "ended": true,
+   "prevProb": 80.35,
+   "delta": 7.35
   },
   {
    "question": "Will Cohere default before 2028?",
@@ -643,413 +1168,38 @@
     10.5,
     89.5
    ],
-   "vol24h": 110830,
-   "volTotal": 156259,
-   "liquidity": 7328,
+   "vol24h": 66304,
+   "volTotal": 156398,
+   "liquidity": 10926,
    "endDate": "2028-01-31T04:59:00Z",
    "endKst": "2028-01-31 13:59",
    "category": "경제",
    "event": "Which AI companies default before 2028?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 10.5,
+   "delta": 0.0
   },
   {
-   "question": "Spread: Packers (-14.5)",
-   "slug": "nfl-mia-gb-2026-12-20-spread-home-14pt5",
-   "url": "https://polymarket.com/market/nfl-mia-gb-2026-12-20-spread-home-14pt5",
-   "prob": 44.5,
-   "probLabel": "Packers",
-   "outcomes": [
-    "Packers",
-    "Dolphins"
-   ],
-   "prices": [
-    44.5,
-    55.5
-   ],
-   "vol24h": 105640,
-   "volTotal": 105917,
-   "liquidity": 225250,
-   "endDate": "2026-12-20T18:00:00Z",
-   "endKst": "2026-12-21 03:00",
-   "category": "스포츠",
-   "event": "Dolphins vs. Packers",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Crystal Palace FC win on 2026-12-20?",
-   "slug": "epl-sun-cry-2026-12-20-cry",
-   "url": "https://polymarket.com/market/epl-sun-cry-2026-12-20-cry",
-   "prob": 31.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    31.5,
-    68.5
-   ],
-   "vol24h": 104752,
-   "volTotal": 106318,
-   "liquidity": 235061,
-   "endDate": "2026-12-20T14:00:00Z",
-   "endKst": "2026-12-20 23:00",
-   "category": "스포츠",
-   "event": "Sunderland AFC vs. Crystal Palace FC",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will FC Basel 1893 win on 2026-12-19?",
-   "slug": "sui-fcb-fcz-2026-12-19-fcb",
-   "url": "https://polymarket.com/market/sui-fcb-fcz-2026-12-19-fcb",
-   "prob": 2.55,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    2.55,
-    97.45
-   ],
-   "vol24h": 102518,
-   "volTotal": 102540,
-   "liquidity": 11443,
-   "endDate": "2026-12-19T19:30:00Z",
-   "endKst": "2026-12-20 04:30",
-   "category": "스포츠",
-   "event": "FC Basel 1893 vs. FC Zurich",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $5,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-5000-by-december-31-2026-jy3n-991-141-345-117-196-482-674-487-176-555",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-5000-by-december-31-2026-jy3n-991-141-345-117-196-482-674-487-176-555",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 99453,
-   "volTotal": 1435334,
-   "liquidity": 210946,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Teyonah Parris as Monica Rambeau?",
-   "slug": "teyonah-parris-as-monica-rambeau",
-   "url": "https://polymarket.com/market/teyonah-parris-as-monica-rambeau",
+   "question": "Dota 2: Inner Circle vs Yellow Submarine (BO3) - EPL Masters Group B",
+   "slug": "dota2-ic-yes-2026-12-20",
+   "url": "https://polymarket.com/market/dota2-ic-yes-2026-12-20",
    "prob": 99.95,
-   "probLabel": "Yes",
+   "probLabel": "Inner Circle",
    "outcomes": [
-    "Yes",
-    "No"
+    "Inner Circle",
+    "Yellow Submarine"
    ],
    "prices": [
     99.95,
     0.05
    ],
-   "vol24h": 98372,
-   "volTotal": 313403,
-   "liquidity": 232682,
-   "endDate": "2027-07-01T03:59:00Z",
-   "endKst": "2027-07-01 12:59",
-   "category": "문화",
-   "event": "Which characters will appear in Avengers: Doomsday?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "FC Basel 1893 vs. FC Zurich: O/U 0.5",
-   "slug": "sui-fcb-fcz-2026-12-19-total-0pt5",
-   "url": "https://polymarket.com/market/sui-fcb-fcz-2026-12-19-total-0pt5",
-   "prob": 99.25,
-   "probLabel": "Over",
-   "outcomes": [
-    "Over",
-    "Under"
-   ],
-   "prices": [
-    99.25,
-    0.75
-   ],
-   "vol24h": 95861,
-   "volTotal": 95861,
-   "liquidity": 16649,
-   "endDate": "2026-12-19T19:30:00Z",
-   "endKst": "2026-12-20 04:30",
+   "vol24h": 64513,
+   "volTotal": 64513,
+   "liquidity": 287169,
+   "endDate": "2026-12-20T16:00:00Z",
+   "endKst": "2026-12-21 01:00",
    "category": "스포츠",
-   "event": "FC Basel 1893 vs. FC Zurich - More Markets",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Together AI default before 2028?",
-   "slug": "will-together-ai-default-before-2028-1",
-   "url": "https://polymarket.com/market/will-together-ai-default-before-2028-1",
-   "prob": 11.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    11.5,
-    88.5
-   ],
-   "vol24h": 92107,
-   "volTotal": 111417,
-   "liquidity": 6898,
-   "endDate": "2028-01-31T04:59:00Z",
-   "endKst": "2028-01-31 13:59",
-   "category": "경제",
-   "event": "Which AI companies default before 2028?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
-   "slug": "cs2-fly-bcg-2026-12-20",
-   "url": "https://polymarket.com/market/cs2-fly-bcg-2026-12-20",
-   "prob": 51.5,
-   "probLabel": "FlyQuest",
-   "outcomes": [
-    "FlyQuest",
-    "BC.Game Esports"
-   ],
-   "prices": [
-    51.5,
-    48.5
-   ],
-   "vol24h": 91142,
-   "volTotal": 91142,
-   "liquidity": 677841,
-   "endDate": "2026-12-20T13:00:00Z",
-   "endKst": "2026-12-20 22:00",
-   "category": "스포츠",
-   "event": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "prob": 24.4,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    24.4,
-    75.6
-   ],
-   "vol24h": 88662,
-   "volTotal": 8006185,
-   "liquidity": 106023,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?",
-   "slug": "will-spider-man-brand-new-day-have-the-best-domestic-opening-weekend-in-2026",
-   "url": "https://polymarket.com/market/will-spider-man-brand-new-day-have-the-best-domestic-opening-weekend-in-2026",
-   "prob": 14.25,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    14.25,
-    85.75
-   ],
-   "vol24h": 87800,
-   "volTotal": 850200,
-   "liquidity": 10563,
-   "endDate": "2027-02-01T04:59:00Z",
-   "endKst": "2027-02-01 13:59",
-   "category": "문화",
-   "event": "Which movie has biggest opening weekend in 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "FC Basel 1893 vs. FC Zurich: FC Basel 1893 O/U 0.5",
-   "slug": "sui-fcb-fcz-2026-12-19-team-total-home-0pt5",
-   "url": "https://polymarket.com/market/sui-fcb-fcz-2026-12-19-team-total-home-0pt5",
-   "prob": 98.5,
-   "probLabel": "Over",
-   "outcomes": [
-    "Over",
-    "Under"
-   ],
-   "prices": [
-    98.5,
-    1.5
-   ],
-   "vol24h": 84259,
-   "volTotal": 84259,
-   "liquidity": 18478,
-   "endDate": "2026-12-19T19:30:00Z",
-   "endKst": "2026-12-20 04:30",
-   "category": "스포츠",
-   "event": "FC Basel 1893 vs. FC Zurich - More Markets",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $45,000 on December 19?",
-   "slug": "will-bitcoin-dip-to-45k-on-december-19-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-45k-on-december-19-2026",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 80969,
-   "volTotal": 81785,
-   "liquidity": 75516,
-   "endDate": "2026-12-20T05:00:00Z",
-   "endKst": "2026-12-20 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit on December 19?",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
-   "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-360m-and-400m",
-   "url": "https://polymarket.com/market/will-avengers-doomsday-opening-weekend-box-office-be-between-360m-and-400m",
-   "prob": 80.35,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    80.35,
-    19.65
-   ],
-   "vol24h": 80500,
-   "volTotal": 395849,
-   "liquidity": 11138,
-   "endDate": "2026-12-20T12:00:00Z",
-   "endKst": "2026-12-20 21:00",
-   "category": "문화",
-   "event": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $44,000 on December 19?",
-   "slug": "will-bitcoin-dip-to-44k-on-december-19-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-44k-on-december-19-2026",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 79741,
-   "volTotal": 80859,
-   "liquidity": 85973,
-   "endDate": "2026-12-20T05:00:00Z",
-   "endKst": "2026-12-20 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit on December 19?",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $46,000 on December 19?",
-   "slug": "will-bitcoin-dip-to-46k-on-december-19-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-46k-on-december-19-2026",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 78164,
-   "volTotal": 79058,
-   "liquidity": 37087,
-   "endDate": "2026-12-20T05:00:00Z",
-   "endKst": "2026-12-20 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit on December 19?",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Brie Larson as Captain Marvel?",
-   "slug": "brie-larson-as-captain-marvel",
-   "url": "https://polymarket.com/market/brie-larson-as-captain-marvel",
-   "prob": 99.95,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 76319,
-   "volTotal": 377182,
-   "liquidity": 129717,
-   "endDate": "2027-07-01T03:59:00Z",
-   "endKst": "2027-07-01 12:59",
-   "category": "문화",
-   "event": "Which characters will appear in Avengers: Doomsday?",
+   "event": "Dota 2: Inner Circle vs Yellow Submarine (BO3) - EPL Masters Group B",
    "ended": false,
    "prevProb": null,
    "delta": null
@@ -1058,199 +1208,49 @@
    "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 340m and 360m?",
    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-340m-and-360m",
    "url": "https://polymarket.com/market/will-avengers-doomsday-opening-weekend-box-office-be-between-340m-and-360m",
-   "prob": 15.95,
+   "prob": 10.25,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    15.95,
-    84.05
+    10.25,
+    89.75
    ],
-   "vol24h": 72263,
-   "volTotal": 366022,
-   "liquidity": 8355,
+   "vol24h": 63812,
+   "volTotal": 374646,
+   "liquidity": 8153,
    "endDate": "2026-12-20T12:00:00Z",
    "endKst": "2026-12-20 21:00",
    "category": "문화",
    "event": "\"Avengers: Doomsday\" Opening Weekend Box Office",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
+   "ended": true,
+   "prevProb": 15.95,
+   "delta": -5.7
   },
   {
-   "question": "Will CoreWeave default before 2028?",
-   "slug": "will-coreweave-default-before-2028-1",
-   "url": "https://polymarket.com/market/will-coreweave-default-before-2028-1",
-   "prob": 17.0,
+   "question": "Will Thinking Machines default before 2028?",
+   "slug": "will-thinking-machines-default-before-2028-1",
+   "url": "https://polymarket.com/market/will-thinking-machines-default-before-2028-1",
+   "prob": 14.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    17.0,
-    83.0
+    14.5,
+    85.5
    ],
-   "vol24h": 71638,
-   "volTotal": 110076,
-   "liquidity": 9964,
+   "vol24h": 63784,
+   "volTotal": 106855,
+   "liquidity": 7234,
    "endDate": "2028-01-31T04:59:00Z",
    "endKst": "2028-01-31 13:59",
    "category": "경제",
    "event": "Which AI companies default before 2028?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin reach $49,000 on December 19?",
-   "slug": "will-bitcoin-reach-49k-on-december-19-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-reach-49k-on-december-19-2026",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 68022,
-   "volTotal": 68668,
-   "liquidity": 71472,
-   "endDate": "2026-12-20T05:00:00Z",
-   "endKst": "2026-12-20 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit on December 19?",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Tulsi Gabbard win the 2028 Republican presidential nomination?",
-   "slug": "will-tulsi-gabbard-win-the-2028-republican-presidential-nomination",
-   "url": "https://polymarket.com/market/will-tulsi-gabbard-win-the-2028-republican-presidential-nomination",
-   "prob": 0.35,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.35,
-    99.65
-   ],
-   "vol24h": 67599,
-   "volTotal": 15436884,
-   "liquidity": 350731,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Republican Presidential Nominee 2028",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will the price of Bitcoin be above $50,000 on December 20?",
-   "slug": "bitcoin-above-50k-on-december-20-2026",
-   "url": "https://polymarket.com/market/bitcoin-above-50k-on-december-20-2026",
-   "prob": 0.6,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.6,
-    99.4
-   ],
-   "vol24h": 65566,
-   "volTotal": 85898,
-   "liquidity": 49950,
-   "endDate": "2026-12-20T17:00:00Z",
-   "endKst": "2026-12-21 02:00",
-   "category": "암호화폐",
-   "event": "Bitcoin above ___ on December 20?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin reach $48,000 on December 19?",
-   "slug": "will-bitcoin-reach-48k-on-december-19-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-reach-48k-on-december-19-2026",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 65091,
-   "volTotal": 65373,
-   "liquidity": 47724,
-   "endDate": "2026-12-20T05:00:00Z",
-   "endKst": "2026-12-20 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit on December 19?",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $42,000 December 14-20?",
-   "slug": "will-bitcoin-dip-to-42k-december-14-20-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-42k-december-14-20-2026",
-   "prob": 2.25,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    2.25,
-    97.75
-   ],
-   "vol24h": 64367,
-   "volTotal": 266313,
-   "liquidity": 47453,
-   "endDate": "2026-12-21T05:00:00Z",
-   "endKst": "2026-12-21 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit December 14-20?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Texas Tech vs. Miami (FL): O/U 62.5",
-   "slug": "cfb-txtech-mia-2026-12-19-total-62pt5",
-   "url": "https://polymarket.com/market/cfb-txtech-mia-2026-12-19-total-62pt5",
-   "prob": 99.95,
-   "probLabel": "Over",
-   "outcomes": [
-    "Over",
-    "Under"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 64150,
-   "volTotal": 80982,
-   "liquidity": 86175,
-   "endDate": "2026-12-20T00:30:00Z",
-   "endKst": "2026-12-20 09:30",
-   "category": "스포츠",
-   "event": "Texas Tech vs. Miami (FL)",
-   "ended": true,
    "prevProb": null,
    "delta": null
   }
