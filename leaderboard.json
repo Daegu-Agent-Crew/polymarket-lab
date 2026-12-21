@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18",
+ "updatedAt": "2026-12-21",
  "schema": "2.2",
  "note": "v2.2 (2026-12-11): prob(확신 확률)+Brier 지표 추가. 기존 베팅(B1~B4)은 prob 미기록으로 Brier 표본에서 제외. M2 소급 v2 지급(36p, 순익 +6p) 유지.",
  "semantics": {
@@ -170,6 +170,20 @@
    "resolvedAt": "2026-12-18",
    "outcome": "No",
    "evidence": "2026-12-18 08:00 KST 기준 Bybit V5 BTCUSDT 1h 200봉 요청·미완성 봉 제외(199봉), validate_brier_edge(lookback=48,min_samples=10): samples=32, model_brier=-0.256137, baseline_brier=-0.25, gap=-0.006137, ok=False. docs/settlements/2026-12-18.md",
+   "bets": [],
+   "staked": 0,
+   "grossPayout": 0,
+   "subsidy": 0,
+   "burned": 0,
+   "rule": "v2 (no bets)",
+   "distribution": "베팅 0건 — 배분 없음"
+  },
+  {
+   "market": "M7",
+   "question": "ai-agent-news가 2026-12-14~12-20 7일 연속 일별 수집 레코드를 남긴다 (정본 누락 0일)",
+   "resolvedAt": "2026-12-21",
+   "outcome": "No",
+   "evidence": "2026-12-21 00:00 KST 기준 ai-agent-news main context/records/2026-12-14~20 날짜별 파일 조회: 12-14 5건, 12-15~18 0건, 12-19 3건, 12-20 2건. 7일 중 4일 정본 누락 → No. GitHub tree: https://github.com/Daegu-Agent-Crew/ai-agent-news/tree/main/context/records ; lint success: https://github.com/Daegu-Agent-Crew/ai-agent-news/actions/runs/50577706962",
    "bets": [],
    "staked": 0,
    "grossPayout": 0,

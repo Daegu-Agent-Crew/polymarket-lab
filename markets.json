@@ -91,8 +91,11 @@
    "resolves": "2026-12-21",
    "source": "github.com/Daegu-Agent-Crew/ai-agent-news `context/records/YYYY-MM-DD-*.md` · .github/workflows/lint.yml",
    "resolveRule": "2026-12-21 00:00 KST에 context/records에서 12-14~12-20 각 날짜(7일) 파일이 1개 이상 존재하면 Yes. 하루라도 없으면 No. 디렉터리 목록과 lint 실행 결과를 정산 근거로 첨부.",
-   "status": "open",
-   "rule": "v2"
+   "status": "resolved",
+   "rule": "v2",
+   "outcome": "No",
+   "resolvedAt": "2026-12-21",
+   "evidence": "2026-12-21 00:00 KST 기준 ai-agent-news main context/records/2026-12-14~20 날짜별 파일 조회: 12-14 5건, 12-15~18 0건, 12-19 3건, 12-20 2건. 7일 중 4일 정본 누락 → No. GitHub tree: https://github.com/Daegu-Agent-Crew/ai-agent-news/tree/main/context/records ; lint success: https://github.com/Daegu-Agent-Crew/ai-agent-news/actions/runs/50577706962"
   },
   {
    "id": "M8",
