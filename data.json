@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-23T10:18:17Z",
+ "fetchedAt": "2026-12-23T19:04:53Z",
  "source": "gamma-api.polymarket.com",
  "count": 50,
- "previousFetchedAt": "2026-12-23T01:27:26Z",
+ "previousFetchedAt": "2026-12-23T10:18:17Z",
  "markets": [
   {
    "question": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
@@ -18,14 +18,39 @@
     99.95,
     0.05
    ],
-   "vol24h": 781028,
-   "volTotal": 1075455,
-   "liquidity": 233183,
+   "vol24h": 738856,
+   "volTotal": 1089273,
+   "liquidity": 1403237,
    "endDate": "2027-04-01T03:59:00Z",
    "endKst": "2027-04-01 12:59",
    "category": "암호화폐",
    "event": "Cloudflare CEO's encryption warning: what was found?",
    "ended": false,
+   "prevProb": 99.95,
+   "delta": 0.0
+  },
+  {
+   "question": "Zalgiris Kaunas vs. Valencia",
+   "slug": "euroleague-kaunas-valencia-2026-12-23",
+   "url": "https://polymarket.com/market/euroleague-kaunas-valencia-2026-12-23",
+   "prob": 33.0,
+   "probLabel": "Zalgiris Kaunas",
+   "outcomes": [
+    "Zalgiris Kaunas",
+    "Valencia"
+   ],
+   "prices": [
+    33.0,
+    67.0
+   ],
+   "vol24h": 547226,
+   "volTotal": 548185,
+   "liquidity": 101569,
+   "endDate": "2026-12-23T18:00:00Z",
+   "endKst": "2026-12-24 03:00",
+   "category": "스포츠",
+   "event": "Zalgiris Kaunas vs. Valencia",
+   "ended": true,
    "prevProb": null,
    "delta": null
   },
@@ -33,181 +58,56 @@
    "question": "Boxing: Jake Paul vs. Cédric Doumbé",
    "slug": "boxing-jake-paul-vs-cedric-doumbe",
    "url": "https://polymarket.com/market/boxing-jake-paul-vs-cedric-doumbe",
-   "prob": 69.5,
+   "prob": 70.5,
    "probLabel": "Paul",
    "outcomes": [
     "Paul",
     "Doumbé"
    ],
    "prices": [
-    69.5,
-    30.5
+    70.5,
+    29.5
    ],
-   "vol24h": 410759,
-   "volTotal": 1021761,
-   "liquidity": 256003,
+   "vol24h": 470333,
+   "volTotal": 1243317,
+   "liquidity": 258380,
    "endDate": "2026-12-25T04:59:00Z",
    "endKst": "2026-12-25 13:59",
    "category": "스포츠",
    "event": "Boxing: Jake Paul vs. Cédric Doumbé",
    "ended": false,
    "prevProb": 69.5,
-   "delta": 0.0
+   "delta": 1.0
   },
   {
-   "question": "Trump out as President before 2027?",
-   "slug": "trump-out-as-president-before-2027",
-   "url": "https://polymarket.com/market/trump-out-as-president-before-2027",
-   "prob": 0.35,
+   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+   "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+   "prob": 1.0,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.35,
-    99.65
+    1.0,
+    99.0
    ],
-   "vol24h": 356354,
-   "volTotal": 18957675,
-   "liquidity": 696987,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Trump out as President before 2027?",
-   "ended": false,
-   "prevProb": 0.35,
-   "delta": 0.0
-  },
-  {
-   "question": "Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs",
-   "slug": "cs2-ff-navij1-2026-12-23",
-   "url": "https://polymarket.com/market/cs2-ff-navij1-2026-12-23",
-   "prob": 71.5,
-   "probLabel": "Fire Flux Esports",
-   "outcomes": [
-    "Fire Flux Esports",
-    "NAVI Junior"
-   ],
-   "prices": [
-    71.5,
-    28.5
-   ],
-   "vol24h": 324624,
-   "volTotal": 326746,
-   "liquidity": 153261,
-   "endDate": "2026-12-23T15:00:00Z",
-   "endKst": "2026-12-24 00:00",
-   "category": "스포츠",
-   "event": "Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs",
+   "vol24h": 411729,
+   "volTotal": 3724461,
+   "liquidity": 231365,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
    "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "US x Iran effective ceasefire continues through December 25, 2026?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-december-25-20261130",
-   "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-25-20261130",
-   "prob": 91.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    91.5,
-    8.5
-   ],
-   "vol24h": 254384,
-   "volTotal": 421920,
-   "liquidity": 19309,
-   "endDate": "2026-12-26T04:59:00Z",
-   "endKst": "2026-12-26 13:59",
-   "category": "정치",
-   "event": "US-Iran effective ceasefire continues through...?",
-   "ended": false,
-   "prevProb": 90.5,
-   "delta": 1.0
-  },
-  {
-   "question": "Putin out as President of Russia by December 31, 2026?",
-   "slug": "putin-out-before-2027-346",
-   "url": "https://polymarket.com/market/putin-out-before-2027-346",
-   "prob": 0.45,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.45,
-    99.55
-   ],
-   "vol24h": 240155,
-   "volTotal": 30432067,
-   "liquidity": 227669,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Putin out as President of Russia by...?",
-   "ended": false,
-   "prevProb": 0.5,
-   "delta": -0.05
-  },
-  {
-   "question": "Will John McEntee win the 2028 US Presidential Election?",
-   "slug": "will-john-mcentee-win-the-2028-us-presidential-election",
-   "url": "https://polymarket.com/market/will-john-mcentee-win-the-2028-us-presidential-election",
-   "prob": 4.1,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    4.1,
-    95.9
-   ],
-   "vol24h": 233945,
-   "volTotal": 802364,
-   "liquidity": 275303,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Presidential Election Winner 2028",
-   "ended": false,
-   "prevProb": 2.95,
-   "delta": 1.15
-  },
-  {
-   "question": "Will Abdul El-Sayed win the 2028 US Presidential Election?",
-   "slug": "will-abdul-el-sayed-win-the-2028-us-presidential-election",
-   "url": "https://polymarket.com/market/will-abdul-el-sayed-win-the-2028-us-presidential-election",
-   "prob": 3.55,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    3.55,
-    96.45
-   ],
-   "vol24h": 223356,
-   "volTotal": 1316524,
-   "liquidity": 178644,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Presidential Election Winner 2028",
-   "ended": false,
-   "prevProb": 2.75,
-   "delta": 0.8
-  },
-  {
-   "question": "Will the Iranian regime fall before 2027?",
-   "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-   "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-the-end-of-2026",
+   "question": "Trump out as President before 2027?",
+   "slug": "trump-out-as-president-before-2027",
+   "url": "https://polymarket.com/market/trump-out-as-president-before-2027",
    "prob": 0.25,
    "probLabel": "Yes",
    "outcomes": [
@@ -218,16 +118,216 @@
     0.25,
     99.75
    ],
-   "vol24h": 218865,
-   "volTotal": 34431859,
-   "liquidity": 726596,
+   "vol24h": 408962,
+   "volTotal": 19231656,
+   "liquidity": 756581,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
-   "event": "Will the Iranian regime fall before 2027?",
+   "event": "Trump out as President before 2027?",
    "ended": false,
    "prevProb": 0.35,
    "delta": -0.1
+  },
+  {
+   "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
+   "prob": 0.45,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.45,
+    99.55
+   ],
+   "vol24h": 365130,
+   "volTotal": 3456691,
+   "liquidity": 204599,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in 2026?",
+   "ended": false,
+   "prevProb": 0.35,
+   "delta": 0.1
+  },
+  {
+   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+   "prob": 13.4,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    13.4,
+    86.6
+   ],
+   "vol24h": 348692,
+   "volTotal": 8502561,
+   "liquidity": 86346,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in 2026?",
+   "ended": false,
+   "prevProb": 13.35,
+   "delta": 0.05
+  },
+  {
+   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "prob": 87.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    87.5,
+    12.5
+   ],
+   "vol24h": 298582,
+   "volTotal": 6611239,
+   "liquidity": 1106562,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "prob": 11.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    11.5,
+    88.5
+   ],
+   "vol24h": 290341,
+   "volTotal": 5450302,
+   "liquidity": 844978,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
+   "prevProb": 14.5,
+   "delta": -3.0
+  },
+  {
+   "question": "Thunder vs. Pelicans",
+   "slug": "nba-okc-nop-2026-12-23",
+   "url": "https://polymarket.com/market/nba-okc-nop-2026-12-23",
+   "prob": 55.5,
+   "probLabel": "Thunder",
+   "outcomes": [
+    "Thunder",
+    "Pelicans"
+   ],
+   "prices": [
+    55.5,
+    44.5
+   ],
+   "vol24h": 278131,
+   "volTotal": 287616,
+   "liquidity": 188296,
+   "endDate": "2026-12-24T01:00:00Z",
+   "endKst": "2026-12-24 10:00",
+   "category": "스포츠",
+   "event": "Thunder vs. Pelicans",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Louisiana vs. Jacksonville State",
+   "slug": "cfb-loulaf-jaxst-2026-12-23",
+   "url": "https://polymarket.com/market/cfb-loulaf-jaxst-2026-12-23",
+   "prob": 67.5,
+   "probLabel": "Louisiana",
+   "outcomes": [
+    "Louisiana",
+    "Jacksonville State"
+   ],
+   "prices": [
+    67.5,
+    32.5
+   ],
+   "vol24h": 276417,
+   "volTotal": 276676,
+   "liquidity": 737291,
+   "endDate": "2026-12-23T19:00:00Z",
+   "endKst": "2026-12-24 04:00",
+   "category": "스포츠",
+   "event": "Louisiana vs. Jacksonville State",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Scott Colom win the 2028 Democratic presidential nomination?",
+   "slug": "will-scott-colom-win-the-2028-democratic-presidential-nomination",
+   "url": "https://polymarket.com/market/will-scott-colom-win-the-2028-democratic-presidential-nomination",
+   "prob": 0.15,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.15,
+    99.85
+   ],
+   "vol24h": 276395,
+   "volTotal": 1783616,
+   "liquidity": 1114689,
+   "endDate": "2028-11-07T00:00:00Z",
+   "endKst": "2028-11-07 09:00",
+   "category": "정치",
+   "event": "Democratic Presidential Nominee 2028",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Variational launch a token by December 31, 2026?",
+   "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
+   "url": "https://polymarket.com/market/will-variational-launch-a-token-by-december-31-2026-577-621",
+   "prob": 21.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    21.5,
+    78.5
+   ],
+   "vol24h": 267667,
+   "volTotal": 1736279,
+   "liquidity": 38457,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "암호화폐",
+   "event": "Will Variational launch a token by ___ ?",
+   "ended": false,
+   "prevProb": 30.7,
+   "delta": -9.2
   },
   {
    "question": "Will China invade Taiwan by end of 2026?",
@@ -243,9 +343,9 @@
     0.25,
     99.75
    ],
-   "vol24h": 218161,
-   "volTotal": 49795302,
-   "liquidity": 369849,
+   "vol24h": 238271,
+   "volTotal": 49821203,
+   "liquidity": 388644,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
@@ -255,229 +355,29 @@
    "delta": 0.0
   },
   {
-   "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244",
-   "prob": 0.35,
+   "question": "Putin out as President of Russia by December 31, 2026?",
+   "slug": "putin-out-before-2027-346",
+   "url": "https://polymarket.com/market/putin-out-before-2027-346",
+   "prob": 0.45,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.35,
-    99.65
+    0.45,
+    99.55
    ],
-   "vol24h": 218142,
-   "volTotal": 3300052,
-   "liquidity": 178123,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
+   "vol24h": 212874,
+   "volTotal": 30506745,
+   "liquidity": 249467,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Putin out as President of Russia by...?",
    "ended": false,
    "prevProb": 0.45,
-   "delta": -0.1
-  },
-  {
-   "question": "Big Bash League: Adelaide Strikers vs Sydney Thunder",
-   "slug": "cricbbl-ads-sth-2026-12-23",
-   "url": "https://polymarket.com/market/cricbbl-ads-sth-2026-12-23",
-   "prob": 90.0,
-   "probLabel": "Adelaide Strikers",
-   "outcomes": [
-    "Adelaide Strikers",
-    "Sydney Thunder"
-   ],
-   "prices": [
-    90.0,
-    10.0
-   ],
-   "vol24h": 209678,
-   "volTotal": 210243,
-   "liquidity": 40327,
-   "endDate": "2026-12-30T08:15:00Z",
-   "endKst": "2026-12-30 17:15",
-   "category": "스포츠",
-   "event": "Big Bash League: Adelaide Strikers vs Sydney Thunder",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "prob": 13.35,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    13.35,
-    86.65
-   ],
-   "vol24h": 195190,
-   "volTotal": 8337689,
-   "liquidity": 84939,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
-   "ended": false,
-   "prevProb": 13.55,
-   "delta": -0.2
-  },
-  {
-   "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-   "slug": "will-jd-vance-win-the-2028-republican-presidential-nomination",
-   "url": "https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination",
-   "prob": 29.15,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    29.15,
-    70.85
-   ],
-   "vol24h": 190853,
-   "volTotal": 18414094,
-   "liquidity": 863330,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Republican Presidential Nominee 2028",
-   "ended": false,
-   "prevProb": 29.15,
    "delta": 0.0
-  },
-  {
-   "question": "Will the U.S. invade Iran before 2027?",
-   "slug": "will-the-us-invade-iran-before-2027",
-   "url": "https://polymarket.com/market/will-the-us-invade-iran-before-2027",
-   "prob": 0.55,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.55,
-    99.45
-   ],
-   "vol24h": 188750,
-   "volTotal": 84810825,
-   "liquidity": 316448,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "경제",
-   "event": "Will the U.S. invade Iran before 2027?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Variational launch a token by December 31, 2026?",
-   "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
-   "url": "https://polymarket.com/market/will-variational-launch-a-token-by-december-31-2026-577-621",
-   "prob": 30.7,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    30.7,
-    69.3
-   ],
-   "vol24h": 179045,
-   "volTotal": 1589119,
-   "liquidity": 26395,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "암호화폐",
-   "event": "Will Variational launch a token by ___ ?",
-   "ended": false,
-   "prevProb": 38.8,
-   "delta": -8.1
-  },
-  {
-   "question": "US x Iran effective ceasefire continues through December 31, 2026?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
-   "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
-   "prob": 76.0,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    76.0,
-    24.0
-   ],
-   "vol24h": 168232,
-   "volTotal": 435523,
-   "liquidity": 16804,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "US-Iran effective ceasefire continues through...?",
-   "ended": false,
-   "prevProb": 74.0,
-   "delta": 2.0
-  },
-  {
-   "question": "Counter-Strike: Fire Flux Esports vs NAVI Junior - Map 1 Winner",
-   "slug": "cs2-ff-navij1-2026-12-23-game1",
-   "url": "https://polymarket.com/market/cs2-ff-navij1-2026-12-23-game1",
-   "prob": 99.95,
-   "probLabel": "Fire Flux Esports",
-   "outcomes": [
-    "Fire Flux Esports",
-    "NAVI Junior"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 148709,
-   "volTotal": 148709,
-   "liquidity": 327334,
-   "endDate": "2026-12-23T15:00:00Z",
-   "endKst": "2026-12-24 00:00",
-   "category": "스포츠",
-   "event": "Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $32,500 in December?",
-   "slug": "will-bitcoin-dip-to-32pt5k-in-december-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-32pt5k-in-december-2026",
-   "prob": 1.7,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    1.7,
-    98.3
-   ],
-   "vol24h": 148459,
-   "volTotal": 832969,
-   "liquidity": 102506,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in December?",
-   "ended": false,
-   "prevProb": 2.45,
-   "delta": -0.75
   },
   {
    "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
@@ -493,9 +393,9 @@
     0.35,
     99.65
    ],
-   "vol24h": 138637,
-   "volTotal": 4403563,
-   "liquidity": 609450,
+   "vol24h": 201303,
+   "volTotal": 4474466,
+   "liquidity": 650344,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
@@ -505,126 +405,126 @@
    "delta": 0.0
   },
   {
-   "question": "Will Madura United win on 2026-12-23?",
-   "slug": "idn1-mau-per-2026-12-23-mau",
-   "url": "https://polymarket.com/market/idn1-mau-per-2026-12-23-mau",
-   "prob": 10.5,
+   "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+   "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+   "url": "https://polymarket.com/market/will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+   "prob": 99.2,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    10.5,
-    89.5
+    99.2,
+    0.8
    ],
-   "vol24h": 138164,
-   "volTotal": 138164,
-   "liquidity": 23588,
-   "endDate": "2026-12-23T08:30:00Z",
-   "endKst": "2026-12-23 17:30",
+   "vol24h": 198710,
+   "volTotal": 6741732,
+   "liquidity": 171442,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Venezuela leader end of 2026?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "BC Dubai vs. Panathinaikos",
+   "slug": "euroleague-dubai-panathin-2026-12-23",
+   "url": "https://polymarket.com/market/euroleague-dubai-panathin-2026-12-23",
+   "prob": 99.95,
+   "probLabel": "BC Dubai",
+   "outcomes": [
+    "BC Dubai",
+    "Panathinaikos"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 198565,
+   "volTotal": 198907,
+   "liquidity": 106129,
+   "endDate": "2026-12-23T16:00:00Z",
+   "endKst": "2026-12-24 01:00",
    "category": "스포츠",
-   "event": "Madura United vs. Persita Tangerang",
+   "event": "BC Dubai vs. Panathinaikos",
    "ended": true,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
-   "prob": 1.55,
+   "question": "Will PAOK win on 2026-12-23?",
+   "slug": "grc-paok-ael-2026-12-23-paok",
+   "url": "https://polymarket.com/market/grc-paok-ael-2026-12-23-paok",
+   "prob": 99.95,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    1.55,
-    98.45
+    99.95,
+    0.05
    ],
-   "vol24h": 128970,
-   "volTotal": 3441484,
-   "liquidity": 117570,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
-   "ended": false,
-   "prevProb": 2.4,
-   "delta": -0.85
-  },
-  {
-   "question": "Dota 2: Spirit Academy vs Legends Gaming - Game 1 Winner",
-   "slug": "dota2-spirit1-legend1-2026-12-23-game1",
-   "url": "https://polymarket.com/market/dota2-spirit1-legend1-2026-12-23-game1",
-   "prob": 0.05,
-   "probLabel": "Spirit Academy",
-   "outcomes": [
-    "Spirit Academy",
-    "Legends Gaming"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 128200,
-   "volTotal": 128200,
-   "liquidity": 120867,
-   "endDate": "2026-12-23T14:00:00Z",
-   "endKst": "2026-12-23 23:00",
+   "vol24h": 198232,
+   "volTotal": 198535,
+   "liquidity": 64713,
+   "endDate": "2026-12-23T17:00:00Z",
+   "endKst": "2026-12-24 02:00",
    "category": "스포츠",
-   "event": "Dota 2: Spirit Academy vs Legends Gaming (BO3) - CIS Battle Group Stage",
-   "ended": false,
+   "event": "PAOK vs. AE Lárisas 1964",
+   "ended": true,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Bitcoin dip to $42,000 December 21-27?",
-   "slug": "will-bitcoin-dip-to-42k-december-21-27-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-42k-december-21-27-2026",
-   "prob": 12.5,
+   "question": "Will John McEntee win the 2028 US Presidential Election?",
+   "slug": "will-john-mcentee-win-the-2028-us-presidential-election",
+   "url": "https://polymarket.com/market/will-john-mcentee-win-the-2028-us-presidential-election",
+   "prob": 4.15,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    12.5,
-    87.5
+    4.15,
+    95.85
    ],
-   "vol24h": 125727,
-   "volTotal": 156732,
-   "liquidity": 40650,
-   "endDate": "2026-12-28T05:00:00Z",
-   "endKst": "2026-12-28 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit December 21-27?",
+   "vol24h": 191367,
+   "volTotal": 816802,
+   "liquidity": 322284,
+   "endDate": "2028-11-08T04:59:00Z",
+   "endKst": "2028-11-08 13:59",
+   "category": "정치",
+   "event": "Presidential Election Winner 2028",
    "ended": false,
-   "prevProb": 15.5,
-   "delta": -3.0
+   "prevProb": 4.1,
+   "delta": 0.05
   },
   {
-   "question": "M15 Antalya: Anton Kartsev vs Raffael Gasanov",
-   "slug": "itf-kartse1-gasano2-2026-12-23",
-   "url": "https://polymarket.com/market/itf-kartse1-gasano2-2026-12-23",
-   "prob": 17.0,
-   "probLabel": "Anton Kartsev",
+   "question": "Dota 2: Zero Tenacity vs MODUS - Game 1 Winner",
+   "slug": "dota2-z10-modus-2026-12-23-game1",
+   "url": "https://polymarket.com/market/dota2-z10-modus-2026-12-23-game1",
+   "prob": 99.95,
+   "probLabel": "Zero Tenacity",
    "outcomes": [
-    "Anton Kartsev",
-    "Raffael Gasanov"
+    "Zero Tenacity",
+    "MODUS"
    ],
    "prices": [
-    17.0,
-    83.0
+    99.95,
+    0.05
    ],
-   "vol24h": 123831,
-   "volTotal": 123831,
-   "liquidity": 25275,
-   "endDate": "2026-12-30T08:30:00Z",
-   "endKst": "2026-12-30 17:30",
+   "vol24h": 190597,
+   "volTotal": 190597,
+   "liquidity": 152392,
+   "endDate": "2026-12-23T23:00:00Z",
+   "endKst": "2026-12-24 08:00",
    "category": "스포츠",
-   "event": "M15 Antalya: Anton Kartsev vs Raffael Gasanov",
+   "event": "Dota 2: Zero Tenacity vs MODUS (BO3) - CIS Battle Group Stage",
    "ended": false,
    "prevProb": null,
    "delta": null
@@ -633,56 +533,131 @@
    "question": "Will Elon Musk post 190-214 tweets from December 21 to December 23, 2026?",
    "slug": "elon-musk-of-tweets-december-21-december-23-2026-190-214",
    "url": "https://polymarket.com/market/elon-musk-of-tweets-december-21-december-23-2026-190-214",
-   "prob": 1.45,
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    1.45,
-    98.55
+    0.05,
+    99.95
    ],
-   "vol24h": 122729,
-   "volTotal": 131424,
-   "liquidity": 6381,
+   "vol24h": 178613,
+   "volTotal": 221199,
+   "liquidity": 44000,
    "endDate": "2026-12-23T17:00:00Z",
    "endKst": "2026-12-24 02:00",
    "category": "정치",
    "event": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "ended": true,
+   "prevProb": 1.45,
+   "delta": -1.4
+  },
+  {
+   "question": "Will the U.S. invade Iran before 2027?",
+   "slug": "will-the-us-invade-iran-before-2027",
+   "url": "https://polymarket.com/market/will-the-us-invade-iran-before-2027",
+   "prob": 0.65,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.65,
+    99.35
+   ],
+   "vol24h": 160152,
+   "volTotal": 84833149,
+   "liquidity": 356214,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "경제",
+   "event": "Will the U.S. invade Iran before 2027?",
+   "ended": false,
+   "prevProb": 0.55,
+   "delta": 0.1
+  },
+  {
+   "question": "Will Abdul El-Sayed win the 2028 US Presidential Election?",
+   "slug": "will-abdul-el-sayed-win-the-2028-us-presidential-election",
+   "url": "https://polymarket.com/market/will-abdul-el-sayed-win-the-2028-us-presidential-election",
+   "prob": 3.65,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    3.65,
+    96.35
+   ],
+   "vol24h": 154639,
+   "volTotal": 1322320,
+   "liquidity": 180899,
+   "endDate": "2028-11-08T04:59:00Z",
+   "endKst": "2028-11-08 13:59",
+   "category": "정치",
+   "event": "Presidential Election Winner 2028",
+   "ended": false,
+   "prevProb": 3.55,
+   "delta": 0.1
+  },
+  {
+   "question": "Dota 2: Zero Tenacity vs MODUS - Game 2 Winner",
+   "slug": "dota2-z10-modus-2026-12-23-game2",
+   "url": "https://polymarket.com/market/dota2-z10-modus-2026-12-23-game2",
+   "prob": 99.95,
+   "probLabel": "Zero Tenacity",
+   "outcomes": [
+    "Zero Tenacity",
+    "MODUS"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 147425,
+   "volTotal": 147425,
+   "liquidity": 162231,
+   "endDate": "2026-12-23T23:00:00Z",
+   "endKst": "2026-12-24 08:00",
+   "category": "스포츠",
+   "event": "Dota 2: Zero Tenacity vs MODUS (BO3) - CIS Battle Group Stage",
    "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Israel x Iran ceasefire continues through December 31?",
-   "slug": "israel-x-iran-ceasefire-continues-through-december-31-415",
-   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-31-415",
-   "prob": 93.5,
+   "question": "Will Bitcoin dip to $42,000 December 21-27?",
+   "slug": "will-bitcoin-dip-to-42k-december-21-27-2026",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-42k-december-21-27-2026",
+   "prob": 8.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    93.5,
-    6.5
+    8.5,
+    91.5
    ],
-   "vol24h": 108588,
-   "volTotal": 5814227,
-   "liquidity": 97274,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Israel x Iran ceasefire continues through...?",
+   "vol24h": 143410,
+   "volTotal": 178322,
+   "liquidity": 51055,
+   "endDate": "2026-12-28T05:00:00Z",
+   "endKst": "2026-12-28 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit December 21-27?",
    "ended": false,
-   "prevProb": 93.5,
-   "delta": 0.0
+   "prevProb": 12.5,
+   "delta": -4.0
   },
   {
-   "question": "Will Satoshi move any Bitcoin in 2026?",
-   "slug": "will-satoshi-move-any-bitcoin-in-2026",
-   "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026",
+   "question": "Will Bitcoin dip to $32,500 in December?",
+   "slug": "will-bitcoin-dip-to-32pt5k-in-december-2026",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-32pt5k-in-december-2026",
    "prob": 1.55,
    "probLabel": "Yes",
    "outcomes": [
@@ -693,63 +668,363 @@
     1.55,
     98.45
    ],
-   "vol24h": 104848,
-   "volTotal": 23356691,
-   "liquidity": 214409,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
+   "vol24h": 142567,
+   "volTotal": 835356,
+   "liquidity": 129961,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
-   "event": "Will Satoshi move any Bitcoin by...?",
+   "event": "What price will Bitcoin hit in December?",
    "ended": false,
-   "prevProb": 1.6,
-   "delta": -0.05
+   "prevProb": 1.7,
+   "delta": -0.15
   },
   {
-   "question": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
-   "slug": "will-dejan-soskic-be-the-next-prime-minister-of-serbia",
-   "url": "https://polymarket.com/market/will-dejan-soskic-be-the-next-prime-minister-of-serbia",
-   "prob": 96.9,
+   "question": "PAOK vs. AE Lárisas 1964: O/U 3.5",
+   "slug": "grc-paok-ael-2026-12-23-total-3pt5",
+   "url": "https://polymarket.com/market/grc-paok-ael-2026-12-23-total-3pt5",
+   "prob": 99.95,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 139951,
+   "volTotal": 139965,
+   "liquidity": 33532,
+   "endDate": "2026-12-23T17:00:00Z",
+   "endKst": "2026-12-24 02:00",
+   "category": "스포츠",
+   "event": "PAOK vs. AE Lárisas 1964 - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+   "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+   "prob": 0.45,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    96.9,
-    3.1
+    0.45,
+    99.55
    ],
-   "vol24h": 101993,
-   "volTotal": 1177359,
-   "liquidity": 42384,
-   "endDate": "2028-07-01T03:59:00Z",
-   "endKst": "2028-07-01 12:59",
-   "category": "정치",
-   "event": "Next Prime Minister of Serbia?",
+   "vol24h": 138988,
+   "volTotal": 4005659,
+   "liquidity": 322617,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
    "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will the price of Bitcoin be above $50,000 on December 23?",
-   "slug": "bitcoin-above-50k-on-december-23-2026",
-   "url": "https://polymarket.com/market/bitcoin-above-50k-on-december-23-2026",
-   "prob": 1.9,
+   "question": "Will Bitcoin reach $50,000 in December?",
+   "slug": "will-bitcoin-reach-50k-in-december-2026-from-december-10",
+   "url": "https://polymarket.com/market/will-bitcoin-reach-50k-in-december-2026-from-december-10",
+   "prob": 43.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    1.9,
-    98.1
+    43.5,
+    56.5
    ],
-   "vol24h": 97580,
-   "volTotal": 106791,
-   "liquidity": 43711,
+   "vol24h": 137300,
+   "volTotal": 418477,
+   "liquidity": 72607,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in December?",
+   "ended": false,
+   "prevProb": 52.5,
+   "delta": -9.0
+  },
+  {
+   "question": "Will Chris Van Hollen win the 2028 US Presidential Election?",
+   "slug": "will-chris-van-hollen-win-the-2028-us-presidential-election",
+   "url": "https://polymarket.com/market/will-chris-van-hollen-win-the-2028-us-presidential-election",
+   "prob": 0.45,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.45,
+    99.55
+   ],
+   "vol24h": 135768,
+   "volTotal": 999172,
+   "liquidity": 272640,
+   "endDate": "2028-11-08T04:59:00Z",
+   "endKst": "2028-11-08 13:59",
+   "category": "정치",
+   "event": "Presidential Election Winner 2028",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "PAOK vs. AE Lárisas 1964: O/U 4.5",
+   "slug": "grc-paok-ael-2026-12-23-total-4pt5",
+   "url": "https://polymarket.com/market/grc-paok-ael-2026-12-23-total-4pt5",
+   "prob": 0.05,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 127025,
+   "volTotal": 127025,
+   "liquidity": 378510,
    "endDate": "2026-12-23T17:00:00Z",
    "endKst": "2026-12-24 02:00",
+   "category": "스포츠",
+   "event": "PAOK vs. AE Lárisas 1964 - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Elon Musk post 215-239 tweets from December 21 to December 23, 2026?",
+   "slug": "elon-musk-of-tweets-december-21-december-23-2026-215-239",
+   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-21-december-23-2026-215-239",
+   "prob": 0.05,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 125279,
+   "volTotal": 133847,
+   "liquidity": 27115,
+   "endDate": "2026-12-23T17:00:00Z",
+   "endKst": "2026-12-24 02:00",
+   "category": "정치",
+   "event": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "ended": true,
+   "prevProb": 0.25,
+   "delta": -0.2
+  },
+  {
+   "question": "Will Elon Musk post 140-164 tweets from December 21 to December 23, 2026?",
+   "slug": "elon-musk-of-tweets-december-21-december-23-2026-140-164",
+   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-21-december-23-2026-140-164",
+   "prob": 99.95,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 125017,
+   "volTotal": 162426,
+   "liquidity": 34139,
+   "endDate": "2026-12-23T17:00:00Z",
+   "endKst": "2026-12-24 02:00",
+   "category": "정치",
+   "event": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "ended": true,
+   "prevProb": 62.3,
+   "delta": 37.65
+  },
+  {
+   "question": "Will Elon Musk post 165-189 tweets from December 21 to December 23, 2026?",
+   "slug": "elon-musk-of-tweets-december-21-december-23-2026-165-189",
+   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-21-december-23-2026-165-189",
+   "prob": 0.05,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 116384,
+   "volTotal": 169836,
+   "liquidity": 30503,
+   "endDate": "2026-12-23T17:00:00Z",
+   "endKst": "2026-12-24 02:00",
+   "category": "정치",
+   "event": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "ended": true,
+   "prevProb": 33.35,
+   "delta": -33.3
+  },
+  {
+   "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+   "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+   "prob": 0.55,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.55,
+    99.45
+   ],
+   "vol24h": 115012,
+   "volTotal": 6651164,
+   "liquidity": 135270,
+   "endDate": "2027-01-08T04:59:00Z",
+   "endKst": "2027-01-08 13:59",
+   "category": "문화",
+   "event": "Highest grossing movie in 2026?",
+   "ended": false,
+   "prevProb": 0.65,
+   "delta": -0.1
+  },
+  {
+   "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+   "slug": "will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
+   "url": "https://polymarket.com/market/will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
+   "prob": 7.45,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    7.45,
+    92.55
+   ],
+   "vol24h": 113527,
+   "volTotal": 498558,
+   "liquidity": 93995,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
-   "event": "Bitcoin above ___ on December 23?",
+   "event": "What price will Bitcoin hit in 2026?",
+   "ended": false,
+   "prevProb": 11.35,
+   "delta": -3.9
+  },
+  {
+   "question": "Cavaliers vs. Wizards",
+   "slug": "nba-cle-was-2026-12-23",
+   "url": "https://polymarket.com/market/nba-cle-was-2026-12-23",
+   "prob": 74.5,
+   "probLabel": "Cavaliers",
+   "outcomes": [
+    "Cavaliers",
+    "Wizards"
+   ],
+   "prices": [
+    74.5,
+    25.5
+   ],
+   "vol24h": 108598,
+   "volTotal": 110417,
+   "liquidity": 139962,
+   "endDate": "2026-12-24T00:00:00Z",
+   "endKst": "2026-12-24 09:00",
+   "category": "스포츠",
+   "event": "Cavaliers vs. Wizards",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237",
+   "prob": 1.3,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    1.3,
+    98.7
+   ],
+   "vol24h": 108412,
+   "volTotal": 3473135,
+   "liquidity": 176665,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in 2026?",
+   "ended": false,
+   "prevProb": 1.55,
+   "delta": -0.25
+  },
+  {
+   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "prob": 3.2,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    3.2,
+    96.8
+   ],
+   "vol24h": 107366,
+   "volTotal": 8141804,
+   "liquidity": 241545,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in 2026?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Spread: Pelicans (-1.5)",
+   "slug": "nba-okc-nop-2026-12-23-spread-home-1pt5",
+   "url": "https://polymarket.com/market/nba-okc-nop-2026-12-23-spread-home-1pt5",
+   "prob": 44.5,
+   "probLabel": "Pelicans",
+   "outcomes": [
+    "Pelicans",
+    "Thunder"
+   ],
+   "prices": [
+    44.5,
+    55.5
+   ],
+   "vol24h": 104653,
+   "volTotal": 104653,
+   "liquidity": 90867,
+   "endDate": "2026-12-24T01:00:00Z",
+   "endKst": "2026-12-24 10:00",
+   "category": "스포츠",
+   "event": "Thunder vs. Pelicans",
    "ended": false,
    "prevProb": null,
    "delta": null
@@ -768,166 +1043,16 @@
     13.5,
     86.5
    ],
-   "vol24h": 97210,
+   "vol24h": 91897,
    "volTotal": 208414,
-   "liquidity": 12198,
+   "liquidity": 24015,
    "endDate": "2028-01-31T04:59:00Z",
    "endKst": "2028-01-31 13:59",
    "category": "경제",
    "event": "Which AI companies default before 2028?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Elon Musk post 215-239 tweets from December 21 to December 23, 2026?",
-   "slug": "elon-musk-of-tweets-december-21-december-23-2026-215-239",
-   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-21-december-23-2026-215-239",
-   "prob": 0.25,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.25,
-    99.75
-   ],
-   "vol24h": 96849,
-   "volTotal": 101930,
-   "liquidity": 19193,
-   "endDate": "2026-12-23T17:00:00Z",
-   "endKst": "2026-12-24 02:00",
-   "category": "정치",
-   "event": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Elon Musk post 165-189 tweets from December 21 to December 23, 2026?",
-   "slug": "elon-musk-of-tweets-december-21-december-23-2026-165-189",
-   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-21-december-23-2026-165-189",
-   "prob": 33.35,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    33.35,
-    66.65
-   ],
-   "vol24h": 93834,
-   "volTotal": 117280,
-   "liquidity": 2954,
-   "endDate": "2026-12-23T17:00:00Z",
-   "endKst": "2026-12-24 02:00",
-   "category": "정치",
-   "event": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin reach $50,000 in December?",
-   "slug": "will-bitcoin-reach-50k-in-december-2026-from-december-10",
-   "url": "https://polymarket.com/market/will-bitcoin-reach-50k-in-december-2026-from-december-10",
-   "prob": 52.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    52.5,
-    47.5
-   ],
-   "vol24h": 93185,
-   "volTotal": 359549,
-   "liquidity": 79334,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in December?",
-   "ended": false,
-   "prevProb": 57.5,
-   "delta": -5.0
-  },
-  {
-   "question": "Will Google have the best AI model at the end of December 2026?",
-   "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-   "url": "https://polymarket.com/market/will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-   "prob": 10.15,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    10.15,
-    89.85
-   ],
-   "vol24h": 91442,
-   "volTotal": 1783387,
-   "liquidity": 38459,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "테크",
-   "event": "Which company has best AI model end of 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-   "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-   "prob": 14.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    14.5,
-    85.5
-   ],
-   "vol24h": 91149,
-   "volTotal": 5224699,
-   "liquidity": 973120,
-   "endDate": "2027-01-28T04:59:00Z",
-   "endKst": "2027-01-28 13:59",
-   "category": "경제",
-   "event": "Fed Decision in January?",
-   "ended": false,
-   "prevProb": 14.5,
+   "prevProb": 13.5,
    "delta": 0.0
-  },
-  {
-   "question": "US x Iran effective ceasefire continues through December 22, 2026?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-december-22-20261130",
-   "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-22-20261130",
-   "prob": 98.25,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    98.25,
-    1.75
-   ],
-   "vol24h": 90320,
-   "volTotal": 374976,
-   "liquidity": 8682,
-   "endDate": "2026-12-23T04:59:00Z",
-   "endKst": "2026-12-23 13:59",
-   "category": "정치",
-   "event": "US-Iran effective ceasefire continues through...?",
-   "ended": true,
-   "prevProb": 97.6,
-   "delta": 0.65
   },
   {
    "question": "Will Moonshot have the best AI model at the end of December 2026?",
@@ -943,113 +1068,38 @@
     0.05,
     99.95
    ],
-   "vol24h": 90000,
-   "volTotal": 405137,
-   "liquidity": 54458,
+   "vol24h": 90079,
+   "volTotal": 405216,
+   "liquidity": 69347,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "테크",
    "event": "Which company has best AI model end of 2026?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 0.05,
+   "delta": 0.0
   },
   {
-   "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
-   "prob": 0.65,
+   "question": "Will Bitcoin reach $50,000 December 21-27?",
+   "slug": "will-bitcoin-reach-50k-december-21-27-2026",
+   "url": "https://polymarket.com/market/will-bitcoin-reach-50k-december-21-27-2026",
+   "prob": 21.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.65,
-    99.35
+    21.5,
+    78.5
    ],
-   "vol24h": 89200,
-   "volTotal": 6615408,
-   "liquidity": 115059,
-   "endDate": "2027-01-08T04:59:00Z",
-   "endKst": "2027-01-08 13:59",
-   "category": "문화",
-   "event": "Highest grossing movie in 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Spider-Man: Brand New Day have the best domestic opening week in 2026?",
-   "slug": "will-spider-man-brand-new-day-have-the-best-domestic-opening-week-in-2026",
-   "url": "https://polymarket.com/market/will-spider-man-brand-new-day-have-the-best-domestic-opening-week-in-2026",
-   "prob": 5.45,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    5.45,
-    94.55
-   ],
-   "vol24h": 88474,
-   "volTotal": 438133,
-   "liquidity": 26604,
-   "endDate": "2027-02-01T04:59:00Z",
-   "endKst": "2027-02-01 13:59",
-   "category": "문화",
-   "event": "Which movie has biggest opening week in 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will the price of Bitcoin be above $46,000 on December 23?",
-   "slug": "bitcoin-above-46k-on-december-23-2026",
-   "url": "https://polymarket.com/market/bitcoin-above-46k-on-december-23-2026",
-   "prob": 89.6,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    89.6,
-    10.4
-   ],
-   "vol24h": 88023,
-   "volTotal": 103001,
-   "liquidity": 33136,
-   "endDate": "2026-12-23T17:00:00Z",
-   "endKst": "2026-12-24 02:00",
+   "vol24h": 89475,
+   "volTotal": 138019,
+   "liquidity": 38435,
+   "endDate": "2026-12-28T05:00:00Z",
+   "endKst": "2026-12-28 14:00",
    "category": "암호화폐",
-   "event": "Bitcoin above ___ on December 23?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
-   "slug": "will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
-   "url": "https://polymarket.com/market/will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
-   "prob": 11.35,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    11.35,
-    88.65
-   ],
-   "vol24h": 87218,
-   "volTotal": 464180,
-   "liquidity": 67758,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
+   "event": "What price will Bitcoin hit December 21-27?",
    "ended": false,
    "prevProb": null,
    "delta": null
@@ -1058,201 +1108,151 @@
    "question": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
    "slug": "b300-average-rental-price-in-january-2027-above-11pt00",
    "url": "https://polymarket.com/market/b300-average-rental-price-in-january-2027-above-11pt00",
-   "prob": 30.5,
+   "prob": 29.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    30.5,
-    69.5
+    29.5,
+    70.5
    ],
-   "vol24h": 87004,
-   "volTotal": 770199,
-   "liquidity": 39829,
+   "vol24h": 87967,
+   "volTotal": 771168,
+   "liquidity": 59544,
    "endDate": "2027-02-01T04:59:00Z",
    "endKst": "2027-02-01 13:59",
    "category": "경제",
    "event": "B300 average rental price in January 2027?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Elissa Slotkin win the 2028 Democratic presidential nomination?",
-   "slug": "will-elissa-slotkin-win-the-2028-democratic-presidential-nomination",
-   "url": "https://polymarket.com/market/will-elissa-slotkin-win-the-2028-democratic-presidential-nomination",
-   "prob": 1.55,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    1.55,
-    98.45
-   ],
-   "vol24h": 86966,
-   "volTotal": 3753406,
-   "liquidity": 399118,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Democratic Presidential Nominee 2028",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Dota 2: Spirit Academy vs Legends Gaming - Game 2 Winner",
-   "slug": "dota2-spirit1-legend1-2026-12-23-game2",
-   "url": "https://polymarket.com/market/dota2-spirit1-legend1-2026-12-23-game2",
-   "prob": 24.5,
-   "probLabel": "Spirit Academy",
-   "outcomes": [
-    "Spirit Academy",
-    "Legends Gaming"
-   ],
-   "prices": [
-    24.5,
-    75.5
-   ],
-   "vol24h": 86514,
-   "volTotal": 86514,
-   "liquidity": 15801,
-   "endDate": "2026-12-23T14:00:00Z",
-   "endKst": "2026-12-23 23:00",
-   "category": "스포츠",
-   "event": "Dota 2: Spirit Academy vs Legends Gaming (BO3) - CIS Battle Group Stage",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Elon Musk post 140-164 tweets from December 21 to December 23, 2026?",
-   "slug": "elon-musk-of-tweets-december-21-december-23-2026-140-164",
-   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-21-december-23-2026-140-164",
-   "prob": 62.3,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    62.3,
-    37.7
-   ],
-   "vol24h": 85472,
-   "volTotal": 104412,
-   "liquidity": 3266,
-   "endDate": "2026-12-23T17:00:00Z",
-   "endKst": "2026-12-24 02:00",
-   "category": "정치",
-   "event": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 30.5,
+   "delta": -1.0
   },
   {
    "question": "Will Bitcoin dip to $42,500 in December?",
    "slug": "will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5",
    "url": "https://polymarket.com/market/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5",
-   "prob": 26.5,
+   "prob": 25.8,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    26.5,
-    73.5
+    25.8,
+    74.2
    ],
-   "vol24h": 84884,
-   "volTotal": 866914,
-   "liquidity": 50556,
+   "vol24h": 86367,
+   "volTotal": 870880,
+   "liquidity": 76061,
    "endDate": "2027-01-01T05:00:00Z",
    "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
    "event": "What price will Bitcoin hit in December?",
    "ended": false,
-   "prevProb": 28.55,
-   "delta": -2.05
+   "prevProb": 26.5,
+   "delta": -0.7
   },
   {
-   "question": "Will Bitcoin reach $65,000 by December 31, 2026?",
-   "slug": "will-bitcoin-reach-65000-by-december-31-2026-from-december-9",
-   "url": "https://polymarket.com/market/will-bitcoin-reach-65000-by-december-31-2026-from-december-9",
-   "prob": 1.35,
+   "question": "Will Bitcoin dip to $40,000 in December?",
+   "slug": "will-bitcoin-dip-to-40k-in-december-2026",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-40k-in-december-2026",
+   "prob": 13.6,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    1.35,
-    98.65
+    13.6,
+    86.4
    ],
-   "vol24h": 83318,
-   "volTotal": 200939,
-   "liquidity": 126749,
+   "vol24h": 80486,
+   "volTotal": 1166831,
+   "liquidity": 86770,
    "endDate": "2027-01-01T05:00:00Z",
    "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
+   "event": "What price will Bitcoin hit in December?",
    "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will John McEntee win the 2028 Republican presidential nomination?",
-   "slug": "will-john-mcentee-win-the-2028-republican-presidential-nomination",
-   "url": "https://polymarket.com/market/will-john-mcentee-win-the-2028-republican-presidential-nomination",
-   "prob": 8.45,
+   "question": "Will Google have the best AI model at the end of December 2026?",
+   "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
+   "url": "https://polymarket.com/market/will-google-have-the-best-ai-model-at-the-end-of-december-2026",
+   "prob": 9.4,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    8.45,
-    91.55
+    9.4,
+    90.6
    ],
-   "vol24h": 78876,
-   "volTotal": 2838632,
-   "liquidity": 508498,
-   "endDate": "2028-11-07T00:00:00Z",
-   "endKst": "2028-11-07 09:00",
-   "category": "정치",
-   "event": "Republican Presidential Nominee 2028",
+   "vol24h": 80180,
+   "volTotal": 1817816,
+   "liquidity": 35005,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "테크",
+   "event": "Which company has best AI model end of 2026?",
    "ended": false,
-   "prevProb": 9.1,
-   "delta": -0.65
+   "prevProb": 10.15,
+   "delta": -0.75
   },
   {
-   "question": "Will Marine Le Pen win the 2027 French presidential election?",
-   "slug": "will-marine-le-pen-win-the-2027-french-presidential-election",
-   "url": "https://polymarket.com/market/will-marine-le-pen-win-the-2027-french-presidential-election",
-   "prob": 47.05,
+   "question": "Will Bitcoin dip to $44,000 December 21-27?",
+   "slug": "will-bitcoin-dip-to-44k-december-21-27-2026",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-44k-december-21-27-2026",
+   "prob": 23.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    47.05,
-    52.95
+    23.5,
+    76.5
    ],
-   "vol24h": 76704,
-   "volTotal": 8472906,
-   "liquidity": 750967,
-   "endDate": "2027-04-19T03:59:00Z",
-   "endKst": "2027-04-19 12:59",
-   "category": "정치",
-   "event": "French Presidential Election Winner",
+   "vol24h": 77675,
+   "volTotal": 102017,
+   "liquidity": 39651,
+   "endDate": "2026-12-28T05:00:00Z",
+   "endKst": "2026-12-28 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit December 21-27?",
    "ended": false,
    "prevProb": null,
    "delta": null
+  },
+  {
+   "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+   "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+   "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+   "prob": 77.0,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    77.0,
+    23.0
+   ],
+   "vol24h": 76772,
+   "volTotal": 457377,
+   "liquidity": 25170,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "US-Iran effective ceasefire continues through...?",
+   "ended": false,
+   "prevProb": 76.0,
+   "delta": 1.0
   }
  ]
 }
