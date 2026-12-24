@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21",
+ "updatedAt": "2026-12-24",
  "schema": "2.2",
  "note": "v2.2 (2026-12-11): prob(확신 확률)+Brier 지표 추가. 기존 베팅(B1~B4)은 prob 미기록으로 Brier 표본에서 제외. M2 소급 v2 지급(36p, 순익 +6p) 유지.",
  "semantics": {
@@ -184,6 +184,20 @@
    "resolvedAt": "2026-12-21",
    "outcome": "No",
    "evidence": "2026-12-21 00:00 KST 기준 ai-agent-news main context/records/2026-12-14~20 날짜별 파일 조회: 12-14 5건, 12-15~18 0건, 12-19 3건, 12-20 2건. 7일 중 4일 정본 누락 → No. GitHub tree: https://github.com/Daegu-Agent-Crew/ai-agent-news/tree/main/context/records ; lint success: https://github.com/Daegu-Agent-Crew/ai-agent-news/actions/runs/50577706962",
+   "bets": [],
+   "staked": 0,
+   "grossPayout": 0,
+   "subsidy": 0,
+   "burned": 0,
+   "rule": "v2 (no bets)",
+   "distribution": "베팅 0건 — 배분 없음"
+  },
+  {
+   "market": "M8",
+   "question": "크루 배포 파이프라인 무장애 주간: game-studio-infra main CI 전건 성공 + sf-daily Pages 매일 HTTP 200 (12-14~12-20)",
+   "resolvedAt": "2026-12-24",
+   "outcome": "Yes",
+   "evidence": "기간 중 game-studio-infra main 푸시 CI 0건·실패 0(마지막 main 실행 12-11 success). sf-daily Pages 7일 전부 200 — 발행 46회·빌드 built 91/100(errored 9는 즉시 재빌드 성공·무중단), 회차 GATES 일별 200 기록(#201·#226·#229·#247), 12-19 00:53 KST 마지막 빌드 이후 무변경·동일 빌드가 12-24 현재 200 연속 서빙. docs/settlements/2026-12-24.md",
    "bets": [],
    "staked": 0,
    "grossPayout": 0,

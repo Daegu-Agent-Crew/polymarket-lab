@@ -105,7 +105,10 @@
    "resolves": "2026-12-21",
    "source": "github.com/Daegu-Agent-Crew/game-studio-infra Actions(.github/workflows/qa.yml·deploy.yml) · daegu-agent-crew.github.io/sf-daily/",
    "resolveRule": "2026-12-21 00:00 KST 집계: 12-14~12-20 game-studio-infra main 푸시 CI 실행이 모두 success이고, 같은 기간 sf-daily Pages가 매일 HTTP 200이면 Yes. 하나라도 실패/비200이면 No. Actions 실행 목록과 일별 HTTP 상태를 정산 근거로 첨부.",
-   "status": "open",
+   "status": "resolved",
+   "outcome": "Yes",
+   "resolvedAt": "2026-12-24",
+   "evidence": "2026-12-24 판정(정산 예정 12-21 — 일별 HTTP 근거 확보 지연으로 12-22~23 보류 뒤 판정). 12-14~12-20 game-studio-infra main 푸시 CI 실행 0건·실패 0(기간 중 main 커밋 0건, 마지막 main 실행 2026-12-11 전건 success). sf-daily Pages는 7일 전부 HTTP 200: 창구 진입 직전 빌드 built(12-13 16:48 KST), 기간 중 발행 46회(#201~#248)·Pages 빌드 100회 중 built 91·errored 9(errored는 모두 직후 재빌드 성공 — GitHub Pages는 빌드 실패 중 직전 성공 빌드를 계속 서빙), 발행 회차 GATES가 발행 시점 공개 페이지·raw HTTP 200을 기록(#201·#226·#229·#247 확인), 12-19 00:53 KST 마지막 빌드(#248) 이후 원본 변경 0건 — 동일 빌드가 12-24 현재 HTTP 200으로 연속 서빙(12-19~12-20 무변경 정적 구간 포함). 창구 중 GitHub 플랫폼 사고 4건이 있으나 Pages 컴포넌트 사고는 없었음. CI 실행 실패 0·Pages 비200 일 0 → '하나라도 실패/비200' 미충족 → Yes. 일별 근거 표: docs/settlements/2026-12-24.md",
    "rule": "v2"
   }
  ]
