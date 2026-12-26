@@ -1,55 +1,55 @@
 {
- "fetchedAt": "2026-12-26T17:42:54Z",
+ "fetchedAt": "2026-12-26T21:58:11Z",
  "source": "gamma-api.polymarket.com",
  "count": 50,
- "previousFetchedAt": "2026-12-26T10:13:02Z",
+ "previousFetchedAt": "2026-12-26T17:42:54Z",
  "markets": [
   {
-   "question": "Will Liverpool FC win on 2026-12-26?",
-   "slug": "epl-hul-liv-2026-12-26-liv",
-   "url": "https://polymarket.com/market/epl-hul-liv-2026-12-26-liv",
-   "prob": 62.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    62.5,
-    37.5
-   ],
-   "vol24h": 2028670,
-   "volTotal": 2054849,
-   "liquidity": 216309,
-   "endDate": "2026-12-26T17:30:00Z",
-   "endKst": "2026-12-27 02:30",
-   "category": "스포츠",
-   "event": "Hull City AFC vs. Liverpool FC",
-   "ended": true,
-   "prevProb": 65.5,
-   "delta": -3.0
-  },
-  {
-   "question": "Hull City AFC vs. Liverpool FC: O/U 3.5",
-   "slug": "epl-hul-liv-2026-12-26-total-3pt5",
-   "url": "https://polymarket.com/market/epl-hul-liv-2026-12-26-total-3pt5",
-   "prob": 34.5,
+   "question": "Newcastle United FC vs. Manchester City FC: O/U 2.5",
+   "slug": "epl-new-mac-2026-12-26-total-2pt5",
+   "url": "https://polymarket.com/market/epl-new-mac-2026-12-26-total-2pt5",
+   "prob": 99.95,
    "probLabel": "Over",
    "outcomes": [
     "Over",
     "Under"
    ],
    "prices": [
-    34.5,
-    65.5
+    99.95,
+    0.05
    ],
-   "vol24h": 1123872,
-   "volTotal": 1128589,
-   "liquidity": 132058,
-   "endDate": "2026-12-26T17:30:00Z",
-   "endKst": "2026-12-27 02:30",
+   "vol24h": 2884788,
+   "volTotal": 2887693,
+   "liquidity": 541436,
+   "endDate": "2026-12-26T20:00:00Z",
+   "endKst": "2026-12-27 05:00",
    "category": "스포츠",
-   "event": "Hull City AFC vs. Liverpool FC - More Markets",
+   "event": "Newcastle United FC vs. Manchester City FC - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Manchester City FC win on 2026-12-26?",
+   "slug": "epl-new-mac-2026-12-26-mac",
+   "url": "https://polymarket.com/market/epl-new-mac-2026-12-26-mac",
+   "prob": 95.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    95.5,
+    4.5
+   ],
+   "vol24h": 1805244,
+   "volTotal": 1826360,
+   "liquidity": 242110,
+   "endDate": "2026-12-26T20:00:00Z",
+   "endKst": "2026-12-27 05:00",
+   "category": "스포츠",
+   "event": "Newcastle United FC vs. Manchester City FC",
    "ended": true,
    "prevProb": null,
    "delta": null
@@ -58,123 +58,298 @@
    "question": "US strike on Cuba by December 31?",
    "slug": "us-strike-on-cuba-by-december-31",
    "url": "https://polymarket.com/market/us-strike-on-cuba-by-december-31",
-   "prob": 17.6,
+   "prob": 17.85,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    17.6,
-    82.4
+    17.85,
+    82.15
    ],
-   "vol24h": 908542,
-   "volTotal": 7249996,
-   "liquidity": 144509,
+   "vol24h": 916405,
+   "volTotal": 7311842,
+   "liquidity": 156913,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "US strike on Cuba by...?",
    "ended": false,
-   "prevProb": 15.35,
-   "delta": 2.25
+   "prevProb": 17.6,
+   "delta": 0.25
   },
   {
    "question": "Will the U.S. invade Cuba in 2026?",
    "slug": "will-the-us-invade-cuba-in-2026",
    "url": "https://polymarket.com/market/will-the-us-invade-cuba-in-2026",
-   "prob": 6.75,
+   "prob": 8.15,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    6.75,
-    93.25
+    8.15,
+    91.85
    ],
-   "vol24h": 791019,
-   "volTotal": 5784891,
-   "liquidity": 188611,
+   "vol24h": 871093,
+   "volTotal": 5947236,
+   "liquidity": 166405,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "Will the U.S. invade Cuba in 2026?",
    "ended": false,
-   "prevProb": 11.7,
-   "delta": -4.95
+   "prevProb": 6.75,
+   "delta": 1.4
   },
   {
-   "question": "Will Tottenham Hotspur FC win on 2026-12-26?",
-   "slug": "epl-tot-bou-2026-12-26-tot",
-   "url": "https://polymarket.com/market/epl-tot-bou-2026-12-26-tot",
-   "prob": 99.95,
-   "probLabel": "Yes",
+   "question": "Bengals vs. Colts",
+   "slug": "nfl-cin-ind-2026-12-27",
+   "url": "https://polymarket.com/market/nfl-cin-ind-2026-12-27",
+   "prob": 80.5,
+   "probLabel": "Bengals",
    "outcomes": [
-    "Yes",
-    "No"
+    "Bengals",
+    "Colts"
    ],
    "prices": [
-    99.95,
-    0.05
+    80.5,
+    19.5
    ],
-   "vol24h": 411365,
-   "volTotal": 413858,
-   "liquidity": 383686,
-   "endDate": "2026-12-26T15:00:00Z",
-   "endKst": "2026-12-27 00:00",
+   "vol24h": 783336,
+   "volTotal": 801994,
+   "liquidity": 799285,
+   "endDate": "2026-12-27T05:00:00Z",
+   "endKst": "2026-12-27 14:00",
    "category": "스포츠",
-   "event": "Tottenham Hotspur FC vs. AFC Bournemouth",
+   "event": "Bengals vs. Colts",
+   "ended": false,
+   "prevProb": 79.5,
+   "delta": 1.0
+  },
+  {
+   "question": "Spread: Hawks (-5.5)",
+   "slug": "nba-cha-atl-2026-12-26-spread-home-5pt5",
+   "url": "https://polymarket.com/market/nba-cha-atl-2026-12-26-spread-home-5pt5",
+   "prob": 46.5,
+   "probLabel": "Hawks",
+   "outcomes": [
+    "Hawks",
+    "Hornets"
+   ],
+   "prices": [
+    46.5,
+    53.5
+   ],
+   "vol24h": 747519,
+   "volTotal": 747519,
+   "liquidity": 44573,
+   "endDate": "2026-12-26T20:30:00Z",
+   "endKst": "2026-12-27 05:30",
+   "category": "스포츠",
+   "event": "Hornets vs. Hawks",
    "ended": true,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Hull City AFC win on 2026-12-26?",
-   "slug": "epl-hul-liv-2026-12-26-hul",
-   "url": "https://polymarket.com/market/epl-hul-liv-2026-12-26-hul",
-   "prob": 15.5,
-   "probLabel": "Yes",
+   "question": "Spread: Manchester City FC (-1.5)",
+   "slug": "epl-new-mac-2026-12-26-spread-away-1pt5",
+   "url": "https://polymarket.com/market/epl-new-mac-2026-12-26-spread-away-1pt5",
+   "prob": 6.5,
+   "probLabel": "Manchester City FC",
    "outcomes": [
-    "Yes",
-    "No"
+    "Manchester City FC",
+    "Newcastle United FC"
    ],
    "prices": [
-    15.5,
-    84.5
+    6.5,
+    93.5
    ],
-   "vol24h": 401001,
-   "volTotal": 438862,
-   "liquidity": 273422,
-   "endDate": "2026-12-26T17:30:00Z",
-   "endKst": "2026-12-27 02:30",
+   "vol24h": 718744,
+   "volTotal": 719174,
+   "liquidity": 39363,
+   "endDate": "2026-12-26T20:00:00Z",
+   "endKst": "2026-12-27 05:00",
    "category": "스포츠",
-   "event": "Hull City AFC vs. Liverpool FC",
+   "event": "Newcastle United FC vs. Manchester City FC - More Markets",
    "ended": true,
-   "prevProb": 14.5,
-   "delta": 1.0
+   "prevProb": null,
+   "delta": null
   },
   {
-   "question": "Will Brighton & Hove Albion FC win on 2026-12-26?",
-   "slug": "epl-ful-bri-2026-12-26-bri",
-   "url": "https://polymarket.com/market/epl-ful-bri-2026-12-26-bri",
-   "prob": 99.95,
+   "question": "Virginia vs. Northwestern",
+   "slug": "cfb-vir-nw-2026-12-26",
+   "url": "https://polymarket.com/market/cfb-vir-nw-2026-12-26",
+   "prob": 0.05,
+   "probLabel": "Virginia",
+   "outcomes": [
+    "Virginia",
+    "Northwestern"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 712402,
+   "volTotal": 713688,
+   "liquidity": 293877,
+   "endDate": "2026-12-26T17:00:00Z",
+   "endKst": "2026-12-27 02:00",
+   "category": "스포츠",
+   "event": "Virginia vs. Northwestern",
+   "ended": true,
+   "prevProb": 56.5,
+   "delta": -56.45
+  },
+  {
+   "question": "Spread: Newcastle United FC (-1.5)",
+   "slug": "epl-new-mac-2026-12-26-spread-home-1pt5",
+   "url": "https://polymarket.com/market/epl-new-mac-2026-12-26-spread-home-1pt5",
+   "prob": 0.05,
+   "probLabel": "Newcastle United FC",
+   "outcomes": [
+    "Newcastle United FC",
+    "Manchester City FC"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 653426,
+   "volTotal": 653426,
+   "liquidity": 158978,
+   "endDate": "2026-12-26T20:00:00Z",
+   "endKst": "2026-12-27 05:00",
+   "category": "스포츠",
+   "event": "Newcastle United FC vs. Manchester City FC - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Newcastle United FC vs. Manchester City FC: O/U 3.5",
+   "slug": "epl-new-mac-2026-12-26-total-3pt5",
+   "url": "https://polymarket.com/market/epl-new-mac-2026-12-26-total-3pt5",
+   "prob": 9.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    9.5,
+    90.5
+   ],
+   "vol24h": 588915,
+   "volTotal": 590157,
+   "liquidity": 80296,
+   "endDate": "2026-12-26T20:00:00Z",
+   "endKst": "2026-12-27 05:00",
+   "category": "스포츠",
+   "event": "Newcastle United FC vs. Manchester City FC - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "James Madison vs. Pittsburgh",
+   "slug": "cfb-jmad-pitt-2026-12-26",
+   "url": "https://polymarket.com/market/cfb-jmad-pitt-2026-12-26",
+   "prob": 95.5,
+   "probLabel": "James Madison",
+   "outcomes": [
+    "James Madison",
+    "Pittsburgh"
+   ],
+   "prices": [
+    95.5,
+    4.5
+   ],
+   "vol24h": 573708,
+   "volTotal": 582743,
+   "liquidity": 297571,
+   "endDate": "2026-12-26T19:00:00Z",
+   "endKst": "2026-12-27 04:00",
+   "category": "스포츠",
+   "event": "James Madison vs. Pittsburgh",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Newcastle United FC win on 2026-12-26?",
+   "slug": "epl-new-mac-2026-12-26-new",
+   "url": "https://polymarket.com/market/epl-new-mac-2026-12-26-new",
+   "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    99.95,
-    0.05
+    0.05,
+    99.95
    ],
-   "vol24h": 377780,
-   "volTotal": 417903,
-   "liquidity": 339811,
-   "endDate": "2026-12-26T15:00:00Z",
-   "endKst": "2026-12-27 00:00",
+   "vol24h": 518952,
+   "volTotal": 563328,
+   "liquidity": 308597,
+   "endDate": "2026-12-26T20:00:00Z",
+   "endKst": "2026-12-27 05:00",
    "category": "스포츠",
-   "event": "Fulham FC vs. Brighton & Hove Albion FC",
+   "event": "Newcastle United FC vs. Manchester City FC",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Hornets vs. Hawks",
+   "slug": "nba-cha-atl-2026-12-26",
+   "url": "https://polymarket.com/market/nba-cha-atl-2026-12-26",
+   "prob": 33.5,
+   "probLabel": "Hornets",
+   "outcomes": [
+    "Hornets",
+    "Hawks"
+   ],
+   "prices": [
+    33.5,
+    66.5
+   ],
+   "vol24h": 493305,
+   "volTotal": 503110,
+   "liquidity": 353325,
+   "endDate": "2026-12-26T20:30:00Z",
+   "endKst": "2026-12-27 05:30",
+   "category": "스포츠",
+   "event": "Hornets vs. Hawks",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Spread: Bengals (-7.5)",
+   "slug": "nfl-cin-ind-2026-12-27-spread-away-7pt5",
+   "url": "https://polymarket.com/market/nfl-cin-ind-2026-12-27-spread-away-7pt5",
+   "prob": 53.5,
+   "probLabel": "Bengals",
+   "outcomes": [
+    "Bengals",
+    "Colts"
+   ],
+   "prices": [
+    53.5,
+    46.5
+   ],
+   "vol24h": 406551,
+   "volTotal": 407875,
+   "liquidity": 237052,
+   "endDate": "2026-12-26T21:30:00Z",
+   "endKst": "2026-12-27 06:30",
+   "category": "스포츠",
+   "event": "Bengals vs. Colts",
    "ended": true,
    "prevProb": null,
    "delta": null
@@ -193,64 +368,64 @@
     4.45,
     95.55
    ],
-   "vol24h": 372131,
+   "vol24h": 372124,
    "volTotal": 1372043,
-   "liquidity": 261379,
+   "liquidity": 276642,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
    "event": "Presidential Election Winner 2028",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 4.45,
+   "delta": 0.0
   },
   {
-   "question": "Will Éric Zemmour win the 2027 French presidential election?",
-   "slug": "will-ric-zemmour-win-the-2027-french-presidential-election",
-   "url": "https://polymarket.com/market/will-ric-zemmour-win-the-2027-french-presidential-election",
-   "prob": 0.15,
+   "question": "Israel x Iran ceasefire continues through December 28?",
+   "slug": "israel-x-iran-ceasefire-continues-through-december-28",
+   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-28",
+   "prob": 94.85,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.15,
-    99.85
+    94.85,
+    5.15
    ],
-   "vol24h": 311484,
-   "volTotal": 4926378,
-   "liquidity": 834311,
-   "endDate": "2027-04-19T03:59:00Z",
-   "endKst": "2027-04-19 12:59",
+   "vol24h": 330761,
+   "volTotal": 596519,
+   "liquidity": 38728,
+   "endDate": "2026-12-29T04:59:00Z",
+   "endKst": "2026-12-29 13:59",
    "category": "정치",
-   "event": "French Presidential Election Winner",
+   "event": "Israel x Iran ceasefire continues through...?",
    "ended": false,
-   "prevProb": 0.15,
-   "delta": 0.0
+   "prevProb": 96.85,
+   "delta": -2.0
   },
   {
-   "question": "Dota 2: Zero Tenacity vs Spirit Academy - Game 2 Winner",
-   "slug": "dota2-z10-spirit1-2026-12-26-game2",
-   "url": "https://polymarket.com/market/dota2-z10-spirit1-2026-12-26-game2",
-   "prob": 0.05,
-   "probLabel": "Zero Tenacity",
+   "question": "Spread: Bengals (-9.5)",
+   "slug": "nfl-cin-ind-2026-12-27-spread-away-9pt5",
+   "url": "https://polymarket.com/market/nfl-cin-ind-2026-12-27-spread-away-9pt5",
+   "prob": 47.5,
+   "probLabel": "Bengals",
    "outcomes": [
-    "Zero Tenacity",
-    "Spirit Academy"
+    "Bengals",
+    "Colts"
    ],
    "prices": [
-    0.05,
-    99.95
+    47.5,
+    52.5
    ],
-   "vol24h": 269423,
-   "volTotal": 269423,
-   "liquidity": 163479,
-   "endDate": "2026-12-26T20:30:00Z",
-   "endKst": "2026-12-27 05:30",
+   "vol24h": 324646,
+   "volTotal": 324662,
+   "liquidity": 190646,
+   "endDate": "2026-12-26T21:30:00Z",
+   "endKst": "2026-12-27 06:30",
    "category": "스포츠",
-   "event": "Dota 2: Zero Tenacity vs Spirit Academy (BO3) - CIS Battle Playoffs",
-   "ended": false,
+   "event": "Bengals vs. Colts",
+   "ended": true,
    "prevProb": null,
    "delta": null
   },
@@ -258,31 +433,56 @@
    "question": "Will Satoshi move any Bitcoin in 2026?",
    "slug": "will-satoshi-move-any-bitcoin-in-2026",
    "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026",
-   "prob": 0.95,
+   "prob": 0.9,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.95,
-    99.05
+    0.9,
+    99.1
    ],
-   "vol24h": 256568,
-   "volTotal": 24224093,
-   "liquidity": 202230,
+   "vol24h": 263148,
+   "volTotal": 24261374,
+   "liquidity": 193445,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "암호화폐",
    "event": "Will Satoshi move any Bitcoin by...?",
    "ended": false,
-   "prevProb": 1.3,
-   "delta": -0.35
+   "prevProb": 0.95,
+   "delta": -0.05
   },
   {
-   "question": "Will China invade Taiwan by end of 2026?",
-   "slug": "will-china-invade-taiwan-before-2027",
-   "url": "https://polymarket.com/market/will-china-invade-taiwan-before-2027",
+   "question": "Bengals vs. Colts: O/U 54.5",
+   "slug": "nfl-cin-ind-2026-12-27-total-54pt5",
+   "url": "https://polymarket.com/market/nfl-cin-ind-2026-12-27-total-54pt5",
+   "prob": 60.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    60.5,
+    39.5
+   ],
+   "vol24h": 255824,
+   "volTotal": 256278,
+   "liquidity": 131624,
+   "endDate": "2026-12-26T21:30:00Z",
+   "endKst": "2026-12-27 06:30",
+   "category": "스포츠",
+   "event": "Bengals vs. Colts",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+   "slug": "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+   "url": "https://polymarket.com/market/will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
    "prob": 0.25,
    "probLabel": "Yes",
    "outcomes": [
@@ -293,213 +493,88 @@
     0.25,
     99.75
    ],
-   "vol24h": 251321,
-   "volTotal": 50116937,
-   "liquidity": 390095,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Will China invade Taiwan by end of 2026?",
-   "ended": false,
-   "prevProb": 0.25,
-   "delta": 0.0
-  },
-  {
-   "question": "Virginia vs. Northwestern",
-   "slug": "cfb-vir-nw-2026-12-26",
-   "url": "https://polymarket.com/market/cfb-vir-nw-2026-12-26",
-   "prob": 56.5,
-   "probLabel": "Virginia",
-   "outcomes": [
-    "Virginia",
-    "Northwestern"
-   ],
-   "prices": [
-    56.5,
-    43.5
-   ],
-   "vol24h": 250641,
-   "volTotal": 251927,
-   "liquidity": 95895,
-   "endDate": "2026-12-26T17:00:00Z",
-   "endKst": "2026-12-27 02:00",
-   "category": "스포츠",
-   "event": "Virginia vs. Northwestern",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Israel x Iran ceasefire continues through December 28?",
-   "slug": "israel-x-iran-ceasefire-continues-through-december-28",
-   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-28",
-   "prob": 96.85,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    96.85,
-    3.15
-   ],
-   "vol24h": 249663,
-   "volTotal": 497029,
-   "liquidity": 56918,
-   "endDate": "2026-12-29T04:59:00Z",
-   "endKst": "2026-12-29 13:59",
-   "category": "정치",
-   "event": "Israel x Iran ceasefire continues through...?",
-   "ended": false,
-   "prevProb": 96.9,
-   "delta": -0.05
-  },
-  {
-   "question": "Will Celtic FC win on 2026-12-26?",
-   "slug": "scop-cel-mot-2026-12-26-cel",
-   "url": "https://polymarket.com/market/scop-cel-mot-2026-12-26-cel",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 237165,
-   "volTotal": 239968,
-   "liquidity": 205656,
-   "endDate": "2026-12-26T15:00:00Z",
-   "endKst": "2026-12-27 00:00",
-   "category": "스포츠",
-   "event": "Celtic FC vs. Motherwell FC",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Dota 2: Kalmychata vs Yellow Submarine - Game 2 Winner",
-   "slug": "dota2-kalmy-yes-2026-12-26-game2",
-   "url": "https://polymarket.com/market/dota2-kalmy-yes-2026-12-26-game2",
-   "prob": 39.5,
-   "probLabel": "Kalmychata",
-   "outcomes": [
-    "Kalmychata",
-    "Yellow Submarine"
-   ],
-   "prices": [
-    39.5,
-    60.5
-   ],
-   "vol24h": 232762,
-   "volTotal": 232762,
-   "liquidity": 54728,
-   "endDate": "2026-12-26T22:10:00Z",
-   "endKst": "2026-12-27 07:10",
-   "category": "스포츠",
-   "event": "Dota 2: Kalmychata vs Yellow Submarine (BO3) - EPL Masters Playoffs",
+   "vol24h": 200329,
+   "volTotal": 6895034,
+   "liquidity": 103419,
+   "endDate": "2027-01-08T04:59:00Z",
+   "endKst": "2027-01-08 13:59",
+   "category": "문화",
+   "event": "Highest grossing movie in 2026?",
    "ended": false,
    "prevProb": null,
    "delta": null
-  },
-  {
-   "question": "Dota 2: Kalmychata vs Yellow Submarine - Game 1 Winner",
-   "slug": "dota2-kalmy-yes-2026-12-26-game1",
-   "url": "https://polymarket.com/market/dota2-kalmy-yes-2026-12-26-game1",
-   "prob": 99.95,
-   "probLabel": "Kalmychata",
-   "outcomes": [
-    "Kalmychata",
-    "Yellow Submarine"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 224245,
-   "volTotal": 224245,
-   "liquidity": 207292,
-   "endDate": "2026-12-26T22:10:00Z",
-   "endKst": "2026-12-27 07:10",
-   "category": "스포츠",
-   "event": "Dota 2: Kalmychata vs Yellow Submarine (BO3) - EPL Masters Playoffs",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Bengals vs. Colts",
-   "slug": "nfl-cin-ind-2026-12-27",
-   "url": "https://polymarket.com/market/nfl-cin-ind-2026-12-27",
-   "prob": 79.5,
-   "probLabel": "Bengals",
-   "outcomes": [
-    "Bengals",
-    "Colts"
-   ],
-   "prices": [
-    79.5,
-    20.5
-   ],
-   "vol24h": 216867,
-   "volTotal": 234465,
-   "liquidity": 877081,
-   "endDate": "2026-12-27T05:00:00Z",
-   "endKst": "2026-12-27 14:00",
-   "category": "스포츠",
-   "event": "Bengals vs. Colts",
-   "ended": false,
-   "prevProb": 78.5,
-   "delta": 1.0
   },
   {
    "question": "Putin out as President of Russia by December 31, 2026?",
    "slug": "putin-out-before-2027-346",
    "url": "https://polymarket.com/market/putin-out-before-2027-346",
-   "prob": 0.45,
+   "prob": 0.4,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.45,
-    99.55
+    0.4,
+    99.6
    ],
-   "vol24h": 194050,
-   "volTotal": 30804425,
-   "liquidity": 231090,
+   "vol24h": 187653,
+   "volTotal": 30813002,
+   "liquidity": 222246,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "Putin out as President of Russia by...?",
    "ended": false,
-   "prevProb": 0.3,
-   "delta": 0.15
+   "prevProb": 0.45,
+   "delta": -0.05
   },
   {
-   "question": "Trail Blazers vs. Wizards",
-   "slug": "nba-por-was-2026-12-26",
-   "url": "https://polymarket.com/market/nba-por-was-2026-12-26",
-   "prob": 71.5,
-   "probLabel": "Trail Blazers",
+   "question": "Illinois vs. North Carolina",
+   "slug": "cfb-ill-ncar-2026-12-26",
+   "url": "https://polymarket.com/market/cfb-ill-ncar-2026-12-26",
+   "prob": 54.5,
+   "probLabel": "Illinois",
    "outcomes": [
-    "Trail Blazers",
-    "Wizards"
+    "Illinois",
+    "North Carolina"
    ],
    "prices": [
-    71.5,
-    28.5
+    54.5,
+    45.5
    ],
-   "vol24h": 168073,
-   "volTotal": 170563,
-   "liquidity": 572431,
-   "endDate": "2026-12-26T18:00:00Z",
-   "endKst": "2026-12-27 03:00",
+   "vol24h": 182021,
+   "volTotal": 200001,
+   "liquidity": 164792,
+   "endDate": "2026-12-26T20:30:00Z",
+   "endKst": "2026-12-27 05:30",
    "category": "스포츠",
-   "event": "Trail Blazers vs. Wizards",
+   "event": "Illinois vs. North Carolina",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will the Iranian regime fall before 2027?",
+   "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+   "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-the-end-of-2026",
+   "prob": 0.35,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.35,
+    99.65
+   ],
+   "vol24h": 173149,
+   "volTotal": 35024190,
+   "liquidity": 570370,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Will the Iranian regime fall before 2027?",
    "ended": false,
    "prevProb": null,
    "delta": null
@@ -518,64 +593,64 @@
     1.0,
     99.0
    ],
-   "vol24h": 157630,
-   "volTotal": 3578630,
-   "liquidity": 110315,
+   "vol24h": 172307,
+   "volTotal": 3599446,
+   "liquidity": 119519,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "Russia x Ukraine Ceasefire by...?",
    "ended": false,
-   "prevProb": 0.9,
-   "delta": 0.1
+   "prevProb": 1.0,
+   "delta": 0.0
   },
   {
-   "question": "Dota 2: Zero Tenacity vs Spirit Academy (BO3) - CIS Battle Playoffs",
-   "slug": "dota2-z10-spirit1-2026-12-26",
-   "url": "https://polymarket.com/market/dota2-z10-spirit1-2026-12-26",
-   "prob": 99.95,
-   "probLabel": "Zero Tenacity",
+   "question": "Pelicans vs. Nets",
+   "slug": "nba-nop-bkn-2026-12-26",
+   "url": "https://polymarket.com/market/nba-nop-bkn-2026-12-26",
+   "prob": 45.5,
+   "probLabel": "Pelicans",
    "outcomes": [
-    "Zero Tenacity",
-    "Spirit Academy"
+    "Pelicans",
+    "Nets"
    ],
    "prices": [
-    99.95,
-    0.05
+    45.5,
+    54.5
    ],
-   "vol24h": 147618,
-   "volTotal": 147618,
-   "liquidity": 194704,
-   "endDate": "2026-12-26T20:30:00Z",
-   "endKst": "2026-12-27 05:30",
+   "vol24h": 169813,
+   "volTotal": 176605,
+   "liquidity": 399161,
+   "endDate": "2026-12-26T23:00:00Z",
+   "endKst": "2026-12-27 08:00",
    "category": "스포츠",
-   "event": "Dota 2: Zero Tenacity vs Spirit Academy (BO3) - CIS Battle Playoffs",
+   "event": "Pelicans vs. Nets",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 44.5,
+   "delta": 1.0
   },
   {
-   "question": "Fulham FC vs. Brighton & Hove Albion FC: O/U 2.5",
-   "slug": "epl-ful-bri-2026-12-26-total-2pt5",
-   "url": "https://polymarket.com/market/epl-ful-bri-2026-12-26-total-2pt5",
-   "prob": 99.95,
-   "probLabel": "Over",
+   "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
+   "slug": "will-satoshi-move-any-bitcoin-by-june-30-2027",
+   "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027",
+   "prob": 17.5,
+   "probLabel": "Yes",
    "outcomes": [
-    "Over",
-    "Under"
+    "Yes",
+    "No"
    ],
    "prices": [
-    99.95,
-    0.05
+    17.5,
+    82.5
    ],
-   "vol24h": 145987,
-   "volTotal": 150326,
-   "liquidity": 129901,
-   "endDate": "2026-12-26T15:00:00Z",
-   "endKst": "2026-12-27 00:00",
-   "category": "스포츠",
-   "event": "Fulham FC vs. Brighton & Hove Albion FC - More Markets",
-   "ended": true,
+   "vol24h": 162859,
+   "volTotal": 1319816,
+   "liquidity": 72227,
+   "endDate": "2027-07-01T03:59:00Z",
+   "endKst": "2027-07-01 12:59",
+   "category": "암호화폐",
+   "event": "Will Satoshi move any Bitcoin by...?",
+   "ended": false,
    "prevProb": null,
    "delta": null
   },
@@ -583,126 +658,126 @@
    "question": "Cuban regime falls by December 31, 2026?",
    "slug": "cuban-regime-falls-in-2026",
    "url": "https://polymarket.com/market/cuban-regime-falls-in-2026",
-   "prob": 3.05,
+   "prob": 3.1,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    3.05,
-    96.95
+    3.1,
+    96.9
    ],
-   "vol24h": 143433,
-   "volTotal": 2405834,
-   "liquidity": 102231,
+   "vol24h": 159578,
+   "volTotal": 2446343,
+   "liquidity": 103777,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "Cuban regime falls by...?",
    "ended": false,
    "prevProb": 3.05,
-   "delta": 0.0
-  },
-  {
-   "question": "Will Motherwell FC win on 2026-12-26?",
-   "slug": "scop-cel-mot-2026-12-26-mot",
-   "url": "https://polymarket.com/market/scop-cel-mot-2026-12-26-mot",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 138346,
-   "volTotal": 138891,
-   "liquidity": 146423,
-   "endDate": "2026-12-26T15:00:00Z",
-   "endKst": "2026-12-27 00:00",
-   "category": "스포츠",
-   "event": "Celtic FC vs. Motherwell FC",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Pelicans vs. Nets",
-   "slug": "nba-nop-bkn-2026-12-26",
-   "url": "https://polymarket.com/market/nba-nop-bkn-2026-12-26",
-   "prob": 44.5,
-   "probLabel": "Pelicans",
-   "outcomes": [
-    "Pelicans",
-    "Nets"
-   ],
-   "prices": [
-    44.5,
-    55.5
-   ],
-   "vol24h": 136904,
-   "volTotal": 140747,
-   "liquidity": 266520,
-   "endDate": "2026-12-26T23:00:00Z",
-   "endKst": "2026-12-27 08:00",
-   "category": "스포츠",
-   "event": "Pelicans vs. Nets",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Spread: Trail Blazers (-6.5)",
-   "slug": "nba-por-was-2026-12-26-spread-away-6pt5",
-   "url": "https://polymarket.com/market/nba-por-was-2026-12-26-spread-away-6pt5",
-   "prob": 54.5,
-   "probLabel": "Trail Blazers",
-   "outcomes": [
-    "Trail Blazers",
-    "Wizards"
-   ],
-   "prices": [
-    54.5,
-    45.5
-   ],
-   "vol24h": 130701,
-   "volTotal": 130701,
-   "liquidity": 180104,
-   "endDate": "2026-12-26T18:00:00Z",
-   "endKst": "2026-12-27 03:00",
-   "category": "스포츠",
-   "event": "Trail Blazers vs. Wizards",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
+   "delta": 0.05
   },
   {
    "question": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
    "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31",
    "url": "https://polymarket.com/market/cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31",
-   "prob": 5.7,
+   "prob": 4.85,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    5.7,
-    94.3
+    4.85,
+    95.15
    ],
-   "vol24h": 123284,
-   "volTotal": 276296,
-   "liquidity": 73733,
+   "vol24h": 136222,
+   "volTotal": 289750,
+   "liquidity": 87516,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "Cuba leader Miguel Diaz-Canel in US custody by...?",
    "ended": false,
-   "prevProb": 7.8,
-   "delta": -2.1
+   "prevProb": 5.7,
+   "delta": -0.85
+  },
+  {
+   "question": "Newcastle United FC vs. Manchester City FC: O/U 4.5",
+   "slug": "epl-new-mac-2026-12-26-total-4pt5",
+   "url": "https://polymarket.com/market/epl-new-mac-2026-12-26-total-4pt5",
+   "prob": 0.3,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    0.3,
+    99.7
+   ],
+   "vol24h": 133178,
+   "volTotal": 133209,
+   "liquidity": 105584,
+   "endDate": "2026-12-26T20:00:00Z",
+   "endKst": "2026-12-27 05:00",
+   "category": "스포츠",
+   "event": "Newcastle United FC vs. Manchester City FC - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Newcastle United FC vs. Manchester City FC end in a draw?",
+   "slug": "epl-new-mac-2026-12-26-draw",
+   "url": "https://polymarket.com/market/epl-new-mac-2026-12-26-draw",
+   "prob": 4.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    4.5,
+    95.5
+   ],
+   "vol24h": 128664,
+   "volTotal": 129588,
+   "liquidity": 214363,
+   "endDate": "2026-12-26T20:00:00Z",
+   "endKst": "2026-12-27 05:00",
+   "category": "스포츠",
+   "event": "Newcastle United FC vs. Manchester City FC",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Pacers vs. Jazz",
+   "slug": "nba-ind-uta-2026-12-26",
+   "url": "https://polymarket.com/market/nba-ind-uta-2026-12-26",
+   "prob": 55.5,
+   "probLabel": "Pacers",
+   "outcomes": [
+    "Pacers",
+    "Jazz"
+   ],
+   "prices": [
+    55.5,
+    44.5
+   ],
+   "vol24h": 126182,
+   "volTotal": 143521,
+   "liquidity": 646022,
+   "endDate": "2026-12-26T22:00:00Z",
+   "endKst": "2026-12-27 07:00",
+   "category": "스포츠",
+   "event": "Pacers vs. Jazz",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Jordan Bardella win the 2027 French presidential election?",
@@ -718,96 +793,121 @@
     1.15,
     98.85
    ],
-   "vol24h": 123270,
-   "volTotal": 5492964,
-   "liquidity": 432292,
+   "vol24h": 123786,
+   "volTotal": 5494516,
+   "liquidity": 434263,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
    "event": "French Presidential Election Winner",
    "ended": false,
-   "prevProb": 1.55,
-   "delta": -0.4
-  },
-  {
-   "question": "Will Elon Musk post 115-139 tweets from December 24 to December 26, 2026?",
-   "slug": "elon-musk-of-tweets-december-24-december-26-2026-115-139",
-   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-24-december-26-2026-115-139",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 121624,
-   "volTotal": 150012,
-   "liquidity": 44627,
-   "endDate": "2026-12-26T17:00:00Z",
-   "endKst": "2026-12-27 02:00",
-   "category": "정치",
-   "event": "Elon Musk # tweets December 24 - December 26, 2026?",
-   "ended": true,
-   "prevProb": 12.5,
-   "delta": -12.45
+   "prevProb": 1.15,
+   "delta": 0.0
   },
   {
    "question": "Will John McEntee win the 2028 Republican presidential nomination?",
    "slug": "will-john-mcentee-win-the-2028-republican-presidential-nomination",
    "url": "https://polymarket.com/market/will-john-mcentee-win-the-2028-republican-presidential-nomination",
-   "prob": 8.95,
+   "prob": 8.9,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    8.95,
-    91.05
+    8.9,
+    91.1
    ],
-   "vol24h": 120654,
-   "volTotal": 3156262,
-   "liquidity": 602524,
+   "vol24h": 121388,
+   "volTotal": 3157699,
+   "liquidity": 605149,
    "endDate": "2028-11-07T00:00:00Z",
    "endKst": "2028-11-07 09:00",
    "category": "정치",
    "event": "Republican Presidential Nominee 2028",
    "ended": false,
-   "prevProb": 7.45,
-   "delta": 1.5
+   "prevProb": 8.95,
+   "delta": -0.05
   },
   {
-   "question": "Will Elon Musk post 140-164 tweets from December 24 to December 26, 2026?",
-   "slug": "elon-musk-of-tweets-december-24-december-26-2026-140-164",
-   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-24-december-26-2026-140-164",
-   "prob": 0.05,
+   "question": "Will Union Saint-Gilloise win on 2026-12-26?",
+   "slug": "bel1-sta-usg-2026-12-26-usg",
+   "url": "https://polymarket.com/market/bel1-sta-usg-2026-12-26-usg",
+   "prob": 99.95,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.05,
-    99.95
+    99.95,
+    0.05
    ],
-   "vol24h": 112370,
-   "volTotal": 149451,
-   "liquidity": 44150,
-   "endDate": "2026-12-26T17:00:00Z",
-   "endKst": "2026-12-27 02:00",
-   "category": "정치",
-   "event": "Elon Musk # tweets December 24 - December 26, 2026?",
+   "vol24h": 121111,
+   "volTotal": 121820,
+   "liquidity": 193792,
+   "endDate": "2026-12-26T19:45:00Z",
+   "endKst": "2026-12-27 04:45",
+   "category": "스포츠",
+   "event": "Standard Liege vs. Union Saint-Gilloise",
    "ended": true,
-   "prevProb": 0.25,
-   "delta": -0.2
+   "prevProb": null,
+   "delta": null
   },
   {
-   "question": "Celtic FC vs. Motherwell FC: O/U 0.5",
-   "slug": "scop-cel-mot-2026-12-26-total-0pt5",
-   "url": "https://polymarket.com/market/scop-cel-mot-2026-12-26-total-0pt5",
+   "question": "Bengals vs. Colts: O/U 52.5",
+   "slug": "nfl-cin-ind-2026-12-27-total-52pt5",
+   "url": "https://polymarket.com/market/nfl-cin-ind-2026-12-27-total-52pt5",
+   "prob": 67.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    67.5,
+    32.5
+   ],
+   "vol24h": 117359,
+   "volTotal": 119111,
+   "liquidity": 126541,
+   "endDate": "2026-12-26T21:30:00Z",
+   "endKst": "2026-12-27 06:30",
+   "category": "스포츠",
+   "event": "Bengals vs. Colts",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Google have the best AI model at the end of December 2026?",
+   "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
+   "url": "https://polymarket.com/market/will-google-have-the-best-ai-model-at-the-end-of-december-2026",
+   "prob": 6.65,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    6.65,
+    93.35
+   ],
+   "vol24h": 111525,
+   "volTotal": 1994986,
+   "liquidity": 69404,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "테크",
+   "event": "Which company has best AI model end of 2026?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Newcastle United FC vs. Manchester City FC: O/U 1.5",
+   "slug": "epl-new-mac-2026-12-26-total-1pt5",
+   "url": "https://polymarket.com/market/epl-new-mac-2026-12-26-total-1pt5",
    "prob": 99.95,
    "probLabel": "Over",
    "outcomes": [
@@ -818,16 +918,66 @@
     99.95,
     0.05
    ],
-   "vol24h": 104863,
-   "volTotal": 104863,
-   "liquidity": 89676,
-   "endDate": "2026-12-26T15:00:00Z",
-   "endKst": "2026-12-27 00:00",
+   "vol24h": 106013,
+   "volTotal": 106581,
+   "liquidity": 179545,
+   "endDate": "2026-12-26T20:00:00Z",
+   "endKst": "2026-12-27 05:00",
    "category": "스포츠",
-   "event": "Celtic FC vs. Motherwell FC - More Markets",
+   "event": "Newcastle United FC vs. Manchester City FC - More Markets",
    "ended": true,
    "prevProb": null,
    "delta": null
+  },
+  {
+   "question": "Israel x Iran ceasefire continues through December 31?",
+   "slug": "israel-x-iran-ceasefire-continues-through-december-31-415",
+   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-31-415",
+   "prob": 91.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    91.5,
+    8.5
+   ],
+   "vol24h": 103475,
+   "volTotal": 6010078,
+   "liquidity": 54938,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Israel x Iran ceasefire continues through...?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "prob": 0.75,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.75,
+    99.25
+   ],
+   "vol24h": 100930,
+   "volTotal": 8457229,
+   "liquidity": 375460,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in 2026?",
+   "ended": false,
+   "prevProb": 0.65,
+   "delta": 0.1
   },
   {
    "question": "Will Mike Johnson win the 2028 Republican presidential nomination?",
@@ -845,86 +995,86 @@
    ],
    "vol24h": 99064,
    "volTotal": 1897887,
-   "liquidity": 409552,
+   "liquidity": 409515,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
    "event": "Republican Presidential Nominee 2028",
    "ended": false,
-   "prevProb": 0.1,
-   "delta": -0.05
+   "prevProb": 0.05,
+   "delta": 0.0
+  },
+  {
+   "question": "Will Aston Villa win the 2026-27 English Premier League (EPL) Championship?",
+   "slug": "will-aston-villa-win-the-2026-27-english-premier-league-epl-championship-20260701200428751",
+   "url": "https://polymarket.com/market/will-aston-villa-win-the-2026-27-english-premier-league-epl-championship-20260701200428751",
+   "prob": 1.0,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    1.0,
+    99.0
+   ],
+   "vol24h": 98611,
+   "volTotal": 2018905,
+   "liquidity": 227788,
+   "endDate": "2027-05-30T23:59:00Z",
+   "endKst": "2027-05-31 08:59",
+   "category": "스포츠",
+   "event": "EPL: 2027 Champion",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will David Lisnard win the 2027 French presidential election?",
    "slug": "will-david-lisnard-win-the-2027-french-presidential-election",
    "url": "https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election",
-   "prob": 29.65,
+   "prob": 29.35,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    29.65,
-    70.35
+    29.35,
+    70.65
    ],
-   "vol24h": 94787,
-   "volTotal": 13024650,
-   "liquidity": 655255,
+   "vol24h": 96095,
+   "volTotal": 13030208,
+   "liquidity": 593463,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
    "event": "French Presidential Election Winner",
    "ended": false,
-   "prevProb": 29.35,
-   "delta": 0.3
+   "prevProb": 29.65,
+   "delta": -0.3
   },
   {
-   "question": "Will Elon Musk post 90-114 tweets from December 24 to December 26, 2026?",
-   "slug": "elon-musk-of-tweets-december-24-december-26-2026-90-114",
-   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-24-december-26-2026-90-114",
-   "prob": 99.95,
-   "probLabel": "Yes",
+   "question": "Spread: Bengals (-17.5)",
+   "slug": "nfl-cin-ind-2026-12-27-spread-away-17pt5",
+   "url": "https://polymarket.com/market/nfl-cin-ind-2026-12-27-spread-away-17pt5",
+   "prob": 25.5,
+   "probLabel": "Bengals",
    "outcomes": [
-    "Yes",
-    "No"
+    "Bengals",
+    "Colts"
    ],
    "prices": [
-    99.95,
-    0.05
+    25.5,
+    74.5
    ],
-   "vol24h": 91695,
-   "volTotal": 114239,
-   "liquidity": 34943,
-   "endDate": "2026-12-26T17:00:00Z",
-   "endKst": "2026-12-27 02:00",
-   "category": "정치",
-   "event": "Elon Musk # tweets December 24 - December 26, 2026?",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Spread: Liverpool FC (-1.5)",
-   "slug": "epl-hul-liv-2026-12-26-spread-away-1pt5",
-   "url": "https://polymarket.com/market/epl-hul-liv-2026-12-26-spread-away-1pt5",
-   "prob": 36.5,
-   "probLabel": "Liverpool FC",
-   "outcomes": [
-    "Liverpool FC",
-    "Hull City AFC"
-   ],
-   "prices": [
-    36.5,
-    63.5
-   ],
-   "vol24h": 88660,
-   "volTotal": 89701,
-   "liquidity": 79633,
-   "endDate": "2026-12-26T17:30:00Z",
-   "endKst": "2026-12-27 02:30",
+   "vol24h": 93165,
+   "volTotal": 93165,
+   "liquidity": 105357,
+   "endDate": "2026-12-26T21:30:00Z",
+   "endKst": "2026-12-27 06:30",
    "category": "스포츠",
-   "event": "Hull City AFC vs. Liverpool FC - More Markets",
+   "event": "Bengals vs. Colts",
    "ended": true,
    "prevProb": null,
    "delta": null
@@ -933,56 +1083,81 @@
    "question": "US x Iran effective ceasefire continues through December 31, 2026?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
    "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
-   "prob": 90.5,
+   "prob": 88.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    90.5,
-    9.5
+    88.5,
+    11.5
    ],
-   "vol24h": 87723,
-   "volTotal": 675001,
-   "liquidity": 37849,
+   "vol24h": 87891,
+   "volTotal": 683043,
+   "liquidity": 33659,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "US-Iran effective ceasefire continues through...?",
    "ended": false,
    "prevProb": 90.5,
-   "delta": 0.0
+   "delta": -2.0
   },
   {
-   "question": "Will Rand Paul win the 2028 Republican presidential nomination?",
-   "slug": "will-rand-paul-win-the-2028-republican-presidential-nomination",
-   "url": "https://polymarket.com/market/will-rand-paul-win-the-2028-republican-presidential-nomination",
-   "prob": 0.65,
+   "question": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
+   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
+   "url": "https://polymarket.com/market/cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
+   "prob": 24.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.65,
-    99.35
+    24.5,
+    75.5
    ],
-   "vol24h": 87039,
-   "volTotal": 20330907,
-   "liquidity": 1217194,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
+   "vol24h": 84111,
+   "volTotal": 195382,
+   "liquidity": 80096,
+   "endDate": "2027-04-01T03:59:00Z",
+   "endKst": "2027-04-01 12:59",
    "category": "정치",
-   "event": "Republican Presidential Nominee 2028",
+   "event": "Cuba leader Miguel Diaz-Canel in US custody by...?",
    "ended": false,
-   "prevProb": 0.6,
-   "delta": 0.05
+   "prevProb": 20.5,
+   "delta": 4.0
   },
   {
-   "question": "Ipswich Town FC vs. Brentford FC: O/U 2.5",
-   "slug": "epl-ips-bre-2026-12-26-total-2pt5",
-   "url": "https://polymarket.com/market/epl-ips-bre-2026-12-26-total-2pt5",
+   "question": "Will Jean-Luc Mélenchon win the 2027 French presidential election?",
+   "slug": "will-jean-luc-mlenchon-win-the-2027-french-presidential-election",
+   "url": "https://polymarket.com/market/will-jean-luc-mlenchon-win-the-2027-french-presidential-election",
+   "prob": 10.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    10.5,
+    89.5
+   ],
+   "vol24h": 84098,
+   "volTotal": 6387270,
+   "liquidity": 890307,
+   "endDate": "2027-04-19T03:59:00Z",
+   "endKst": "2027-04-19 12:59",
+   "category": "정치",
+   "event": "French Presidential Election Winner",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Virginia vs. Northwestern: O/U 44.5",
+   "slug": "cfb-vir-nw-2026-12-26-total-44pt5",
+   "url": "https://polymarket.com/market/cfb-vir-nw-2026-12-26-total-44pt5",
    "prob": 0.05,
    "probLabel": "Over",
    "outcomes": [
@@ -993,116 +1168,66 @@
     0.05,
     99.95
    ],
-   "vol24h": 83866,
-   "volTotal": 84168,
-   "liquidity": 76596,
-   "endDate": "2026-12-26T15:00:00Z",
-   "endKst": "2026-12-27 00:00",
+   "vol24h": 83882,
+   "volTotal": 84082,
+   "liquidity": 116722,
+   "endDate": "2026-12-26T17:00:00Z",
+   "endKst": "2026-12-27 02:00",
    "category": "스포츠",
-   "event": "Ipswich Town FC vs. Brentford FC - More Markets",
+   "event": "Virginia vs. Northwestern",
    "ended": true,
+   "prevProb": 24.5,
+   "delta": -24.45
+  },
+  {
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "prob": 10.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    10.5,
+    89.5
+   ],
+   "vol24h": 77224,
+   "volTotal": 5690270,
+   "liquidity": 1142912,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "prob": 0.65,
+   "question": "Will Bitcoin reach $50,000 on December 26?",
+   "slug": "will-bitcoin-reach-50k-on-december-26-2026",
+   "url": "https://polymarket.com/market/will-bitcoin-reach-50k-on-december-26-2026",
+   "prob": 18.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.65,
-    99.35
+    18.5,
+    81.5
    ],
-   "vol24h": 77676,
-   "volTotal": 8428955,
-   "liquidity": 309560,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
+   "vol24h": 73602,
+   "volTotal": 73602,
+   "liquidity": 26847,
+   "endDate": "2026-12-27T05:00:00Z",
+   "endKst": "2026-12-27 14:00",
    "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
+   "event": "What price will Bitcoin hit on December 26?",
    "ended": false,
-   "prevProb": 1.0,
-   "delta": -0.35
-  },
-  {
-   "question": "US x Iran effective ceasefire continues through December 25, 2026?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-december-25-20261130",
-   "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-25-20261130",
-   "prob": 99.3,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    99.3,
-    0.7
-   ],
-   "vol24h": 77587,
-   "volTotal": 578874,
-   "liquidity": 17352,
-   "endDate": "2026-12-26T04:59:00Z",
-   "endKst": "2026-12-26 13:59",
-   "category": "정치",
-   "event": "US-Iran effective ceasefire continues through...?",
-   "ended": true,
-   "prevProb": 99.35,
-   "delta": -0.05
-  },
-  {
-   "question": "Will the Green Bay Packers win the 2027 NFL league championship?",
-   "slug": "will-the-green-bay-packers-win-the-2027-nfl-league-championship",
-   "url": "https://polymarket.com/market/will-the-green-bay-packers-win-the-2027-nfl-league-championship",
-   "prob": 0.15,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.15,
-    99.85
-   ],
-   "vol24h": 77384,
-   "volTotal": 2288114,
-   "liquidity": 112680,
-   "endDate": "2027-04-01T03:59:00Z",
-   "endKst": "2027-04-01 12:59",
-   "category": "스포츠",
-   "event": "Pro Football: 2027 Champion",
-   "ended": false,
-   "prevProb": 0.15,
-   "delta": 0.0
-  },
-  {
-   "question": "Will Bitcoin reach $52,500 in December?",
-   "slug": "will-bitcoin-reach-52pt5k-in-december-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-reach-52pt5k-in-december-2026",
-   "prob": 37.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    37.5,
-    62.5
-   ],
-   "vol24h": 76486,
-   "volTotal": 864884,
-   "liquidity": 78542,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in December?",
-   "ended": false,
-   "prevProb": 30.5,
-   "delta": 7.0
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
@@ -1118,141 +1243,16 @@
     88.5,
     11.5
    ],
-   "vol24h": 73852,
-   "volTotal": 7069605,
-   "liquidity": 1421548,
+   "vol24h": 73202,
+   "volTotal": 7071478,
+   "liquidity": 1533073,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
    "event": "Fed Decision in January?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Ipswich Town FC vs. Brentford FC end in a draw?",
-   "slug": "epl-ips-bre-2026-12-26-draw",
-   "url": "https://polymarket.com/market/epl-ips-bre-2026-12-26-draw",
-   "prob": 99.95,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 72901,
-   "volTotal": 73828,
-   "liquidity": 343703,
-   "endDate": "2026-12-26T15:00:00Z",
-   "endKst": "2026-12-27 00:00",
-   "category": "스포츠",
-   "event": "Ipswich Town FC vs. Brentford FC",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
-   "slug": "cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
-   "url": "https://polymarket.com/market/cuba-leader-miguel-diaz-canel-in-us-custody-by-march-31-2027",
-   "prob": 20.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    20.5,
-    79.5
-   ],
-   "vol24h": 72376,
-   "volTotal": 169769,
-   "liquidity": 91930,
-   "endDate": "2027-04-01T03:59:00Z",
-   "endKst": "2027-04-01 12:59",
-   "category": "정치",
-   "event": "Cuba leader Miguel Diaz-Canel in US custody by...?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Virginia vs. Northwestern: O/U 44.5",
-   "slug": "cfb-vir-nw-2026-12-26-total-44pt5",
-   "url": "https://polymarket.com/market/cfb-vir-nw-2026-12-26-total-44pt5",
-   "prob": 24.5,
-   "probLabel": "Over",
-   "outcomes": [
-    "Over",
-    "Under"
-   ],
-   "prices": [
-    24.5,
-    75.5
-   ],
-   "vol24h": 72350,
-   "volTotal": 72350,
-   "liquidity": 45098,
-   "endDate": "2026-12-26T17:00:00Z",
-   "endKst": "2026-12-27 02:00",
-   "category": "스포츠",
-   "event": "Virginia vs. Northwestern",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "prob": 3.25,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    3.25,
-    96.75
-   ],
-   "vol24h": 71973,
-   "volTotal": 9067178,
-   "liquidity": 119971,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in 2026?",
-   "ended": false,
-   "prevProb": 4.35,
-   "delta": -1.1
-  },
-  {
-   "question": "Hull City AFC vs. Liverpool FC: O/U 2.5",
-   "slug": "epl-hul-liv-2026-12-26-total-2pt5",
-   "url": "https://polymarket.com/market/epl-hul-liv-2026-12-26-total-2pt5",
-   "prob": 57.5,
-   "probLabel": "Over",
-   "outcomes": [
-    "Over",
-    "Under"
-   ],
-   "prices": [
-    57.5,
-    42.5
-   ],
-   "vol24h": 71798,
-   "volTotal": 72265,
-   "liquidity": 105630,
-   "endDate": "2026-12-26T17:30:00Z",
-   "endKst": "2026-12-27 02:30",
-   "category": "스포츠",
-   "event": "Hull City AFC vs. Liverpool FC - More Markets",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 88.5,
+   "delta": 0.0
   }
  ]
 }
