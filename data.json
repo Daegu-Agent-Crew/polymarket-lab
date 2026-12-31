@@ -1,63 +1,13 @@
 {
- "fetchedAt": "2026-12-31T17:18:01Z",
+ "fetchedAt": "2026-12-31T23:41:10Z",
  "source": "gamma-api.polymarket.com",
  "count": 50,
- "previousFetchedAt": "2026-12-31T06:39:07Z",
+ "previousFetchedAt": "2026-12-31T17:18:01Z",
  "markets": [
   {
    "question": "US x Iran effective ceasefire continues through December 31, 2026?",
    "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
    "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
-   "prob": 11.9,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    11.9,
-    88.1
-   ],
-   "vol24h": 1508995,
-   "volTotal": 2538112,
-   "liquidity": 86224,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "US-Iran effective ceasefire continues through...?",
-   "ended": false,
-   "prevProb": 7.15,
-   "delta": 4.75
-  },
-  {
-   "question": "Will the Iranian regime fall before 2027?",
-   "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
-   "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-the-end-of-2026",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 887801,
-   "volTotal": 36909998,
-   "liquidity": 578531,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Will the Iranian regime fall before 2027?",
-   "ended": false,
-   "prevProb": 0.15,
-   "delta": -0.1
-  },
-  {
-   "question": "Xi Jinping out before 2027?",
-   "slug": "xi-jinping-out-before-2027",
-   "url": "https://polymarket.com/market/xi-jinping-out-before-2027",
    "prob": 0.15,
    "probLabel": "Yes",
    "outcomes": [
@@ -68,41 +18,91 @@
     0.15,
     99.85
    ],
-   "vol24h": 876185,
-   "volTotal": 20594547,
-   "liquidity": 359879,
+   "vol24h": 2912112,
+   "volTotal": 3986604,
+   "liquidity": 602766,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
-   "event": "Xi Jinping out before 2027?",
+   "event": "US-Iran effective ceasefire continues through...?",
    "ended": false,
-   "prevProb": 0.15,
-   "delta": 0.0
+   "prevProb": 11.9,
+   "delta": -11.75
   },
   {
-   "question": "Will the U.S. invade Cuba in 2026?",
-   "slug": "will-the-us-invade-cuba-in-2026",
-   "url": "https://polymarket.com/market/will-the-us-invade-cuba-in-2026",
-   "prob": 0.65,
+   "question": "Nuggets vs. Timberwolves",
+   "slug": "nba-den-min-2026-12-31",
+   "url": "https://polymarket.com/market/nba-den-min-2026-12-31",
+   "prob": 99.95,
+   "probLabel": "Nuggets",
+   "outcomes": [
+    "Nuggets",
+    "Timberwolves"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 2325791,
+   "volTotal": 2334184,
+   "liquidity": 606939,
+   "endDate": "2026-12-31T21:00:00Z",
+   "endKst": "2027-01-01 06:00",
+   "category": "스포츠",
+   "event": "Nuggets vs. Timberwolves",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "USC vs. Ole Miss",
+   "slug": "cfb-usc-miss-2026-12-31",
+   "url": "https://polymarket.com/market/cfb-usc-miss-2026-12-31",
+   "prob": 43.5,
+   "probLabel": "USC",
+   "outcomes": [
+    "USC",
+    "Ole Miss"
+   ],
+   "prices": [
+    43.5,
+    56.5
+   ],
+   "vol24h": 1108924,
+   "volTotal": 1113120,
+   "liquidity": 342897,
+   "endDate": "2026-12-31T20:45:00Z",
+   "endKst": "2027-01-01 05:45",
+   "category": "스포츠",
+   "event": "USC vs. Ole Miss",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+   "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
+   "url": "https://polymarket.com/market/will-4-jensen-huang-affairs-be-reported-by-december-31",
+   "prob": 70.9,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.65,
-    99.35
+    70.9,
+    29.1
    ],
-   "vol24h": 852070,
-   "volTotal": 10961896,
-   "liquidity": 135868,
+   "vol24h": 969636,
+   "volTotal": 2087890,
+   "liquidity": 28795,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Will the U.S. invade Cuba in 2026?",
+   "category": "경제",
+   "event": "How many Jensen Huang affairs will be reported by December 31?",
    "ended": false,
-   "prevProb": 1.35,
-   "delta": -0.7
+   "prevProb": 64.5,
+   "delta": 6.4
   },
   {
    "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
@@ -118,21 +118,96 @@
     90.5,
     9.5
    ],
-   "vol24h": 745310,
-   "volTotal": 9504267,
-   "liquidity": 1118666,
+   "vol24h": 760337,
+   "volTotal": 9673425,
+   "liquidity": 1161941,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
    "event": "Fed Decision in January?",
    "ended": false,
-   "prevProb": 88.5,
-   "delta": 2.0
+   "prevProb": 90.5,
+   "delta": 0.0
+  },
+  {
+   "question": "Will the Iranian regime fall before 2027?",
+   "slug": "will-the-iranian-regime-fall-by-the-end-of-2026",
+   "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-the-end-of-2026",
+   "prob": 0.05,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 746450,
+   "volTotal": 36947088,
+   "liquidity": 611233,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Will the Iranian regime fall before 2027?",
+   "ended": false,
+   "prevProb": 0.05,
+   "delta": 0.0
   },
   {
    "question": "Putin out as President of Russia by December 31, 2026?",
    "slug": "putin-out-before-2027-346",
    "url": "https://polymarket.com/market/putin-out-before-2027-346",
+   "prob": 0.05,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 586839,
+   "volTotal": 31990630,
+   "liquidity": 266458,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Putin out as President of Russia by...?",
+   "ended": false,
+   "prevProb": 0.15,
+   "delta": -0.1
+  },
+  {
+   "question": "Xi Jinping out before 2027?",
+   "slug": "xi-jinping-out-before-2027",
+   "url": "https://polymarket.com/market/xi-jinping-out-before-2027",
+   "prob": 0.05,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 586044,
+   "volTotal": 20909190,
+   "liquidity": 461821,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Xi Jinping out before 2027?",
+   "ended": false,
+   "prevProb": 0.15,
+   "delta": -0.1
+  },
+  {
+   "question": "Will Satoshi move any Bitcoin in 2026?",
+   "slug": "will-satoshi-move-any-bitcoin-in-2026",
+   "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026",
    "prob": 0.15,
    "probLabel": "Yes",
    "outcomes": [
@@ -143,16 +218,41 @@
     0.15,
     99.85
    ],
-   "vol24h": 596824,
-   "volTotal": 31973183,
-   "liquidity": 229573,
+   "vol24h": 531182,
+   "volTotal": 25725616,
+   "liquidity": 185614,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "암호화폐",
+   "event": "Will Satoshi move any Bitcoin by...?",
+   "ended": false,
+   "prevProb": 0.25,
+   "delta": -0.1
+  },
+  {
+   "question": "Will the U.S. invade Cuba in 2026?",
+   "slug": "will-the-us-invade-cuba-in-2026",
+   "url": "https://polymarket.com/market/will-the-us-invade-cuba-in-2026",
+   "prob": 0.4,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.4,
+    99.6
+   ],
+   "vol24h": 521946,
+   "volTotal": 11090008,
+   "liquidity": 164647,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
-   "event": "Putin out as President of Russia by...?",
+   "event": "Will the U.S. invade Cuba in 2026?",
    "ended": false,
-   "prevProb": 0.1,
-   "delta": 0.05
+   "prevProb": 0.65,
+   "delta": -0.25
   },
   {
    "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
@@ -168,121 +268,21 @@
     1.05,
     98.95
    ],
-   "vol24h": 540008,
-   "volTotal": 5337134,
-   "liquidity": 290562,
+   "vol24h": 468566,
+   "volTotal": 5370495,
+   "liquidity": 272110,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
    "event": "Fed Decision in January?",
    "ended": false,
-   "prevProb": 0.65,
-   "delta": 0.4
-  },
-  {
-   "question": "Will the U.S. invade Iran before 2027?",
-   "slug": "will-the-us-invade-iran-before-2027",
-   "url": "https://polymarket.com/market/will-the-us-invade-iran-before-2027",
-   "prob": 0.3,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.3,
-    99.7
-   ],
-   "vol24h": 490748,
-   "volTotal": 87038376,
-   "liquidity": 117676,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "경제",
-   "event": "Will the U.S. invade Iran before 2027?",
-   "ended": false,
-   "prevProb": 0.25,
-   "delta": 0.05
-  },
-  {
-   "question": "Will Satoshi move any Bitcoin in 2026?",
-   "slug": "will-satoshi-move-any-bitcoin-in-2026",
-   "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-in-2026",
-   "prob": 0.25,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.25,
-    99.75
-   ],
-   "vol24h": 460471,
-   "volTotal": 25625535,
-   "liquidity": 126075,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "암호화폐",
-   "event": "Will Satoshi move any Bitcoin by...?",
-   "ended": false,
-   "prevProb": 0.25,
+   "prevProb": 1.05,
    "delta": 0.0
   },
   {
-   "question": "Will China invade Taiwan by December 31, 2027?",
-   "slug": "will-china-invade-taiwan-by-december-31-2027",
-   "url": "https://polymarket.com/market/will-china-invade-taiwan-by-december-31-2027",
-   "prob": 10.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    10.5,
-    89.5
-   ],
-   "vol24h": 431178,
-   "volTotal": 5489889,
-   "liquidity": 224443,
-   "endDate": "2028-01-01T04:59:00Z",
-   "endKst": "2028-01-01 13:59",
-   "category": "정치",
-   "event": "Will China invade Taiwan by December 31, 2027?",
-   "ended": false,
-   "prevProb": 9.5,
-   "delta": 1.0
-  },
-  {
-   "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
-   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-   "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-   "prob": 0.35,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.35,
-    99.65
-   ],
-   "vol24h": 428727,
-   "volTotal": 5356332,
-   "liquidity": 480881,
-   "endDate": "2027-01-28T04:59:00Z",
-   "endKst": "2027-01-28 13:59",
-   "category": "경제",
-   "event": "Fed Decision in January?",
-   "ended": false,
-   "prevProb": 0.35,
-   "delta": 0.0
-  },
-  {
-   "question": "Will Chris Murphy win the 2028 Democratic presidential nomination?",
-   "slug": "will-chris-murphy-win-the-2028-democratic-presidential-nomination",
-   "url": "https://polymarket.com/market/will-chris-murphy-win-the-2028-democratic-presidential-nomination",
+   "question": "Will China invade Taiwan by end of 2026?",
+   "slug": "will-china-invade-taiwan-before-2027",
+   "url": "https://polymarket.com/market/will-china-invade-taiwan-before-2027",
    "prob": 0.15,
    "probLabel": "Yes",
    "outcomes": [
@@ -293,66 +293,41 @@
     0.15,
     99.85
    ],
-   "vol24h": 367112,
-   "volTotal": 18308354,
-   "liquidity": 1292708,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Democratic Presidential Nominee 2028",
-   "ended": false,
-   "prevProb": 0.1,
-   "delta": 0.05
-  },
-  {
-   "question": "Will no Fed rate cuts happen in 2026?",
-   "slug": "will-no-fed-rate-cuts-happen-in-2026",
-   "url": "https://polymarket.com/market/will-no-fed-rate-cuts-happen-in-2026",
-   "prob": 99.95,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 359124,
-   "volTotal": 10832350,
-   "liquidity": 127253,
+   "vol24h": 438088,
+   "volTotal": 51579971,
+   "liquidity": 344651,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
-   "category": "경제",
-   "event": "How many Fed rate cuts in 2026?",
+   "category": "정치",
+   "event": "Will China invade Taiwan by end of 2026?",
    "ended": false,
-   "prevProb": 99.9,
-   "delta": 0.05
+   "prevProb": 0.15,
+   "delta": 0.0
   },
   {
-   "question": "Will Bitcoin reach $55,000 in December?",
-   "slug": "will-bitcoin-reach-55k-in-december-2026",
-   "url": "https://polymarket.com/market/will-bitcoin-reach-55k-in-december-2026",
-   "prob": 0.55,
-   "probLabel": "Yes",
+   "question": "Knicks vs. Suns",
+   "slug": "nba-nyk-phx-2026-12-31",
+   "url": "https://polymarket.com/market/nba-nyk-phx-2026-12-31",
+   "prob": 45.5,
+   "probLabel": "Knicks",
    "outcomes": [
-    "Yes",
-    "No"
+    "Knicks",
+    "Suns"
    ],
    "prices": [
-    0.55,
-    99.45
+    45.5,
+    54.5
    ],
-   "vol24h": 342677,
-   "volTotal": 1211222,
-   "liquidity": 57892,
-   "endDate": "2027-01-01T05:00:00Z",
-   "endKst": "2027-01-01 14:00",
-   "category": "암호화폐",
-   "event": "What price will Bitcoin hit in December?",
+   "vol24h": 350887,
+   "volTotal": 352940,
+   "liquidity": 210413,
+   "endDate": "2027-01-01T02:00:00Z",
+   "endKst": "2027-01-01 11:00",
+   "category": "스포츠",
+   "event": "Knicks vs. Suns",
    "ended": false,
-   "prevProb": 4.55,
-   "delta": -4.0
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Stephen Miller win the 2028 US Presidential Election?",
@@ -370,7 +345,7 @@
    ],
    "vol24h": 335812,
    "volTotal": 1305856,
-   "liquidity": 335065,
+   "liquidity": 333384,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
@@ -380,104 +355,129 @@
    "delta": 0.0
   },
   {
-   "question": "US x Iran effective ceasefire continues through January 8, 2027?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
-   "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
-   "prob": 29.0,
+   "question": "SMU vs. UCLA",
+   "slug": "cfb-smu-ucla-2026-12-31",
+   "url": "https://polymarket.com/market/cfb-smu-ucla-2026-12-31",
+   "prob": 0.05,
+   "probLabel": "SMU",
+   "outcomes": [
+    "SMU",
+    "UCLA"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 332869,
+   "volTotal": 334485,
+   "liquidity": 192470,
+   "endDate": "2026-12-31T19:00:00Z",
+   "endKst": "2027-01-01 04:00",
+   "category": "스포츠",
+   "event": "SMU vs. UCLA",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will the U.S. invade Iran before 2027?",
+   "slug": "will-the-us-invade-iran-before-2027",
+   "url": "https://polymarket.com/market/will-the-us-invade-iran-before-2027",
+   "prob": 0.3,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    29.0,
-    71.0
+    0.3,
+    99.7
    ],
-   "vol24h": 328906,
-   "volTotal": 672193,
-   "liquidity": 31810,
-   "endDate": "2027-01-09T04:59:00Z",
-   "endKst": "2027-01-09 13:59",
-   "category": "정치",
-   "event": "US-Iran effective ceasefire continues through...?",
+   "vol24h": 321726,
+   "volTotal": 87186672,
+   "liquidity": 127860,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "경제",
+   "event": "Will the U.S. invade Iran before 2027?",
    "ended": false,
-   "prevProb": 40.5,
-   "delta": -11.5
+   "prevProb": 0.3,
+   "delta": 0.0
   },
   {
    "question": "Will Bitcoin reach $52,500 in December?",
    "slug": "will-bitcoin-reach-52pt5k-in-december-2026",
    "url": "https://polymarket.com/market/will-bitcoin-reach-52pt5k-in-december-2026",
-   "prob": 2.15,
+   "prob": 0.75,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    2.15,
-    97.85
+    0.75,
+    99.25
    ],
-   "vol24h": 282189,
-   "volTotal": 1425344,
-   "liquidity": 50767,
+   "vol24h": 307850,
+   "volTotal": 1510513,
+   "liquidity": 54379,
    "endDate": "2027-01-01T05:00:00Z",
    "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
    "event": "What price will Bitcoin hit in December?",
    "ended": false,
-   "prevProb": 39.05,
-   "delta": -36.9
+   "prevProb": 2.15,
+   "delta": -1.4
   },
   {
-   "question": "Israel x Iran ceasefire continues through December 31?",
-   "slug": "israel-x-iran-ceasefire-continues-through-december-31-415",
-   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-31-415",
-   "prob": 97.3,
+   "question": "Will Bitcoin reach $55,000 in December?",
+   "slug": "will-bitcoin-reach-55k-in-december-2026",
+   "url": "https://polymarket.com/market/will-bitcoin-reach-55k-in-december-2026",
+   "prob": 0.3,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    97.3,
-    2.7
+    0.3,
+    99.7
    ],
-   "vol24h": 277287,
-   "volTotal": 6729580,
-   "liquidity": 49120,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Israel x Iran ceasefire continues through...?",
+   "vol24h": 307027,
+   "volTotal": 1224035,
+   "liquidity": 59601,
+   "endDate": "2027-01-01T05:00:00Z",
+   "endKst": "2027-01-01 14:00",
+   "category": "암호화폐",
+   "event": "What price will Bitcoin hit in December?",
    "ended": false,
-   "prevProb": 97.6,
-   "delta": -0.3
+   "prevProb": 0.55,
+   "delta": -0.25
   },
   {
-   "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-   "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
-   "url": "https://polymarket.com/market/will-4-jensen-huang-affairs-be-reported-by-december-31",
-   "prob": 64.5,
-   "probLabel": "Yes",
+   "question": "Nets vs. Kings",
+   "slug": "nba-bkn-sac-2026-12-31",
+   "url": "https://polymarket.com/market/nba-bkn-sac-2026-12-31",
+   "prob": 55.5,
+   "probLabel": "Nets",
    "outcomes": [
-    "Yes",
-    "No"
+    "Nets",
+    "Kings"
    ],
    "prices": [
-    64.5,
-    35.5
+    55.5,
+    44.5
    ],
-   "vol24h": 271691,
-   "volTotal": 1370084,
-   "liquidity": 36466,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "경제",
-   "event": "How many Jensen Huang affairs will be reported by December 31?",
-   "ended": false,
-   "prevProb": 65.0,
-   "delta": -0.5
+   "vol24h": 299687,
+   "volTotal": 300363,
+   "liquidity": 224881,
+   "endDate": "2026-12-31T23:00:00Z",
+   "endKst": "2027-01-01 08:00",
+   "category": "스포츠",
+   "event": "Nets vs. Kings",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will Roma finish last in UCL league phase?",
@@ -495,319 +495,119 @@
    ],
    "vol24h": 269000,
    "volTotal": 269256,
-   "liquidity": 1501,
+   "liquidity": 4247,
    "endDate": "2027-02-28T23:59:00Z",
    "endKst": "2027-03-01 08:59",
    "category": "스포츠",
    "event": "UEFA Champions League: League Phase Last Place",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 0.15,
+   "delta": 0.0
+  },
+  {
+   "question": "Israel x Iran ceasefire continues through January 2, 2027?",
+   "slug": "israel-x-iran-ceasefire-continues-through-january-2-2027",
+   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-2-2027",
+   "prob": 75.0,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    75.0,
+    25.0
+   ],
+   "vol24h": 259953,
+   "volTotal": 291164,
+   "liquidity": 19636,
+   "endDate": "2027-01-03T04:59:00Z",
+   "endKst": "2027-01-03 13:59",
+   "category": "정치",
+   "event": "Israel x Iran ceasefire continues through...?",
+   "ended": false,
+   "prevProb": 72.5,
+   "delta": 2.5
+  },
+  {
+   "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+   "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+   "prob": 0.35,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.35,
+    99.65
+   ],
+   "vol24h": 255665,
+   "volTotal": 5370986,
+   "liquidity": 469966,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
+   "prevProb": 0.35,
+   "delta": 0.0
   },
   {
    "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
    "slug": "will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
    "url": "https://polymarket.com/market/will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
-   "prob": 0.55,
+   "prob": 0.3,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.55,
-    99.45
+    0.3,
+    99.7
    ],
-   "vol24h": 267512,
-   "volTotal": 1051355,
-   "liquidity": 70539,
+   "vol24h": 248263,
+   "volTotal": 1063315,
+   "liquidity": 64881,
    "endDate": "2027-01-01T05:00:00Z",
    "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
    "event": "What price will Bitcoin hit in 2026?",
    "ended": false,
-   "prevProb": 4.3,
-   "delta": -3.75
-  },
-  {
-   "question": "Florida vs. Nebraska",
-   "slug": "cfb-fl-nebr-2026-12-31",
-   "url": "https://polymarket.com/market/cfb-fl-nebr-2026-12-31",
-   "prob": 50.5,
-   "probLabel": "Florida",
-   "outcomes": [
-    "Florida",
-    "Nebraska"
-   ],
-   "prices": [
-    50.5,
-    49.5
-   ],
-   "vol24h": 266236,
-   "volTotal": 266464,
-   "liquidity": 303589,
-   "endDate": "2026-12-31T17:00:00Z",
-   "endKst": "2027-01-01 02:00",
-   "category": "스포츠",
-   "event": "Florida vs. Nebraska",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Google have the best AI model at the end of December 2026?",
-   "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-   "url": "https://polymarket.com/market/will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 251992,
-   "volTotal": 2485214,
-   "liquidity": 90197,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "테크",
-   "event": "Which company has best AI model end of 2026?",
-   "ended": false,
-   "prevProb": 1.05,
-   "delta": -1.0
+   "prevProb": 0.55,
+   "delta": -0.25
   },
   {
    "question": "Will Bitcoin dip to $47,500 in December?",
    "slug": "will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
    "url": "https://polymarket.com/market/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
-   "prob": 10.95,
+   "prob": 3.0,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    10.95,
-    89.05
+    3.0,
+    97.0
    ],
-   "vol24h": 244045,
-   "volTotal": 621968,
-   "liquidity": 60718,
+   "vol24h": 247694,
+   "volTotal": 693460,
+   "liquidity": 86962,
    "endDate": "2027-01-01T05:00:00Z",
    "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
    "event": "What price will Bitcoin hit in December?",
    "ended": false,
-   "prevProb": 2.75,
-   "delta": 8.2
+   "prevProb": 10.95,
+   "delta": -7.95
   },
   {
-   "question": "Will Al Kholood Saudi Club win on 2026-12-31?",
-   "slug": "spl-kho-haz-2026-12-31-kho",
-   "url": "https://polymarket.com/market/spl-kho-haz-2026-12-31-kho",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 242097,
-   "volTotal": 242308,
-   "liquidity": 178072,
-   "endDate": "2026-12-31T15:10:00Z",
-   "endKst": "2027-01-01 00:10",
-   "category": "스포츠",
-   "event": "Al Kholood Saudi Club vs. Al Hazem SC",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
-   "slug": "us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
-   "url": "https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
-   "prob": 97.2,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    97.2,
-    2.8
-   ],
-   "vol24h": 224311,
-   "volTotal": 413675,
-   "liquidity": 19582,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "US-Cuba effective ceasefire continues through...?",
-   "ended": false,
-   "prevProb": 85.0,
-   "delta": 12.2
-  },
-  {
-   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-   "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-   "prob": 8.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    8.5,
-    91.5
-   ],
-   "vol24h": 208458,
-   "volTotal": 7206821,
-   "liquidity": 893625,
-   "endDate": "2027-01-28T04:59:00Z",
-   "endKst": "2027-01-28 13:59",
-   "category": "경제",
-   "event": "Fed Decision in January?",
-   "ended": false,
-   "prevProb": 11.5,
-   "delta": -3.0
-  },
-  {
-   "question": "Spurs vs. Hornets",
-   "slug": "nba-sas-cha-2026-12-31",
-   "url": "https://polymarket.com/market/nba-sas-cha-2026-12-31",
-   "prob": 77.5,
-   "probLabel": "Spurs",
-   "outcomes": [
-    "Spurs",
-    "Hornets"
-   ],
-   "prices": [
-    77.5,
-    22.5
-   ],
-   "vol24h": 201495,
-   "volTotal": 215575,
-   "liquidity": 442298,
-   "endDate": "2026-12-31T18:00:00Z",
-   "endKst": "2027-01-01 03:00",
-   "category": "스포츠",
-   "event": "Spurs vs. Hornets",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will China invade Taiwan by end of 2026?",
-   "slug": "will-china-invade-taiwan-before-2027",
-   "url": "https://polymarket.com/market/will-china-invade-taiwan-before-2027",
-   "prob": 0.15,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.15,
-    99.85
-   ],
-   "vol24h": 190039,
-   "volTotal": 51300451,
-   "liquidity": 348544,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Will China invade Taiwan by end of 2026?",
-   "ended": false,
-   "prevProb": 0.15,
-   "delta": 0.0
-  },
-  {
-   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
-   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-   "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-   "prob": 0.25,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.25,
-    99.75
-   ],
-   "vol24h": 181393,
-   "volTotal": 6117422,
-   "liquidity": 818072,
-   "endDate": "2027-01-28T04:59:00Z",
-   "endKst": "2027-01-28 13:59",
-   "category": "경제",
-   "event": "Fed Decision in January?",
-   "ended": false,
-   "prevProb": 0.25,
-   "delta": 0.0
-  },
-  {
-   "question": "Will OpenAI have the best AI model at the end of December 2026?",
-   "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
-   "url": "https://polymarket.com/market/will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
-   "prob": 99.95,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 180107,
-   "volTotal": 2023704,
-   "liquidity": 135515,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "테크",
-   "event": "Which company has best AI model end of 2026?",
-   "ended": false,
-   "prevProb": 98.95,
-   "delta": 1.0
-  },
-  {
-   "question": "Will Variational launch a token by December 31, 2026?",
-   "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
-   "url": "https://polymarket.com/market/will-variational-launch-a-token-by-december-31-2026-577-621",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 180048,
-   "volTotal": 3574380,
-   "liquidity": 72208,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "암호화폐",
-   "event": "Will Variational launch a token by ___ ?",
-   "ended": false,
-   "prevProb": 0.15,
-   "delta": -0.1
-  },
-  {
-   "question": "US x Iran effective ceasefire continues through January 15, 2027?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
-   "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-january-15-2027-20261130",
+   "question": "Will China invade Taiwan by December 31, 2027?",
+   "slug": "will-china-invade-taiwan-by-december-31-2027",
+   "url": "https://polymarket.com/market/will-china-invade-taiwan-by-december-31-2027",
    "prob": 10.5,
    "probLabel": "Yes",
    "outcomes": [
@@ -818,16 +618,91 @@
     10.5,
     89.5
    ],
-   "vol24h": 175569,
-   "volTotal": 353744,
-   "liquidity": 20209,
-   "endDate": "2027-01-16T04:59:00Z",
-   "endKst": "2027-01-16 13:59",
+   "vol24h": 241593,
+   "volTotal": 5494994,
+   "liquidity": 251443,
+   "endDate": "2028-01-01T04:59:00Z",
+   "endKst": "2028-01-01 13:59",
    "category": "정치",
-   "event": "US-Iran effective ceasefire continues through...?",
+   "event": "Will China invade Taiwan by December 31, 2027?",
    "ended": false,
-   "prevProb": 9.0,
-   "delta": 1.5
+   "prevProb": 10.5,
+   "delta": 0.0
+  },
+  {
+   "question": "Israel x Iran ceasefire continues through January 1, 2027?",
+   "slug": "israel-x-iran-ceasefire-continues-through-january-1-2027",
+   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-1-2027",
+   "prob": 87.0,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    87.0,
+    13.0
+   ],
+   "vol24h": 221725,
+   "volTotal": 260042,
+   "liquidity": 25210,
+   "endDate": "2027-01-02T04:59:00Z",
+   "endKst": "2027-01-02 13:59",
+   "category": "정치",
+   "event": "Israel x Iran ceasefire continues through...?",
+   "ended": false,
+   "prevProb": 84.0,
+   "delta": 3.0
+  },
+  {
+   "question": "Colorado Avalanche vs. Utah",
+   "slug": "nhl-col-utah-2026-12-31",
+   "url": "https://polymarket.com/market/nhl-col-utah-2026-12-31",
+   "prob": 55.5,
+   "probLabel": "Colorado Avalanche",
+   "outcomes": [
+    "Colorado Avalanche",
+    "Utah"
+   ],
+   "prices": [
+    55.5,
+    44.5
+   ],
+   "vol24h": 200087,
+   "volTotal": 202855,
+   "liquidity": 65692,
+   "endDate": "2026-12-31T23:00:00Z",
+   "endKst": "2027-01-01 08:00",
+   "category": "스포츠",
+   "event": "Colorado Avalanche vs. Utah",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
+   "url": "https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
+   "prob": 96.7,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    96.7,
+    3.3
+   ],
+   "vol24h": 196443,
+   "volTotal": 435437,
+   "liquidity": 4752,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "US-Cuba effective ceasefire continues through...?",
+   "ended": false,
+   "prevProb": 97.2,
+   "delta": -0.5
   },
   {
    "question": "Cuban regime falls by December 31, 2026?",
@@ -843,136 +718,261 @@
     0.25,
     99.75
    ],
-   "vol24h": 166488,
-   "volTotal": 4177202,
-   "liquidity": 68529,
+   "vol24h": 175388,
+   "volTotal": 4232360,
+   "liquidity": 58763,
    "endDate": "2027-01-01T04:59:00Z",
    "endKst": "2027-01-01 13:59",
    "category": "정치",
    "event": "Cuban regime falls by...?",
    "ended": false,
-   "prevProb": 0.5,
-   "delta": -0.25
+   "prevProb": 0.25,
+   "delta": 0.0
   },
   {
-   "question": "Israel x Iran ceasefire continues through January 2, 2027?",
-   "slug": "israel-x-iran-ceasefire-continues-through-january-2-2027",
-   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-2-2027",
-   "prob": 72.5,
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "prob": 8.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    72.5,
-    27.5
+    8.5,
+    91.5
    ],
-   "vol24h": 146821,
-   "volTotal": 149789,
-   "liquidity": 20382,
-   "endDate": "2027-01-03T04:59:00Z",
-   "endKst": "2027-01-03 13:59",
-   "category": "정치",
-   "event": "Israel x Iran ceasefire continues through...?",
+   "vol24h": 167619,
+   "volTotal": 7221039,
+   "liquidity": 893165,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 8.5,
+   "delta": 0.0
   },
   {
-   "question": "Will Al Hazem SC win on 2026-12-31?",
-   "slug": "spl-kho-haz-2026-12-31-haz",
-   "url": "https://polymarket.com/market/spl-kho-haz-2026-12-31-haz",
-   "prob": 99.95,
-   "probLabel": "Yes",
+   "question": "USC vs. Ole Miss: O/U 71.5",
+   "slug": "cfb-usc-miss-2026-12-31-total-71pt5",
+   "url": "https://polymarket.com/market/cfb-usc-miss-2026-12-31-total-71pt5",
+   "prob": 48.0,
+   "probLabel": "Over",
    "outcomes": [
-    "Yes",
-    "No"
+    "Over",
+    "Under"
    ],
    "prices": [
-    99.95,
-    0.05
+    48.0,
+    52.0
    ],
-   "vol24h": 145502,
-   "volTotal": 145586,
-   "liquidity": 120032,
-   "endDate": "2026-12-31T15:10:00Z",
-   "endKst": "2027-01-01 00:10",
+   "vol24h": 166948,
+   "volTotal": 166948,
+   "liquidity": 33401,
+   "endDate": "2026-12-31T20:45:00Z",
+   "endKst": "2027-01-01 05:45",
    "category": "스포츠",
-   "event": "Al Kholood Saudi Club vs. Al Hazem SC",
+   "event": "USC vs. Ole Miss",
    "ended": true,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "US x Iran effective ceasefire continues through January 31, 2027?",
-   "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-   "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
-   "prob": 6.45,
+   "question": "Will François Hollande win the 2027 French presidential election?",
+   "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
+   "url": "https://polymarket.com/market/will-franois-hollande-win-the-2027-french-presidential-election",
+   "prob": 6.1,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    6.45,
-    93.55
+    6.1,
+    93.9
    ],
-   "vol24h": 142869,
-   "volTotal": 469082,
-   "liquidity": 56522,
-   "endDate": "2027-02-01T04:59:00Z",
-   "endKst": "2027-02-01 13:59",
+   "vol24h": 164693,
+   "volTotal": 6376043,
+   "liquidity": 436455,
+   "endDate": "2027-04-19T03:59:00Z",
+   "endKst": "2027-04-19 12:59",
    "category": "정치",
-   "event": "US-Iran effective ceasefire continues through...?",
+   "event": "French Presidential Election Winner",
    "ended": false,
-   "prevProb": 4.6,
-   "delta": 1.85
+   "prevProb": 6.3,
+   "delta": -0.2
+  },
+  {
+   "question": "Lakers vs. Pelicans",
+   "slug": "nba-lal-nop-2026-12-31",
+   "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31",
+   "prob": 82.5,
+   "probLabel": "Lakers",
+   "outcomes": [
+    "Lakers",
+    "Pelicans"
+   ],
+   "prices": [
+    82.5,
+    17.5
+   ],
+   "vol24h": 160512,
+   "volTotal": 161884,
+   "liquidity": 185759,
+   "endDate": "2027-01-01T01:00:00Z",
+   "endKst": "2027-01-01 10:00",
+   "category": "스포츠",
+   "event": "Lakers vs. Pelicans",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+   "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+   "prob": 0.25,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.25,
+    99.75
+   ],
+   "vol24h": 151062,
+   "volTotal": 6127695,
+   "liquidity": 811520,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
+   "prevProb": 0.25,
+   "delta": 0.0
+  },
+  {
+   "question": "Spread: UCLA (-10.5)",
+   "slug": "cfb-smu-ucla-2026-12-31-spread-home-10pt5",
+   "url": "https://polymarket.com/market/cfb-smu-ucla-2026-12-31-spread-home-10pt5",
+   "prob": 99.95,
+   "probLabel": "UCLA",
+   "outcomes": [
+    "UCLA",
+    "SMU"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 148980,
+   "volTotal": 148980,
+   "liquidity": 75903,
+   "endDate": "2026-12-31T19:00:00Z",
+   "endKst": "2027-01-01 04:00",
+   "category": "스포츠",
+   "event": "SMU vs. UCLA",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "USC vs. Ole Miss: O/U 69.5",
+   "slug": "cfb-usc-miss-2026-12-31-total-69pt5",
+   "url": "https://polymarket.com/market/cfb-usc-miss-2026-12-31-total-69pt5",
+   "prob": 52.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    52.5,
+    47.5
+   ],
+   "vol24h": 141463,
+   "volTotal": 142162,
+   "liquidity": 74145,
+   "endDate": "2026-12-31T20:45:00Z",
+   "endKst": "2027-01-01 05:45",
+   "category": "스포츠",
+   "event": "USC vs. Ole Miss",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Chris Murphy win the 2028 Democratic presidential nomination?",
+   "slug": "will-chris-murphy-win-the-2028-democratic-presidential-nomination",
+   "url": "https://polymarket.com/market/will-chris-murphy-win-the-2028-democratic-presidential-nomination",
+   "prob": 0.15,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.15,
+    99.85
+   ],
+   "vol24h": 139431,
+   "volTotal": 18308354,
+   "liquidity": 1288436,
+   "endDate": "2028-11-08T04:59:00Z",
+   "endKst": "2028-11-08 13:59",
+   "category": "정치",
+   "event": "Democratic Presidential Nominee 2028",
+   "ended": false,
+   "prevProb": 0.15,
+   "delta": 0.0
   },
   {
    "question": "Will Bitcoin reach $57,500 in December?",
    "slug": "will-bitcoin-reach-57pt5k-in-december-2026",
    "url": "https://polymarket.com/market/will-bitcoin-reach-57pt5k-in-december-2026",
-   "prob": 0.45,
+   "prob": 0.2,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.45,
-    99.55
+    0.2,
+    99.8
    ],
-   "vol24h": 139770,
-   "volTotal": 880375,
-   "liquidity": 51187,
+   "vol24h": 135546,
+   "volTotal": 893889,
+   "liquidity": 50430,
    "endDate": "2027-01-01T05:00:00Z",
    "endKst": "2027-01-01 14:00",
    "category": "암호화폐",
    "event": "What price will Bitcoin hit in December?",
    "ended": false,
-   "prevProb": 0.55,
-   "delta": -0.1
+   "prevProb": 0.45,
+   "delta": -0.25
   },
   {
-   "question": "Israel x Iran ceasefire continues through January 1, 2027?",
-   "slug": "israel-x-iran-ceasefire-continues-through-january-1-2027",
-   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-1-2027",
-   "prob": 84.0,
+   "question": "Israel x Iran ceasefire continues through January 3, 2027?",
+   "slug": "israel-x-iran-ceasefire-continues-through-january-3-2027",
+   "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-3-2027",
+   "prob": 74.0,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    84.0,
-    16.0
+    74.0,
+    26.0
    ],
-   "vol24h": 133294,
-   "volTotal": 133623,
-   "liquidity": 11245,
-   "endDate": "2027-01-02T04:59:00Z",
-   "endKst": "2027-01-02 13:59",
+   "vol24h": 132230,
+   "volTotal": 184766,
+   "liquidity": 22359,
+   "endDate": "2027-01-04T04:59:00Z",
+   "endKst": "2027-01-04 13:59",
    "category": "정치",
    "event": "Israel x Iran ceasefire continues through...?",
    "ended": false,
@@ -993,163 +993,63 @@
     0.25,
     99.75
    ],
-   "vol24h": 129396,
-   "volTotal": 8078349,
-   "liquidity": 408136,
+   "vol24h": 124134,
+   "volTotal": 8078383,
+   "liquidity": 407430,
    "endDate": "2027-04-19T03:59:00Z",
    "endKst": "2027-04-19 12:59",
    "category": "정치",
    "event": "French Presidential Election Winner",
    "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
-   "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
-   "url": "https://polymarket.com/market/miguel-daz-canel-out-as-leader-of-cuba-by-december-31-113-682",
-   "prob": 0.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.5,
-    99.5
-   ],
-   "vol24h": 129164,
-   "volTotal": 2276166,
-   "liquidity": 79564,
-   "endDate": "2027-01-01T04:59:00Z",
-   "endKst": "2027-01-01 13:59",
-   "category": "정치",
-   "event": "Miguel Díaz-Canel out as leader of Cuba by...?",
-   "ended": false,
-   "prevProb": 1.9,
-   "delta": -1.4
-  },
-  {
-   "question": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 3.5",
-   "slug": "spl-kho-haz-2026-12-31-total-3pt5",
-   "url": "https://polymarket.com/market/spl-kho-haz-2026-12-31-total-3pt5",
-   "prob": 99.95,
-   "probLabel": "Over",
-   "outcomes": [
-    "Over",
-    "Under"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 125570,
-   "volTotal": 125570,
-   "liquidity": 167056,
-   "endDate": "2026-12-31T15:10:00Z",
-   "endKst": "2027-01-01 00:10",
-   "category": "스포츠",
-   "event": "Al Kholood Saudi Club vs. Al Hazem SC - More Markets",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "US x Cuba effective ceasefire continues through January 15, 2027?",
-   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
-   "url": "https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
-   "prob": 65.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    65.5,
-    34.5
-   ],
-   "vol24h": 122214,
-   "volTotal": 366922,
-   "liquidity": 141158,
-   "endDate": "2027-01-16T04:59:00Z",
-   "endKst": "2027-01-16 13:59",
-   "category": "정치",
-   "event": "US-Cuba effective ceasefire continues through...?",
-   "ended": false,
-   "prevProb": 52.5,
-   "delta": 13.0
-  },
-  {
-   "question": "Will François Hollande win the 2027 French presidential election?",
-   "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
-   "url": "https://polymarket.com/market/will-franois-hollande-win-the-2027-french-presidential-election",
-   "prob": 6.3,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    6.3,
-    93.7
-   ],
-   "vol24h": 119123,
-   "volTotal": 6316379,
-   "liquidity": 473853,
-   "endDate": "2027-04-19T03:59:00Z",
-   "endKst": "2027-04-19 12:59",
-   "category": "정치",
-   "event": "French Presidential Election Winner",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
-   "slug": "will-los-angeles-lakers-win-the-2027-nba-finals",
-   "url": "https://polymarket.com/market/will-los-angeles-lakers-win-the-2027-nba-finals",
-   "prob": 5.25,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    5.25,
-    94.75
-   ],
-   "vol24h": 109889,
-   "volTotal": 2037851,
-   "liquidity": 256352,
-   "endDate": "2027-07-01T03:59:00Z",
-   "endKst": "2027-07-01 12:59",
-   "category": "스포츠",
-   "event": "NBA: 2027 Champion",
-   "ended": false,
-   "prevProb": 5.25,
+   "prevProb": 0.25,
    "delta": 0.0
   },
   {
-   "question": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 5.5",
-   "slug": "spl-kho-haz-2026-12-31-total-5pt5",
-   "url": "https://polymarket.com/market/spl-kho-haz-2026-12-31-total-5pt5",
-   "prob": 0.05,
-   "probLabel": "Over",
+   "question": "Iran leadership change by December 31, 2026?",
+   "slug": "iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827",
+   "url": "https://polymarket.com/market/iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827",
+   "prob": 0.35,
+   "probLabel": "Yes",
    "outcomes": [
-    "Over",
-    "Under"
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.35,
+    99.65
+   ],
+   "vol24h": 115520,
+   "volTotal": 7643644,
+   "liquidity": 125380,
+   "endDate": "2027-01-01T04:59:00Z",
+   "endKst": "2027-01-01 13:59",
+   "category": "정치",
+   "event": "Iran leadership change by...?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Spread: Florida (-6.5)",
+   "slug": "cfb-fl-nebr-2026-12-31-spread-away-6pt5",
+   "url": "https://polymarket.com/market/cfb-fl-nebr-2026-12-31-spread-away-6pt5",
+   "prob": 0.05,
+   "probLabel": "Florida",
+   "outcomes": [
+    "Florida",
+    "Nebraska"
    ],
    "prices": [
     0.05,
     99.95
    ],
-   "vol24h": 108454,
-   "volTotal": 108454,
-   "liquidity": 93194,
-   "endDate": "2026-12-31T15:10:00Z",
-   "endKst": "2027-01-01 00:10",
+   "vol24h": 113493,
+   "volTotal": 113493,
+   "liquidity": 122727,
+   "endDate": "2026-12-31T17:00:00Z",
+   "endKst": "2027-01-01 02:00",
    "category": "스포츠",
-   "event": "Al Kholood Saudi Club vs. Al Hazem SC - More Markets",
+   "event": "Florida vs. Nebraska",
    "ended": true,
    "prevProb": null,
    "delta": null
@@ -1158,26 +1058,26 @@
    "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
    "slug": "will-satoshi-move-any-bitcoin-by-june-30-2027",
    "url": "https://polymarket.com/market/will-satoshi-move-any-bitcoin-by-june-30-2027",
-   "prob": 18.5,
+   "prob": 18.0,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    18.5,
-    81.5
+    18.0,
+    82.0
    ],
-   "vol24h": 107103,
-   "volTotal": 1707889,
-   "liquidity": 150395,
+   "vol24h": 108669,
+   "volTotal": 1709762,
+   "liquidity": 139096,
    "endDate": "2027-07-01T03:59:00Z",
    "endKst": "2027-07-01 12:59",
    "category": "암호화폐",
    "event": "Will Satoshi move any Bitcoin by...?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 18.5,
+   "delta": -0.5
   },
   {
    "question": "Will Chris Van Hollen win the 2028 US Presidential Election?",
@@ -1195,44 +1095,19 @@
    ],
    "vol24h": 106639,
    "volTotal": 1369221,
-   "liquidity": 307339,
+   "liquidity": 310980,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
    "event": "Presidential Election Winner 2028",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 0.6,
+   "delta": 0.0
   },
   {
-   "question": "Al Kholood Saudi Club vs. Al Hazem SC: O/U 2.5",
-   "slug": "spl-kho-haz-2026-12-31-total-2pt5",
-   "url": "https://polymarket.com/market/spl-kho-haz-2026-12-31-total-2pt5",
-   "prob": 99.95,
-   "probLabel": "Over",
-   "outcomes": [
-    "Over",
-    "Under"
-   ],
-   "prices": [
-    99.95,
-    0.05
-   ],
-   "vol24h": 105622,
-   "volTotal": 106211,
-   "liquidity": 129001,
-   "endDate": "2026-12-31T15:10:00Z",
-   "endKst": "2027-01-01 00:10",
-   "category": "스포츠",
-   "event": "Al Kholood Saudi Club vs. Al Hazem SC - More Markets",
-   "ended": true,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will the price of Bitcoin be above $54,000 on December 31?",
-   "slug": "bitcoin-above-54k-on-december-31-2026",
-   "url": "https://polymarket.com/market/bitcoin-above-54k-on-december-31-2026",
+   "question": "Will Elon Musk post 240-259 tweets from December 25 to January 1, 2027?",
+   "slug": "elon-musk-of-tweets-december-25-january-1-2027-240-259",
+   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-25-january-1-2027-240-259",
    "prob": 0.05,
    "probLabel": "Yes",
    "outcomes": [
@@ -1243,14 +1118,139 @@
     0.05,
     99.95
    ],
-   "vol24h": 104467,
-   "volTotal": 111316,
-   "liquidity": 62309,
-   "endDate": "2026-12-31T17:00:00Z",
-   "endKst": "2027-01-01 02:00",
-   "category": "암호화폐",
-   "event": "Bitcoin above ___ on December 31?",
+   "vol24h": 104207,
+   "volTotal": 173320,
+   "liquidity": 40311,
+   "endDate": "2027-01-01T17:00:00Z",
+   "endKst": "2027-01-02 02:00",
+   "category": "정치",
+   "event": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Zion Williamson: Rebounds O/U 1.5",
+   "slug": "nba-lal-nop-2026-12-31-rebounds-zion-williamson-1pt5",
+   "url": "https://polymarket.com/market/nba-lal-nop-2026-12-31-rebounds-zion-williamson-1pt5",
+   "prob": 77.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    77.5,
+    22.5
+   ],
+   "vol24h": 97820,
+   "volTotal": 97820,
+   "liquidity": 7497,
+   "endDate": "2027-01-01T01:00:00Z",
+   "endKst": "2027-01-01 10:00",
+   "category": "스포츠",
+   "event": "Lakers vs. Pelicans",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Nuggets vs. Timberwolves: O/U 233.5",
+   "slug": "nba-den-min-2026-12-31-total-233pt5",
+   "url": "https://polymarket.com/market/nba-den-min-2026-12-31-total-233pt5",
+   "prob": 99.95,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 97653,
+   "volTotal": 97653,
+   "liquidity": 100276,
+   "endDate": "2026-12-31T21:00:00Z",
+   "endKst": "2027-01-01 06:00",
+   "category": "스포츠",
+   "event": "Nuggets vs. Timberwolves",
    "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Nuggets vs. Timberwolves: O/U 230.5",
+   "slug": "nba-den-min-2026-12-31-total-230pt5",
+   "url": "https://polymarket.com/market/nba-den-min-2026-12-31-total-230pt5",
+   "prob": 99.95,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 96576,
+   "volTotal": 96576,
+   "liquidity": 76696,
+   "endDate": "2026-12-31T21:00:00Z",
+   "endKst": "2027-01-01 06:00",
+   "category": "스포츠",
+   "event": "Nuggets vs. Timberwolves",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Elon Musk post 260-279 tweets from December 25 to January 1, 2027?",
+   "slug": "elon-musk-of-tweets-december-25-january-1-2027-260-279",
+   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-25-january-1-2027-260-279",
+   "prob": 0.05,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.05,
+    99.95
+   ],
+   "vol24h": 96535,
+   "volTotal": 142079,
+   "liquidity": 41435,
+   "endDate": "2027-01-01T17:00:00Z",
+   "endKst": "2027-01-02 02:00",
+   "category": "정치",
+   "event": "Elon Musk # tweets December 25 - January 1, 2027?",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "US x Cuba effective ceasefire continues through February 28, 2027?",
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-february-28-2027",
+   "url": "https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-february-28-2027",
+   "prob": 52.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    52.5,
+    47.5
+   ],
+   "vol24h": 95899,
+   "volTotal": 138298,
+   "liquidity": 40423,
+   "endDate": "2027-03-01T04:59:00Z",
+   "endKst": "2027-03-01 13:59",
+   "category": "정치",
+   "event": "US-Cuba effective ceasefire continues through...?",
+   "ended": false,
    "prevProb": null,
    "delta": null
   }
