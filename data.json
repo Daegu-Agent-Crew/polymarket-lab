@@ -1,58 +1,133 @@
 {
- "fetchedAt": "2027-01-02T06:38:33Z",
+ "fetchedAt": "2027-01-02T16:22:38Z",
  "source": "gamma-api.polymarket.com",
  "count": 50,
- "previousFetchedAt": "2027-01-01T23:48:36Z",
+ "previousFetchedAt": "2027-01-02T06:38:33Z",
  "markets": [
   {
    "question": "Israel x Iran ceasefire continues through January 1, 2027?",
    "slug": "israel-x-iran-ceasefire-continues-through-january-1-2027",
    "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-1-2027",
-   "prob": 97.75,
+   "prob": 99.05,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    97.75,
-    2.25
+    99.05,
+    0.95
    ],
-   "vol24h": 5836123,
-   "volTotal": 6252574,
-   "liquidity": 127321,
+   "vol24h": 5539502,
+   "volTotal": 6484091,
+   "liquidity": 98939,
    "endDate": "2027-01-02T04:59:00Z",
    "endKst": "2027-01-02 13:59",
    "category": "정치",
    "event": "Israel x Iran ceasefire continues through...?",
    "ended": true,
-   "prevProb": 97.25,
-   "delta": 0.5
+   "prevProb": 97.75,
+   "delta": 1.3
   },
   {
    "question": "Iran leadership change by January 31, 2027?",
    "slug": "iran-leadership-change-by-january-31-2027",
    "url": "https://polymarket.com/market/iran-leadership-change-by-january-31-2027",
-   "prob": 68.7,
+   "prob": 76.35,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    68.7,
-    31.3
+    76.35,
+    23.65
    ],
-   "vol24h": 1709558,
-   "volTotal": 1820109,
-   "liquidity": 114456,
+   "vol24h": 3247363,
+   "volTotal": 3468282,
+   "liquidity": 118147,
    "endDate": "2027-02-01T04:59:00Z",
    "endKst": "2027-02-01 13:59",
    "category": "정치",
    "event": "Iran leadership change by...?",
    "ended": false,
-   "prevProb": 59.15,
-   "delta": 9.55
+   "prevProb": 68.7,
+   "delta": 7.65
+  },
+  {
+   "question": "Will Brentford FC win on 2027-01-02?",
+   "slug": "epl-bre-cry-2027-01-02-bre",
+   "url": "https://polymarket.com/market/epl-bre-cry-2027-01-02-bre",
+   "prob": 45.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    45.5,
+    54.5
+   ],
+   "vol24h": 898060,
+   "volTotal": 899651,
+   "liquidity": 228067,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Brentford FC vs. Crystal Palace FC",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will the Iranian regime fall by March 31, 2027?",
+   "slug": "will-the-iranian-regime-fall-by-march-31-2027",
+   "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-march-31-2027",
+   "prob": 7.25,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    7.25,
+    92.75
+   ],
+   "vol24h": 870950,
+   "volTotal": 1289494,
+   "liquidity": 427259,
+   "endDate": "2027-04-01T03:59:00Z",
+   "endKst": "2027-04-01 12:59",
+   "category": "정치",
+   "event": "Will the Iranian regime fall by March 31, 2027?",
+   "ended": false,
+   "prevProb": 6.05,
+   "delta": 1.2
+  },
+  {
+   "question": "Will Arsenal FC win on 2027-01-02?",
+   "slug": "epl-ars-ips-2027-01-02-ars",
+   "url": "https://polymarket.com/market/epl-ars-ips-2027-01-02-ars",
+   "prob": 91.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    91.5,
+    8.5
+   ],
+   "vol24h": 848967,
+   "volTotal": 858064,
+   "liquidity": 512220,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Arsenal FC vs. Ipswich Town FC",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
   },
   {
    "question": "Will China invade Taiwan by December 31, 2027?",
@@ -68,9 +143,9 @@
     8.5,
     91.5
    ],
-   "vol24h": 1056435,
-   "volTotal": 6592517,
-   "liquidity": 978739,
+   "vol24h": 726305,
+   "volTotal": 6671082,
+   "liquidity": 967695,
    "endDate": "2028-01-01T04:59:00Z",
    "endKst": "2028-01-01 13:59",
    "category": "정치",
@@ -78,81 +153,6 @@
    "ended": false,
    "prevProb": 8.5,
    "delta": 0.0
-  },
-  {
-   "question": "Cuban regime falls by January 31, 2027?",
-   "slug": "cuban-regime-falls-by-january-31-2027",
-   "url": "https://polymarket.com/market/cuban-regime-falls-by-january-31-2027",
-   "prob": 3.6,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    3.6,
-    96.4
-   ],
-   "vol24h": 621629,
-   "volTotal": 1052645,
-   "liquidity": 168001,
-   "endDate": "2027-02-01T04:59:00Z",
-   "endKst": "2027-02-01 13:59",
-   "category": "정치",
-   "event": "Cuban regime falls by...?",
-   "ended": false,
-   "prevProb": 2.3,
-   "delta": 1.3
-  },
-  {
-   "question": "Will the Iranian regime fall by March 31, 2027?",
-   "slug": "will-the-iranian-regime-fall-by-march-31-2027",
-   "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-march-31-2027",
-   "prob": 6.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    6.05,
-    93.95
-   ],
-   "vol24h": 578213,
-   "volTotal": 932635,
-   "liquidity": 278339,
-   "endDate": "2027-04-01T03:59:00Z",
-   "endKst": "2027-04-01 12:59",
-   "category": "정치",
-   "event": "Will the Iranian regime fall by March 31, 2027?",
-   "ended": false,
-   "prevProb": 8.0,
-   "delta": -1.95
-  },
-  {
-   "question": "Brisbane International, Qualification: Maria Timofeeva vs Jil Teichmann",
-   "slug": "wta-timofee-teichma-2027-01-01",
-   "url": "https://polymarket.com/market/wta-timofee-teichma-2027-01-01",
-   "prob": 54.5,
-   "probLabel": "Maria Timofeeva",
-   "outcomes": [
-    "Maria Timofeeva",
-    "Jil Teichmann"
-   ],
-   "prices": [
-    54.5,
-    45.5
-   ],
-   "vol24h": 554999,
-   "volTotal": 554999,
-   "liquidity": 370695,
-   "endDate": "2027-01-09T03:00:00Z",
-   "endKst": "2027-01-09 12:00",
-   "category": "스포츠",
-   "event": "Brisbane International, Qualification: Maria Timofeeva vs Jil Teichmann",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
   },
   {
    "question": "Iran leadership change by December 31, 2027?",
@@ -168,466 +168,166 @@
     83.0,
     17.0
    ],
-   "vol24h": 501287,
-   "volTotal": 702137,
-   "liquidity": 84766,
+   "vol24h": 671340,
+   "volTotal": 872470,
+   "liquidity": 122826,
    "endDate": "2028-01-01T04:59:00Z",
    "endKst": "2028-01-01 13:59",
    "category": "정치",
    "event": "Iran leadership change by...?",
    "ended": false,
-   "prevProb": 69.5,
-   "delta": 13.5
+   "prevProb": 83.0,
+   "delta": 0.0
+  },
+  {
+   "question": "Liverpool FC vs. Coventry City FC: O/U 2.5",
+   "slug": "epl-liv-cov-2027-01-02-total-2pt5",
+   "url": "https://polymarket.com/market/epl-liv-cov-2027-01-02-total-2pt5",
+   "prob": 48.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    48.5,
+    51.5
+   ],
+   "vol24h": 656229,
+   "volTotal": 656233,
+   "liquidity": 112881,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Liverpool FC vs. Coventry City FC - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Liverpool FC win on 2027-01-02?",
+   "slug": "epl-liv-cov-2027-01-02-liv",
+   "url": "https://polymarket.com/market/epl-liv-cov-2027-01-02-liv",
+   "prob": 30.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    30.5,
+    69.5
+   ],
+   "vol24h": 622157,
+   "volTotal": 627464,
+   "liquidity": 301170,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Liverpool FC vs. Coventry City FC",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Ipswich Town FC win on 2027-01-02?",
+   "slug": "epl-ars-ips-2027-01-02-ips",
+   "url": "https://polymarket.com/market/epl-ars-ips-2027-01-02-ips",
+   "prob": 0.75,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.75,
+    99.25
+   ],
+   "vol24h": 586347,
+   "volTotal": 616997,
+   "liquidity": 341396,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Arsenal FC vs. Ipswich Town FC",
+   "ended": true,
+   "prevProb": 3.8,
+   "delta": -3.05
   },
   {
    "question": "Iran leadership change by June 30, 2027?",
    "slug": "iran-leadership-change-by-june-30-2027-674-937-179-655",
    "url": "https://polymarket.com/market/iran-leadership-change-by-june-30-2027-674-937-179-655",
-   "prob": 78.0,
+   "prob": 84.0,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    78.0,
-    22.0
+    84.0,
+    16.0
    ],
-   "vol24h": 387097,
-   "volTotal": 1379574,
-   "liquidity": 79770,
+   "vol24h": 534594,
+   "volTotal": 1532604,
+   "liquidity": 83548,
    "endDate": "2027-07-01T03:59:00Z",
    "endKst": "2027-07-01 12:59",
    "category": "정치",
    "event": "Iran leadership change by...?",
    "ended": false,
-   "prevProb": 64.5,
-   "delta": 13.5
+   "prevProb": 78.0,
+   "delta": 6.0
   },
   {
-   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
-   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
-   "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
-   "prob": 1.45,
+   "question": "Cuban regime falls by January 31, 2027?",
+   "slug": "cuban-regime-falls-by-january-31-2027",
+   "url": "https://polymarket.com/market/cuban-regime-falls-by-january-31-2027",
+   "prob": 2.85,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    1.45,
-    98.55
+    2.85,
+    97.15
    ],
-   "vol24h": 356246,
-   "volTotal": 5739803,
-   "liquidity": 242289,
-   "endDate": "2027-01-28T04:59:00Z",
-   "endKst": "2027-01-28 13:59",
-   "category": "경제",
-   "event": "Fed Decision in January?",
-   "ended": false,
-   "prevProb": 1.0,
-   "delta": 0.45
-  },
-  {
-   "question": "Will CMI declare a Millennium Prize Problem solved by December 31, 2027?",
-   "slug": "will-cmi-declare-a-millennium-prize-problem-solved-by-december-31-2027-20260723160122981",
-   "url": "https://polymarket.com/market/will-cmi-declare-a-millennium-prize-problem-solved-by-december-31-2027-20260723160122981",
-   "prob": 8.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    8.5,
-    91.5
-   ],
-   "vol24h": 345359,
-   "volTotal": 597887,
-   "liquidity": 220166,
-   "endDate": "2028-01-01T04:59:00Z",
-   "endKst": "2028-01-01 13:59",
-   "category": "테크",
-   "event": "Will CMI declare a Millennium Prize Problem solved by ___?",
-   "ended": false,
-   "prevProb": 9.5,
-   "delta": -1.0
-  },
-  {
-   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-   "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-   "prob": 8.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    8.5,
-    91.5
-   ],
-   "vol24h": 319102,
-   "volTotal": 7571854,
-   "liquidity": 1645901,
-   "endDate": "2027-01-28T04:59:00Z",
-   "endKst": "2027-01-28 13:59",
-   "category": "경제",
-   "event": "Fed Decision in January?",
-   "ended": false,
-   "prevProb": 7.5,
-   "delta": 1.0
-  },
-  {
-   "question": "Brisbane International, Qualification: Aidan Mayo vs Benjamin Bonzi",
-   "slug": "atp-mayo-bonzi-2027-01-01",
-   "url": "https://polymarket.com/market/atp-mayo-bonzi-2027-01-01",
-   "prob": 0.55,
-   "probLabel": "Aidan Mayo",
-   "outcomes": [
-    "Aidan Mayo",
-    "Benjamin Bonzi"
-   ],
-   "prices": [
-    0.55,
-    99.45
-   ],
-   "vol24h": 318074,
-   "volTotal": 318074,
-   "liquidity": 163765,
-   "endDate": "2027-01-09T03:00:00Z",
-   "endKst": "2027-01-09 12:00",
-   "category": "스포츠",
-   "event": "Brisbane International, Qualification: Aidan Mayo vs Benjamin Bonzi",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will JD Vance win the 2028 US Presidential Election?",
-   "slug": "will-jd-vance-win-the-2028-us-presidential-election",
-   "url": "https://polymarket.com/market/will-jd-vance-win-the-2028-us-presidential-election",
-   "prob": 10.35,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    10.35,
-    89.65
-   ],
-   "vol24h": 304023,
-   "volTotal": 20790727,
-   "liquidity": 862629,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
+   "vol24h": 508410,
+   "volTotal": 1233538,
+   "liquidity": 237018,
+   "endDate": "2027-02-01T04:59:00Z",
+   "endKst": "2027-02-01 13:59",
    "category": "정치",
-   "event": "Presidential Election Winner 2028",
+   "event": "Cuban regime falls by...?",
    "ended": false,
-   "prevProb": 10.75,
-   "delta": -0.4
+   "prevProb": 3.6,
+   "delta": -0.75
   },
   {
    "question": "Will the Iranian regime fall before 2028?",
    "slug": "will-the-iranian-regime-fall-by-the-end-of-2027",
    "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-the-end-of-2027",
-   "prob": 22.5,
+   "prob": 18.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    22.5,
-    77.5
+    18.5,
+    81.5
    ],
-   "vol24h": 297649,
-   "volTotal": 1048301,
-   "liquidity": 316675,
+   "vol24h": 502260,
+   "volTotal": 1270647,
+   "liquidity": 389560,
    "endDate": "2028-01-01T04:59:00Z",
    "endKst": "2028-01-01 13:59",
    "category": "정치",
    "event": "Will the Iranian regime fall before 2028?",
    "ended": false,
-   "prevProb": 23.0,
-   "delta": -0.5
-  },
-  {
-   "question": "US announces end of Iranian blockade by January 31, 2027?",
-   "slug": "us-announces-end-of-iranian-blockade-by-january-31-2027",
-   "url": "https://polymarket.com/market/us-announces-end-of-iranian-blockade-by-january-31-2027",
-   "prob": 14.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    14.5,
-    85.5
-   ],
-   "vol24h": 295592,
-   "volTotal": 1012915,
-   "liquidity": 77569,
-   "endDate": "2027-02-01T04:59:00Z",
-   "endKst": "2027-02-01 13:59",
-   "category": "정치",
-   "event": "US announces end of Iranian blockade by...?",
-   "ended": false,
-   "prevProb": 9.5,
-   "delta": 5.0
-  },
-  {
-   "question": "Will Abdul El-Sayed win the 2028 Democratic presidential nomination?",
-   "slug": "will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination",
-   "url": "https://polymarket.com/market/will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination",
-   "prob": 4.8,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    4.8,
-    95.2
-   ],
-   "vol24h": 283003,
-   "volTotal": 3859259,
-   "liquidity": 186199,
-   "endDate": "2028-11-07T00:00:00Z",
-   "endKst": "2028-11-07 09:00",
-   "category": "정치",
-   "event": "Democratic Presidential Nominee 2028",
-   "ended": false,
-   "prevProb": 5.05,
-   "delta": -0.25
-  },
-  {
-   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-   "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-   "prob": 90.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    90.5,
-    9.5
-   ],
-   "vol24h": 276632,
-   "volTotal": 9989592,
-   "liquidity": 2140920,
-   "endDate": "2027-01-28T04:59:00Z",
-   "endKst": "2027-01-28 13:59",
-   "category": "경제",
-   "event": "Fed Decision in January?",
-   "ended": false,
-   "prevProb": 91.5,
-   "delta": -1.0
-  },
-  {
-   "question": "Will the Iranian regime fall by June 30, 2027?",
-   "slug": "will-the-iranian-regime-fall-by-june-30-2027",
-   "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-june-30-2027",
-   "prob": 13.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    13.5,
-    86.5
-   ],
-   "vol24h": 248251,
-   "volTotal": 994978,
-   "liquidity": 184058,
-   "endDate": "2027-07-01T03:59:00Z",
-   "endKst": "2027-07-01 12:59",
-   "category": "정치",
-   "event": "Will the Iranian regime fall by June 30, 2027?",
-   "ended": false,
-   "prevProb": 14.5,
-   "delta": -1.0
-  },
-  {
-   "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
-   "slug": "will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
-   "url": "https://polymarket.com/market/will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
-   "prob": 1.55,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    1.55,
-    98.45
-   ],
-   "vol24h": 237519,
-   "volTotal": 4331930,
-   "liquidity": 278969,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Democratic Presidential Nominee 2028",
-   "ended": false,
-   "prevProb": 1.55,
-   "delta": 0.0
-  },
-  {
-   "question": "Will Iowa Hawkeyes win the 2027 CFP National Championship?",
-   "slug": "will-iowa-hawkeyes-win-the-2027-cfp-national-championship",
-   "url": "https://polymarket.com/market/will-iowa-hawkeyes-win-the-2027-cfp-national-championship",
-   "prob": 0.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 209882,
-   "volTotal": 251435,
-   "liquidity": 15081,
-   "endDate": "2027-01-26T00:00:00Z",
-   "endKst": "2027-01-26 09:00",
-   "category": "스포츠",
-   "event": "NCAA Football: 2027 National Champion",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Iran leadership change by March 31, 2027?",
-   "slug": "iran-leadership-change-by-march-31-2027",
-   "url": "https://polymarket.com/market/iran-leadership-change-by-march-31-2027",
-   "prob": 75.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    75.5,
-    24.5
-   ],
-   "vol24h": 203430,
-   "volTotal": 303088,
-   "liquidity": 54169,
-   "endDate": "2027-04-01T03:59:00Z",
-   "endKst": "2027-04-01 12:59",
-   "category": "정치",
-   "event": "Iran leadership change by...?",
-   "ended": false,
-   "prevProb": 64.0,
-   "delta": 11.5
-  },
-  {
-   "question": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
-   "slug": "will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
-   "url": "https://polymarket.com/market/will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
-   "prob": 68.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    68.5,
-    31.5
-   ],
-   "vol24h": 201565,
-   "volTotal": 247031,
-   "liquidity": 20963,
-   "endDate": "2027-03-01T04:59:00Z",
-   "endKst": "2027-03-01 13:59",
-   "category": "스포츠",
-   "event": "Pro Football: 2026-27 AP Offensive Player of the Year Winner",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
-   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-   "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-   "prob": 0.35,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    0.35,
-    99.65
-   ],
-   "vol24h": 199576,
-   "volTotal": 5574177,
-   "liquidity": 683972,
-   "endDate": "2027-01-28T04:59:00Z",
-   "endKst": "2027-01-28 13:59",
-   "category": "경제",
-   "event": "Fed Decision in January?",
-   "ended": false,
-   "prevProb": 0.35,
-   "delta": 0.0
-  },
-  {
-   "question": "Will Trump be impeached by January 31, 2027?",
-   "slug": "will-trump-be-impeached-by-january-31-2027",
-   "url": "https://polymarket.com/market/will-trump-be-impeached-by-january-31-2027",
-   "prob": 15.0,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    15.0,
-    85.0
-   ],
-   "vol24h": 182655,
-   "volTotal": 214256,
-   "liquidity": 97359,
-   "endDate": "2027-02-01T04:59:00Z",
-   "endKst": "2027-02-01 13:59",
-   "category": "정치",
-   "event": "Will Trump be impeached by...?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-   "slug": "will-jd-vance-win-the-2028-republican-presidential-nomination",
-   "url": "https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination",
-   "prob": 33.05,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    33.05,
-    66.95
-   ],
-   "vol24h": 175323,
-   "volTotal": 18779854,
-   "liquidity": 751233,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Republican Presidential Nominee 2028",
-   "ended": false,
-   "prevProb": 35.75,
-   "delta": -2.7
+   "prevProb": 22.5,
+   "delta": -4.0
   },
   {
    "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
@@ -643,9 +343,9 @@
     0.25,
     99.75
    ],
-   "vol24h": 174559,
-   "volTotal": 6308458,
-   "liquidity": 1024277,
+   "vol24h": 475307,
+   "volTotal": 6661498,
+   "liquidity": 1081236,
    "endDate": "2027-01-28T04:59:00Z",
    "endKst": "2027-01-28 13:59",
    "category": "경제",
@@ -655,309 +355,309 @@
    "delta": 0.0
   },
   {
-   "question": "Counter-Strike: Chinggis Warriors vs Avengers (BO3) - Asian Champions League Challenger Playoffs",
-   "slug": "cs2-cw-avg1-2027-01-02",
-   "url": "https://polymarket.com/market/cs2-cw-avg1-2027-01-02",
-   "prob": 31.5,
-   "probLabel": "Chinggis Warriors",
+   "question": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+   "slug": "wta-mikulsk-arango-2027-01-01",
+   "url": "https://polymarket.com/market/wta-mikulsk-arango-2027-01-01",
+   "prob": 19.8,
+   "probLabel": "Justina Mikulskyte",
    "outcomes": [
-    "Chinggis Warriors",
-    "Avengers"
+    "Justina Mikulskyte",
+    "Emiliana Arango"
    ],
    "prices": [
-    31.5,
-    68.5
+    19.8,
+    80.2
    ],
-   "vol24h": 172617,
-   "volTotal": 174619,
-   "liquidity": 69381,
-   "endDate": "2027-01-02T11:15:00Z",
-   "endKst": "2027-01-02 20:15",
+   "vol24h": 413034,
+   "volTotal": 413034,
+   "liquidity": 19242,
+   "endDate": "2027-01-09T02:30:00Z",
+   "endKst": "2027-01-09 11:30",
    "category": "스포츠",
-   "event": "Counter-Strike: Chinggis Warriors vs Avengers (BO3) - Asian Champions League Challenger Playoffs",
+   "event": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
    "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Marine Le Pen win the 2027 French presidential election?",
-   "slug": "will-marine-le-pen-win-the-2027-french-presidential-election",
-   "url": "https://polymarket.com/market/will-marine-le-pen-win-the-2027-french-presidential-election",
-   "prob": 47.95,
+   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+   "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+   "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+   "prob": 1.15,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    47.95,
-    52.05
+    1.15,
+    98.85
    ],
-   "vol24h": 165416,
-   "volTotal": 9018009,
-   "liquidity": 733053,
-   "endDate": "2027-04-19T03:59:00Z",
-   "endKst": "2027-04-19 12:59",
+   "vol24h": 359958,
+   "volTotal": 5794297,
+   "liquidity": 304040,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
+   "prevProb": 1.45,
+   "delta": -0.3
+  },
+  {
+   "question": "Iran leadership change by March 31, 2027?",
+   "slug": "iran-leadership-change-by-march-31-2027",
+   "url": "https://polymarket.com/market/iran-leadership-change-by-march-31-2027",
+   "prob": 81.0,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    81.0,
+    19.0
+   ],
+   "vol24h": 351103,
+   "volTotal": 454286,
+   "liquidity": 29370,
+   "endDate": "2027-04-01T03:59:00Z",
+   "endKst": "2027-04-01 12:59",
    "category": "정치",
-   "event": "French Presidential Election Winner",
+   "event": "Iran leadership change by...?",
    "ended": false,
-   "prevProb": 48.15,
-   "delta": -0.2
+   "prevProb": 75.5,
+   "delta": 5.5
   },
   {
-   "question": "Counter-Strike: Chinggis Warriors vs Avengers - Map 1 Winner",
-   "slug": "cs2-cw-avg1-2027-01-02-game1",
-   "url": "https://polymarket.com/market/cs2-cw-avg1-2027-01-02-game1",
-   "prob": 0.05,
-   "probLabel": "Chinggis Warriors",
-   "outcomes": [
-    "Chinggis Warriors",
-    "Avengers"
-   ],
-   "prices": [
-    0.05,
-    99.95
-   ],
-   "vol24h": 144839,
-   "volTotal": 144839,
-   "liquidity": 142236,
-   "endDate": "2027-01-02T11:15:00Z",
-   "endKst": "2027-01-02 20:15",
-   "category": "스포츠",
-   "event": "Counter-Strike: Chinggis Warriors vs Avengers (BO3) - Asian Champions League Challenger Playoffs",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Strait of Hormuz traffic returns to normal by January 31, 2027?",
-   "slug": "strait-of-hormuz-traffic-returns-to-normal-by-january-31-2027",
-   "url": "https://polymarket.com/market/strait-of-hormuz-traffic-returns-to-normal-by-january-31-2027",
-   "prob": 2.0,
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "url": "https://polymarket.com/market/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+   "prob": 6.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    2.0,
-    98.0
+    6.5,
+    93.5
    ],
-   "vol24h": 144220,
-   "volTotal": 247992,
-   "liquidity": 114102,
+   "vol24h": 318131,
+   "volTotal": 7667643,
+   "liquidity": 1687574,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
+   "prevProb": 8.5,
+   "delta": -2.0
+  },
+  {
+   "question": "US announces end of Iranian blockade by January 31, 2027?",
+   "slug": "us-announces-end-of-iranian-blockade-by-january-31-2027",
+   "url": "https://polymarket.com/market/us-announces-end-of-iranian-blockade-by-january-31-2027",
+   "prob": 11.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    11.5,
+    88.5
+   ],
+   "vol24h": 312631,
+   "volTotal": 1100091,
+   "liquidity": 133185,
    "endDate": "2027-02-01T04:59:00Z",
    "endKst": "2027-02-01 13:59",
-   "category": "경제",
-   "event": "Strait of Hormuz traffic returns to normal by...?",
+   "category": "정치",
+   "event": "US announces end of Iranian blockade by...?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 14.5,
+   "delta": -3.0
   },
   {
-   "question": "Will Andy Beshear win the 2028 Democratic presidential nomination?",
-   "slug": "will-andy-beshear-win-the-2028-democratic-presidential-nomination-832",
-   "url": "https://polymarket.com/market/will-andy-beshear-win-the-2028-democratic-presidential-nomination-832",
-   "prob": 3.65,
+   "question": "Will Abdul El-Sayed win the 2028 Democratic presidential nomination?",
+   "slug": "will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination",
+   "url": "https://polymarket.com/market/will-abdul-el-sayed-win-the-2028-democratic-presidential-nomination",
+   "prob": 4.75,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    3.65,
-    96.35
+    4.75,
+    95.25
    ],
-   "vol24h": 142265,
-   "volTotal": 14152609,
-   "liquidity": 399684,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
+   "vol24h": 284321,
+   "volTotal": 3860577,
+   "liquidity": 174504,
+   "endDate": "2028-11-07T00:00:00Z",
+   "endKst": "2028-11-07 09:00",
    "category": "정치",
    "event": "Democratic Presidential Nominee 2028",
    "ended": false,
-   "prevProb": 3.75,
-   "delta": -0.1
+   "prevProb": 4.8,
+   "delta": -0.05
   },
   {
    "question": "Iran leadership change by February 28, 2027?",
    "slug": "iran-leadership-change-by-february-28-2027",
    "url": "https://polymarket.com/market/iran-leadership-change-by-february-28-2027",
-   "prob": 72.5,
+   "prob": 80.0,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    72.5,
-    27.5
+    80.0,
+    20.0
    ],
-   "vol24h": 139115,
-   "volTotal": 173989,
-   "liquidity": 73582,
+   "vol24h": 275743,
+   "volTotal": 320722,
+   "liquidity": 55229,
    "endDate": "2027-03-01T04:59:00Z",
    "endKst": "2027-03-01 13:59",
    "category": "정치",
    "event": "Iran leadership change by...?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 72.5,
+   "delta": 7.5
   },
   {
-   "question": "US x Cuba effective ceasefire continues through January 5, 2027?",
-   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-5-2027",
-   "url": "https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-january-5-2027",
-   "prob": 80.5,
+   "question": "Will the Iranian regime fall by June 30, 2027?",
+   "slug": "will-the-iranian-regime-fall-by-june-30-2027",
+   "url": "https://polymarket.com/market/will-the-iranian-regime-fall-by-june-30-2027",
+   "prob": 11.5,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    80.5,
-    19.5
+    11.5,
+    88.5
    ],
-   "vol24h": 137241,
-   "volTotal": 332513,
-   "liquidity": 71114,
-   "endDate": "2027-01-06T04:59:00Z",
-   "endKst": "2027-01-06 13:59",
+   "vol24h": 270381,
+   "volTotal": 1036768,
+   "liquidity": 282396,
+   "endDate": "2027-07-01T03:59:00Z",
+   "endKst": "2027-07-01 12:59",
    "category": "정치",
-   "event": "US-Cuba effective ceasefire continues through...?",
+   "event": "Will the Iranian regime fall by June 30, 2027?",
+   "ended": false,
+   "prevProb": 13.5,
+   "delta": -2.0
+  },
+  {
+   "question": "Will Roma finish last in UCL league phase?",
+   "slug": "will-roma-finish-last-in-ucl-league-phase",
+   "url": "https://polymarket.com/market/will-roma-finish-last-in-ucl-league-phase",
+   "prob": 0.95,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.95,
+    99.05
+   ],
+   "vol24h": 269089,
+   "volTotal": 538382,
+   "liquidity": 13790,
+   "endDate": "2027-02-28T23:59:00Z",
+   "endKst": "2027-03-01 08:59",
+   "category": "스포츠",
+   "event": "UEFA Champions League: League Phase Last Place",
    "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Ipswich Town FC win on 2027-01-02?",
-   "slug": "epl-ars-ips-2027-01-02-ips",
-   "url": "https://polymarket.com/market/epl-ars-ips-2027-01-02-ips",
-   "prob": 3.8,
-   "probLabel": "Yes",
+   "question": "Arsenal FC vs. Ipswich Town FC: O/U 3.5",
+   "slug": "epl-ars-ips-2027-01-02-total-3pt5",
+   "url": "https://polymarket.com/market/epl-ars-ips-2027-01-02-total-3pt5",
+   "prob": 9.5,
+   "probLabel": "Over",
    "outcomes": [
-    "Yes",
-    "No"
+    "Over",
+    "Under"
    ],
    "prices": [
-    3.8,
-    96.2
+    9.5,
+    90.5
    ],
-   "vol24h": 134627,
-   "volTotal": 153261,
-   "liquidity": 619369,
+   "vol24h": 265555,
+   "volTotal": 267351,
+   "liquidity": 49403,
    "endDate": "2027-01-02T15:00:00Z",
    "endKst": "2027-01-03 00:00",
    "category": "스포츠",
-   "event": "Arsenal FC vs. Ipswich Town FC",
-   "ended": false,
+   "event": "Arsenal FC vs. Ipswich Town FC - More Markets",
+   "ended": true,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Elon Musk post 240+ tweets from December 31 to January 2, 2027?",
-   "slug": "elon-musk-of-tweets-december-31-january-2-2027-240plus",
-   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-31-january-2-2027-240plus",
-   "prob": 8.0,
+   "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
+   "slug": "will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
+   "url": "https://polymarket.com/market/will-chris-van-hollen-win-the-2028-democratic-presidential-nomination",
+   "prob": 1.55,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    8.0,
-    92.0
+    1.55,
+    98.45
    ],
-   "vol24h": 130207,
-   "volTotal": 164700,
-   "liquidity": 10830,
-   "endDate": "2027-01-02T17:00:00Z",
-   "endKst": "2027-01-03 02:00",
-   "category": "정치",
-   "event": "Elon Musk # tweets December 31 - January 2, 2027?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "US announces end of Iranian blockade by March 31, 2027?",
-   "slug": "us-announces-end-of-iranian-blockade-by-march-31-2027",
-   "url": "https://polymarket.com/market/us-announces-end-of-iranian-blockade-by-march-31-2027",
-   "prob": 34.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    34.5,
-    65.5
-   ],
-   "vol24h": 125447,
-   "volTotal": 1531798,
-   "liquidity": 210474,
-   "endDate": "2027-04-01T03:59:00Z",
-   "endKst": "2027-04-01 12:59",
-   "category": "정치",
-   "event": "US announces end of Iranian blockade by...?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Spread: Texas (-3.5)",
-   "slug": "cfb-tx-wake-2027-01-01-spread-away-3pt5",
-   "url": "https://polymarket.com/market/cfb-tx-wake-2027-01-01-spread-away-3pt5",
-   "prob": 48.5,
-   "probLabel": "Texas",
-   "outcomes": [
-    "Texas",
-    "Wake Forest"
-   ],
-   "prices": [
-    48.5,
-    51.5
-   ],
-   "vol24h": 120263,
-   "volTotal": 166690,
-   "liquidity": 141975,
-   "endDate": "2027-01-02T21:00:00Z",
-   "endKst": "2027-01-03 06:00",
-   "category": "스포츠",
-   "event": "Texas vs. Wake Forest",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Andy Beshear win the 2028 US Presidential Election?",
-   "slug": "will-andy-beshear-win-the-2028-us-presidential-election",
-   "url": "https://polymarket.com/market/will-andy-beshear-win-the-2028-us-presidential-election",
-   "prob": 2.2,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    2.2,
-    97.8
-   ],
-   "vol24h": 116687,
-   "volTotal": 19843942,
-   "liquidity": 329695,
+   "vol24h": 249062,
+   "volTotal": 4343472,
+   "liquidity": 263521,
    "endDate": "2028-11-08T04:59:00Z",
    "endKst": "2028-11-08 13:59",
    "category": "정치",
-   "event": "Presidential Election Winner 2028",
+   "event": "Democratic Presidential Nominee 2028",
    "ended": false,
-   "prevProb": 2.2,
+   "prevProb": 1.55,
    "delta": 0.0
   },
   {
-   "question": "Will Crude Oil reach a new all-time high by March 31, 2027?",
-   "slug": "will-crude-oil-reach-a-new-all-time-high-by-march-31-2027",
-   "url": "https://polymarket.com/market/will-crude-oil-reach-a-new-all-time-high-by-march-31-2027",
+   "question": "Will Coventry City FC win on 2027-01-02?",
+   "slug": "epl-liv-cov-2027-01-02-cov",
+   "url": "https://polymarket.com/market/epl-liv-cov-2027-01-02-cov",
+   "prob": 37.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    37.5,
+    62.5
+   ],
+   "vol24h": 245506,
+   "volTotal": 261590,
+   "liquidity": 304019,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Liverpool FC vs. Coventry City FC",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Sunderland AFC win on 2027-01-02?",
+   "slug": "epl-sun-hul-2027-01-02-sun",
+   "url": "https://polymarket.com/market/epl-sun-hul-2027-01-02-sun",
    "prob": 10.5,
    "probLabel": "Yes",
    "outcomes": [
@@ -968,209 +668,259 @@
     10.5,
     89.5
    ],
-   "vol24h": 116518,
-   "volTotal": 1388162,
-   "liquidity": 97814,
-   "endDate": "2027-04-01T03:59:00Z",
-   "endKst": "2027-04-01 12:59",
-   "category": "정치",
-   "event": "Crude Oil all time high by...?",
-   "ended": false,
+   "vol24h": 230402,
+   "volTotal": 256430,
+   "liquidity": 231462,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Sunderland AFC vs. Hull City AFC",
+   "ended": true,
    "prevProb": null,
    "delta": null
+  },
+  {
+   "question": "Spread: Texas (-3.5)",
+   "slug": "cfb-tx-wake-2027-01-01-spread-away-3pt5",
+   "url": "https://polymarket.com/market/cfb-tx-wake-2027-01-01-spread-away-3pt5",
+   "prob": 47.5,
+   "probLabel": "Texas",
+   "outcomes": [
+    "Texas",
+    "Wake Forest"
+   ],
+   "prices": [
+    47.5,
+    52.5
+   ],
+   "vol24h": 225637,
+   "volTotal": 278323,
+   "liquidity": 272011,
+   "endDate": "2027-01-02T21:00:00Z",
+   "endKst": "2027-01-03 06:00",
+   "category": "스포츠",
+   "event": "Texas vs. Wake Forest",
+   "ended": false,
+   "prevProb": 48.5,
+   "delta": -1.0
   },
   {
    "question": "Will the price of Bitcoin be above $46,000 on January 2?",
    "slug": "bitcoin-above-46k-on-january-2-2027",
    "url": "https://polymarket.com/market/bitcoin-above-46k-on-january-2-2027",
-   "prob": 83.35,
+   "prob": 97.2,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    83.35,
-    16.65
+    97.2,
+    2.8
    ],
-   "vol24h": 113573,
-   "volTotal": 126689,
-   "liquidity": 35168,
+   "vol24h": 218513,
+   "volTotal": 234515,
+   "liquidity": 24688,
    "endDate": "2027-01-02T17:00:00Z",
    "endKst": "2027-01-03 02:00",
    "category": "암호화폐",
    "event": "Bitcoin above ___ on January 2?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 83.35,
+   "delta": 13.85
   },
   {
-   "question": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
-   "slug": "h100-average-rental-price-in-january-2027-above-2pt50",
-   "url": "https://polymarket.com/market/h100-average-rental-price-in-january-2027-above-2pt50",
-   "prob": 74.5,
+   "question": "Will Marine Le Pen win the 2027 French presidential election?",
+   "slug": "will-marine-le-pen-win-the-2027-french-presidential-election",
+   "url": "https://polymarket.com/market/will-marine-le-pen-win-the-2027-french-presidential-election",
+   "prob": 49.75,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    74.5,
-    25.5
+    49.75,
+    50.25
    ],
-   "vol24h": 112495,
-   "volTotal": 338581,
-   "liquidity": 30606,
-   "endDate": "2027-02-01T04:59:00Z",
-   "endKst": "2027-02-01 13:59",
-   "category": "경제",
-   "event": "H100 average rental price in January 2027?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Will Iraq join the Mecca Agreement by December 31, 2027?",
-   "slug": "will-iraq-join-the-mecca-agreement-by-december-31-2027",
-   "url": "https://polymarket.com/market/will-iraq-join-the-mecca-agreement-by-december-31-2027",
-   "prob": 18.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    18.5,
-    81.5
-   ],
-   "vol24h": 112402,
-   "volTotal": 114973,
-   "liquidity": 22119,
-   "endDate": "2028-01-01T04:59:00Z",
-   "endKst": "2028-01-01 13:59",
+   "vol24h": 217535,
+   "volTotal": 9109222,
+   "liquidity": 759527,
+   "endDate": "2027-04-19T03:59:00Z",
+   "endKst": "2027-04-19 12:59",
    "category": "정치",
-   "event": "Which countries will join the Mecca Agreement by December 31, 2027?",
+   "event": "French Presidential Election Winner",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 47.95,
+   "delta": 1.8
   },
   {
-   "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
-   "slug": "will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
-   "url": "https://polymarket.com/market/will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
-   "prob": 10.75,
+   "question": "Will Trump be impeached by January 31, 2027?",
+   "slug": "will-trump-be-impeached-by-january-31-2027",
+   "url": "https://polymarket.com/market/will-trump-be-impeached-by-january-31-2027",
+   "prob": 13.0,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    10.75,
-    89.25
+    13.0,
+    87.0
    ],
-   "vol24h": 111828,
-   "volTotal": 30000452,
-   "liquidity": 603561,
-   "endDate": "2028-11-08T04:59:00Z",
-   "endKst": "2028-11-08 13:59",
-   "category": "정치",
-   "event": "Democratic Presidential Nominee 2028",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "Russia x Ukraine ceasefire by March 31, 2027?",
-   "slug": "russia-x-ukraine-ceasefire-by-march-31-2027",
-   "url": "https://polymarket.com/market/russia-x-ukraine-ceasefire-by-march-31-2027",
-   "prob": 9.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    9.5,
-    90.5
-   ],
-   "vol24h": 111446,
-   "volTotal": 948057,
-   "liquidity": 273103,
-   "endDate": "2027-04-01T03:59:00Z",
-   "endKst": "2027-04-01 12:59",
-   "category": "정치",
-   "event": "Russia x Ukraine Ceasefire by...?",
-   "ended": false,
-   "prevProb": 9.5,
-   "delta": 0.0
-  },
-  {
-   "question": "US x Cuba effective ceasefire continues through January 15, 2027?",
-   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
-   "url": "https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-january-15-2027",
-   "prob": 68.5,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    68.5,
-    31.5
-   ],
-   "vol24h": 103262,
-   "volTotal": 487585,
-   "liquidity": 69980,
-   "endDate": "2027-01-16T04:59:00Z",
-   "endKst": "2027-01-16 13:59",
-   "category": "정치",
-   "event": "US-Cuba effective ceasefire continues through...?",
-   "ended": false,
-   "prevProb": null,
-   "delta": null
-  },
-  {
-   "question": "US x Cuba effective ceasefire continues through January 31, 2027?",
-   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
-   "url": "https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
-   "prob": 59.0,
-   "probLabel": "Yes",
-   "outcomes": [
-    "Yes",
-    "No"
-   ],
-   "prices": [
-    59.0,
-    41.0
-   ],
-   "vol24h": 102879,
-   "volTotal": 333394,
-   "liquidity": 161685,
+   "vol24h": 206218,
+   "volTotal": 249535,
+   "liquidity": 88215,
    "endDate": "2027-02-01T04:59:00Z",
    "endKst": "2027-02-01 13:59",
    "category": "정치",
-   "event": "US-Cuba effective ceasefire continues through...?",
+   "event": "Will Trump be impeached by...?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 15.0,
+   "delta": -2.0
   },
   {
    "question": "Will the price of Bitcoin be above $48,000 on January 2?",
    "slug": "bitcoin-above-48k-on-january-2-2027",
    "url": "https://polymarket.com/market/bitcoin-above-48k-on-january-2-2027",
-   "prob": 12.5,
+   "prob": 0.65,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    12.5,
-    87.5
+    0.65,
+    99.35
    ],
-   "vol24h": 102204,
-   "volTotal": 121057,
-   "liquidity": 35974,
+   "vol24h": 200196,
+   "volTotal": 229888,
+   "liquidity": 26397,
+   "endDate": "2027-01-02T17:00:00Z",
+   "endKst": "2027-01-03 02:00",
+   "category": "암호화폐",
+   "event": "Bitcoin above ___ on January 2?",
+   "ended": false,
+   "prevProb": 12.5,
+   "delta": -11.85
+  },
+  {
+   "question": "US announces end of Iranian blockade by March 31, 2027?",
+   "slug": "us-announces-end-of-iranian-blockade-by-march-31-2027",
+   "url": "https://polymarket.com/market/us-announces-end-of-iranian-blockade-by-march-31-2027",
+   "prob": 35.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    35.5,
+    64.5
+   ],
+   "vol24h": 197998,
+   "volTotal": 1609717,
+   "liquidity": 165230,
+   "endDate": "2027-04-01T03:59:00Z",
+   "endKst": "2027-04-01 12:59",
+   "category": "정치",
+   "event": "US announces end of Iranian blockade by...?",
+   "ended": false,
+   "prevProb": 34.5,
+   "delta": 1.0
+  },
+  {
+   "question": "Arsenal FC vs. Ipswich Town FC: O/U 2.5",
+   "slug": "epl-ars-ips-2027-01-02-total-2pt5",
+   "url": "https://polymarket.com/market/epl-ars-ips-2027-01-02-total-2pt5",
+   "prob": 31.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    31.5,
+    68.5
+   ],
+   "vol24h": 186741,
+   "volTotal": 187578,
+   "liquidity": 52844,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Arsenal FC vs. Ipswich Town FC - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "url": "https://polymarket.com/market/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "prob": 91.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    91.5,
+    8.5
+   ],
+   "vol24h": 184227,
+   "volTotal": 10074433,
+   "liquidity": 2054467,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
+   "prevProb": 90.5,
+   "delta": 1.0
+  },
+  {
+   "question": "Will Crystal Palace FC win on 2027-01-02?",
+   "slug": "epl-bre-cry-2027-01-02-cry",
+   "url": "https://polymarket.com/market/epl-bre-cry-2027-01-02-cry",
+   "prob": 13.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    13.5,
+    86.5
+   ],
+   "vol24h": 165039,
+   "volTotal": 168479,
+   "liquidity": 249775,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Brentford FC vs. Crystal Palace FC",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will the price of Bitcoin be above $44,000 on January 2?",
+   "slug": "bitcoin-above-44k-on-january-2-2027",
+   "url": "https://polymarket.com/market/bitcoin-above-44k-on-january-2-2027",
+   "prob": 99.85,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    99.85,
+    0.15
+   ],
+   "vol24h": 161752,
+   "volTotal": 177189,
+   "liquidity": 27275,
    "endDate": "2027-01-02T17:00:00Z",
    "endKst": "2027-01-03 02:00",
    "category": "암호화폐",
@@ -1180,51 +930,251 @@
    "delta": null
   },
   {
-   "question": "Will Lebanon join the Mecca Agreement by December 31, 2027?",
-   "slug": "will-lebanon-join-the-mecca-agreement-by-december-31-2027",
-   "url": "https://polymarket.com/market/will-lebanon-join-the-mecca-agreement-by-december-31-2027",
-   "prob": 33.0,
+   "question": "Will David Lisnard win the 2027 French presidential election?",
+   "slug": "will-david-lisnard-win-the-2027-french-presidential-election",
+   "url": "https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election",
+   "prob": 27.45,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    33.0,
-    67.0
+    27.45,
+    72.55
    ],
-   "vol24h": 99576,
-   "volTotal": 103431,
-   "liquidity": 34009,
-   "endDate": "2028-01-01T04:59:00Z",
-   "endKst": "2028-01-01 13:59",
+   "vol24h": 153579,
+   "volTotal": 13422303,
+   "liquidity": 699966,
+   "endDate": "2027-04-19T03:59:00Z",
+   "endKst": "2027-04-19 12:59",
    "category": "정치",
-   "event": "Which countries will join the Mecca Agreement by December 31, 2027?",
+   "event": "French Presidential Election Winner",
    "ended": false,
    "prevProb": null,
    "delta": null
   },
   {
-   "question": "Will Elon Musk post 165-189 tweets from December 31 to January 2, 2027?",
-   "slug": "elon-musk-of-tweets-december-31-january-2-2027-165-189",
-   "url": "https://polymarket.com/market/elon-musk-of-tweets-december-31-january-2-2027-165-189",
-   "prob": 0.05,
+   "question": "Counter-Strike: fnatic vs Johnny Speeds - Map 2 Winner",
+   "slug": "cs2-fnc-js1-2027-01-02-game2",
+   "url": "https://polymarket.com/market/cs2-fnc-js1-2027-01-02-game2",
+   "prob": 99.95,
+   "probLabel": "fnatic",
+   "outcomes": [
+    "fnatic",
+    "Johnny Speeds"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 149705,
+   "volTotal": 149728,
+   "liquidity": 318855,
+   "endDate": "2027-01-02T20:25:00Z",
+   "endKst": "2027-01-03 05:25",
+   "category": "스포츠",
+   "event": "Counter-Strike: fnatic vs Johnny Speeds (BO3) - RES Showdown Europe Playoffs",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Édouard Philippe win the 2027 French presidential election?",
+   "slug": "will-douard-philippe-win-the-2027-french-presidential-election",
+   "url": "https://polymarket.com/market/will-douard-philippe-win-the-2027-french-presidential-election",
+   "prob": 1.35,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    0.05,
-    99.95
+    1.35,
+    98.65
    ],
-   "vol24h": 99238,
-   "volTotal": 116800,
-   "liquidity": 36607,
-   "endDate": "2027-01-02T17:00:00Z",
-   "endKst": "2027-01-03 02:00",
+   "vol24h": 142754,
+   "volTotal": 5637595,
+   "liquidity": 433452,
+   "endDate": "2027-04-19T03:59:00Z",
+   "endKst": "2027-04-19 12:59",
    "category": "정치",
-   "event": "Elon Musk # tweets December 31 - January 2, 2027?",
+   "event": "French Presidential Election Winner",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "US x Cuba effective ceasefire continues through January 5, 2027?",
+   "slug": "us-x-cuba-effective-ceasefire-continues-through-january-5-2027",
+   "url": "https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-january-5-2027",
+   "prob": 86.0,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    86.0,
+    14.0
+   ],
+   "vol24h": 141780,
+   "volTotal": 370065,
+   "liquidity": 135612,
+   "endDate": "2027-01-06T04:59:00Z",
+   "endKst": "2027-01-06 13:59",
+   "category": "정치",
+   "event": "US-Cuba effective ceasefire continues through...?",
+   "ended": false,
+   "prevProb": 80.5,
+   "delta": 5.5
+  },
+  {
+   "question": "Will Andy Beshear win the 2028 Democratic presidential nomination?",
+   "slug": "will-andy-beshear-win-the-2028-democratic-presidential-nomination-832",
+   "url": "https://polymarket.com/market/will-andy-beshear-win-the-2028-democratic-presidential-nomination-832",
+   "prob": 3.9,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    3.9,
+    96.1
+   ],
+   "vol24h": 141768,
+   "volTotal": 14153647,
+   "liquidity": 395768,
+   "endDate": "2028-11-08T04:59:00Z",
+   "endKst": "2028-11-08 13:59",
+   "category": "정치",
+   "event": "Democratic Presidential Nominee 2028",
+   "ended": false,
+   "prevProb": 3.65,
+   "delta": 0.25
+  },
+  {
+   "question": "Counter-Strike: fnatic vs Johnny Speeds (BO3) - RES Showdown Europe Playoffs",
+   "slug": "cs2-fnc-js1-2027-01-02",
+   "url": "https://polymarket.com/market/cs2-fnc-js1-2027-01-02",
+   "prob": 99.95,
+   "probLabel": "fnatic",
+   "outcomes": [
+    "fnatic",
+    "Johnny Speeds"
+   ],
+   "prices": [
+    99.95,
+    0.05
+   ],
+   "vol24h": 124435,
+   "volTotal": 124773,
+   "liquidity": 128521,
+   "endDate": "2027-01-02T20:25:00Z",
+   "endKst": "2027-01-03 05:25",
+   "category": "스포츠",
+   "event": "Counter-Strike: fnatic vs Johnny Speeds (BO3) - RES Showdown Europe Playoffs",
+   "ended": false,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Spread: Liverpool FC (-2.5)",
+   "slug": "epl-liv-cov-2027-01-02-spread-home-2pt5",
+   "url": "https://polymarket.com/market/epl-liv-cov-2027-01-02-spread-home-2pt5",
+   "prob": 2.05,
+   "probLabel": "Liverpool FC",
+   "outcomes": [
+    "Liverpool FC",
+    "Coventry City FC"
+   ],
+   "prices": [
+    2.05,
+    97.95
+   ],
+   "vol24h": 119777,
+   "volTotal": 120197,
+   "liquidity": 94872,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Liverpool FC vs. Coventry City FC - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Will Andy Beshear win the 2028 US Presidential Election?",
+   "slug": "will-andy-beshear-win-the-2028-us-presidential-election",
+   "url": "https://polymarket.com/market/will-andy-beshear-win-the-2028-us-presidential-election",
+   "prob": 2.25,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    2.25,
+    97.75
+   ],
+   "vol24h": 116695,
+   "volTotal": 19843950,
+   "liquidity": 319848,
+   "endDate": "2028-11-08T04:59:00Z",
+   "endKst": "2028-11-08 13:59",
+   "category": "정치",
+   "event": "Presidential Election Winner 2028",
+   "ended": false,
+   "prevProb": 2.2,
+   "delta": 0.05
+  },
+  {
+   "question": "Arsenal FC vs. Ipswich Town FC: O/U 1.5",
+   "slug": "epl-ars-ips-2027-01-02-total-1pt5",
+   "url": "https://polymarket.com/market/epl-ars-ips-2027-01-02-total-1pt5",
+   "prob": 68.5,
+   "probLabel": "Over",
+   "outcomes": [
+    "Over",
+    "Under"
+   ],
+   "prices": [
+    68.5,
+    31.5
+   ],
+   "vol24h": 116620,
+   "volTotal": 116922,
+   "liquidity": 70547,
+   "endDate": "2027-01-02T15:00:00Z",
+   "endKst": "2027-01-03 00:00",
+   "category": "스포츠",
+   "event": "Arsenal FC vs. Ipswich Town FC - More Markets",
+   "ended": true,
+   "prevProb": null,
+   "delta": null
+  },
+  {
+   "question": "Cuban regime falls by December 31, 2027?",
+   "slug": "cuban-regime-falls-by-december-31-2027",
+   "url": "https://polymarket.com/market/cuban-regime-falls-by-december-31-2027",
+   "prob": 31.5,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    31.5,
+    68.5
+   ],
+   "vol24h": 115924,
+   "volTotal": 757220,
+   "liquidity": 228064,
+   "endDate": "2028-01-01T04:59:00Z",
+   "endKst": "2028-01-01 13:59",
+   "category": "정치",
+   "event": "Cuban regime falls by...?",
    "ended": false,
    "prevProb": null,
    "delta": null
@@ -1233,26 +1183,76 @@
    "question": "Will WTI Crude Oil (WTI) hit (HIGH) $140 in January?",
    "slug": "will-wti-reach-140-in-january-2027",
    "url": "https://polymarket.com/market/will-wti-reach-140-in-january-2027",
-   "prob": 2.3,
+   "prob": 3.55,
    "probLabel": "Yes",
    "outcomes": [
     "Yes",
     "No"
    ],
    "prices": [
-    2.3,
-    97.7
+    3.55,
+    96.45
    ],
-   "vol24h": 96761,
-   "volTotal": 97814,
-   "liquidity": 36978,
+   "vol24h": 114509,
+   "volTotal": 115562,
+   "liquidity": 29094,
    "endDate": "2027-01-29T22:00:00Z",
    "endKst": "2027-01-30 07:00",
    "category": "기타",
    "event": "What will WTI Crude Oil (WTI) hit in January 2027?",
    "ended": false,
-   "prevProb": null,
-   "delta": null
+   "prevProb": 2.3,
+   "delta": 1.25
+  },
+  {
+   "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+   "url": "https://polymarket.com/market/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+   "prob": 0.35,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    0.35,
+    99.65
+   ],
+   "vol24h": 114135,
+   "volTotal": 5590575,
+   "liquidity": 699667,
+   "endDate": "2027-01-28T04:59:00Z",
+   "endKst": "2027-01-28 13:59",
+   "category": "경제",
+   "event": "Fed Decision in January?",
+   "ended": false,
+   "prevProb": 0.35,
+   "delta": 0.0
+  },
+  {
+   "question": "Will Iraq join the Mecca Agreement by December 31, 2027?",
+   "slug": "will-iraq-join-the-mecca-agreement-by-december-31-2027",
+   "url": "https://polymarket.com/market/will-iraq-join-the-mecca-agreement-by-december-31-2027",
+   "prob": 18.0,
+   "probLabel": "Yes",
+   "outcomes": [
+    "Yes",
+    "No"
+   ],
+   "prices": [
+    18.0,
+    82.0
+   ],
+   "vol24h": 112640,
+   "volTotal": 115211,
+   "liquidity": 17532,
+   "endDate": "2028-01-01T04:59:00Z",
+   "endKst": "2028-01-01 13:59",
+   "category": "정치",
+   "event": "Which countries will join the Mecca Agreement by December 31, 2027?",
+   "ended": false,
+   "prevProb": 18.5,
+   "delta": -0.5
   }
  ]
 }
